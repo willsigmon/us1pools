@@ -26,27 +26,38 @@
   <meta name="description" content="Explore US-1 Pools projects by material type: fiberglass in-ground builds, steel wall in-ground builds, vinyl liner replacements, above-ground installs, hybrid pools, and construction progress." />
   <meta name="ai-content-declaration" content="human-authored, human-edited" />
   <link rel="alternate" type="text/markdown" href="https://www.us1pools.com/llms-full.txt" />
-  <link rel="icon" type="image/png" href="assets/images/logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="icon" type="image/png" href="/assets/images/logo.png" />
   <link rel="preconnect" href="https://plausible.io" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/newsreader-latin.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/manrope-latin.woff2" crossorigin />
+  <link rel="stylesheet" href="/styles.css" />
 </head>
 <body data-page="gallery">
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <div class="bg-orb orb-1" aria-hidden="true"></div>
-  <div class="bg-orb orb-2" aria-hidden="true"></div>
+    <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-status">
+        <span class="utility-dot" aria-hidden="true"></span>
+        <span data-seasonal="short">Closed for the winter starting Nov 1 — call for inquiries</span>
+      </div>
+      <div class="utility-links">
+        <span>3453 US Hwy 1 South, Franklinton, NC</span>
+        <span class="utility-sep" aria-hidden="true">|</span>
+        <a href="payment.html">Pay Online</a>
+      </div>
+    </div>
+  </div>
 
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a class="brand" href="index.html">
-        <img src="assets/images/logo.png" alt="US-1 Pools logo" width="2500" height="1029" />
+        <img src="assets/images/logo.webp" alt="US-1 Pools logo" width="480" height="198" loading="eager" decoding="async" />
         <span class="brand-name">US-1 Pools</span>
       </a>
-            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
-      <nav class="nav-links" id="nav-links">
+      <a class="header-mobile-call" href="tel:9194410033">919.441.0033</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
         <div class="nav-primary">
           <div class="nav-dropdown">
             <button class="nav-link dropdown-toggle" type="button" aria-expanded="false" aria-controls="dropdown-pools" data-page-link="pools">
@@ -57,23 +68,24 @@
             </button>
             <div class="dropdown-menu" id="dropdown-pools">
               <a href="pools.html">View All Pools &amp; Spas</a>
-              <a href="above-ground.html">Above Ground</a>
+              <a href="above-ground.html">Above-Ground Pools</a>
               <a href="in-ground.html">In-Ground Options</a>
               <a href="hot-tubs.html">Hot Tubs &amp; Swim Spas</a>
-              <a href="liners.html">Liners</a>
-              <a href="gallery.html">Gallery</a>
-              <a href="https://www.glipoolproducts.com/" target="_blank" rel="noopener noreferrer">GLI Liners ↗</a>
-              <a href="https://www.lathampool.com/" target="_blank" rel="noopener noreferrer">Latham Pools ↗</a>
+              <a href="chill.html">Chill Therapy Series</a>
+              <a href="liners.html">Vinyl Liners</a>
+              <a href="gallery.html">Project Gallery</a>
+              <div class="dropdown-divider" role="separator"></div>
+              <a href="https://www.glipoolproducts.com/" target="_blank" rel="noopener noreferrer">GLI Liners <span>&#8599;</span></a>
+              <a href="https://www.lathampool.com/" target="_blank" rel="noopener noreferrer">Latham Pools <span>&#8599;</span></a>
             </div>
           </div>
           <a class="nav-link" href="services.html" data-page-link="services">Services</a>
-          <a class="nav-link nav-highlight" href="videos.html" data-page-link="videos">How-To Videos</a>
+          <a class="nav-link" href="calculator.html" data-page-link="calculator">Cost Calculator</a>
+          <a class="nav-link" href="videos.html" data-page-link="videos">How-To Videos</a>
           <a class="nav-link" href="about.html" data-page-link="about">About</a>
         </div>
         <div class="nav-actions">
-          <span class="nav-hours" data-seasonal>Hours: M-Th 11-3 · Fri 11-5 · Sat 10-5 · Sun 12-3</span>
           <a class="nav-phone" href="tel:9194410033">919.441.0033</a>
-          <a class="btn btn-pay" href="payment.html">Pay Online</a>
           <a class="btn btn-primary" data-haptic="nudge" href="contact.html">Get a Free Quote</a>
         </div>
       </nav>
@@ -83,9 +95,15 @@
   <main id="main">
     <section class="page-hero">
       <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li aria-current="page">Project Gallery</li>
+          </ol>
+        </nav>
         <p class="eyebrow">Gallery</p>
         <h1>Projects built for light, water, and long weekends.</h1>
-        <p>Explore recent builds, fiberglass splash-pad projects, liner replacements, steel wall in-ground pools, above-ground installs, hybrid pools, and construction progress across Franklin and surrounding counties. Filter by material type so the photos stay accurate.</p>
+        <p>Explore finished in-ground builds, fiberglass splash-pad installations, custom vinyl liner replacements, above-ground and hybrid setups, and build milestones across Franklin and surrounding counties.</p>
       </div>
     </section>
 
@@ -100,134 +118,147 @@
           <button class="filter-button" data-filter="hybrid" aria-pressed="false">Hybrid</button>
           <button class="filter-button" data-filter="construction" aria-pressed="false">Construction</button>
         </div>
+        <p id="galleryCount" class="eyebrow" aria-live="polite" style="margin-bottom:1.25rem">Showing 15 of 15 projects</p>
 
-        <div class="gallery-grid">
-          <article class="image-card" data-category="fiberglass in-ground new-build splash-pad">
-            <img src="assets/images/gallery-04.webp" alt="Fiberglass in-ground pool with splash pad and finished concrete deck" loading="lazy"  width="2500" height="1875" decoding="async"/>
-            <div class="image-caption">Fiberglass in-ground pool with splash pad</div>
+        <div class="gallery-grid" id="galleryGrid">
+          <article class="image-card" data-category="fiberglass in-ground new-build">
+            <img src="assets/images/imagine-fiberglass.webp" srcset="assets/images/thumbs/imagine-fiberglass-640.webp 640w, assets/images/imagine-fiberglass.webp 1280w" sizes="(max-width: 760px) 92vw, 420px" alt="Imagine Fiberglass in-ground swimming pool with sunlit concrete deck and waterfall" loading="eager" width="1280" height="720" decoding="async"/>
+            <div class="image-caption">Imagine Fiberglass in-ground pool</div>
           </article>
           <article class="image-card" data-category="in-ground steel-wall new-build">
-            <img src="assets/images/customer-pool-sunset.webp" alt="Steel wall in-ground pool at sunset" loading="lazy"  width="1800" height="1350" decoding="async"/>
+            <img src="assets/images/customer-pool-sunset.webp" srcset="assets/images/thumbs/customer-pool-sunset-640.webp 640w, assets/images/customer-pool-sunset.webp 1280w" sizes="(max-width: 760px) 92vw, 420px" alt="Steel wall in-ground pool at sunset" loading="eager" width="1280" height="960" decoding="async"/>
             <div class="image-caption">Steel wall in-ground pool at sunset</div>
           </article>
-          <article class="image-card" data-category="fiberglass in-ground construction splash-pad">
-            <img src="assets/images/pool-01.jpg" alt="Fiberglass in-ground pool with splash pad under construction" loading="lazy"  width="2500" height="1875" decoding="async"/>
-            <div class="image-caption">Fiberglass in-ground pool with splash pad under construction</div>
-          </article>
-          <article class="image-card" data-category="in-ground construction">
-            <img src="assets/images/pool-02.jpg" alt="Steel wall in-ground pool with deck" loading="lazy"  width="1440" height="700" decoding="async"/>
+          <article class="image-card" data-category="in-ground new-build">
+            <img src="assets/images/pool-02.webp" srcset="assets/images/thumbs/pool-02-640.webp 640w, assets/images/pool-02.webp 1280w" sizes="(max-width: 760px) 92vw, 420px" alt="Steel wall in-ground pool with deck" loading="eager" width="1280" height="623" decoding="async"/>
             <div class="image-caption">Steel wall in-ground pool with deck</div>
           </article>
-          <article class="image-card" data-category="vinyl-liner liner-replacement construction">
-            <img src="assets/images/pool-03.jpg" alt="Vinyl liner replacement in progress" loading="lazy"  width="2500" height="1875" decoding="async"/>
-            <div class="image-caption">Vinyl liner replacement in progress</div>
-          </article>
-          <article class="image-card" data-category="above-ground construction">
-            <img src="assets/images/pool-04.jpg" alt="Above-ground pool installation with equipment system" loading="lazy"  width="836" height="627" decoding="async"/>
-            <div class="image-caption">Above-ground equipment setup</div>
-          </article>
-          <article class="image-card" data-category="above-ground hybrid">
-            <img src="assets/images/pool-05.jpg" alt="Hybrid Oasis above-ground pool, partially recessed" loading="lazy"  width="2500" height="3333" decoding="async"/>
-            <div class="image-caption">Hybrid Oasis — 27–30 in. max recess</div>
-          </article>
-          <article class="image-card" data-category="above-ground hybrid new-build">
-            <img src="assets/images/pool-06.jpg" alt="Aquasport hybrid above-ground pool with blue liner" loading="lazy"  width="2500" height="1875" decoding="async"/>
-            <div class="image-caption">Aquasport hybrid above-ground pool</div>
-          </article>
-          <article class="image-card" data-category="above-ground new-build">
-            <img src="assets/images/pool-07.jpg" alt="Round above-ground pool with a retaining wall" loading="lazy"  width="2500" height="1875" decoding="async"/>
-            <div class="image-caption">Above-ground pool with retaining wall</div>
+          <article class="image-card" data-category="fiberglass in-ground new-build splash-pad">
+            <img src="assets/images/gallery-04.webp" srcset="assets/images/thumbs/gallery-04-640.webp 640w, assets/images/gallery-04.webp 1280w" sizes="(max-width: 760px) 92vw, 420px" alt="Fiberglass in-ground pool with splash pad and finished concrete deck" loading="lazy" width="1280" height="960" decoding="async"/>
+            <div class="image-caption">Fiberglass in-ground pool with splash pad</div>
           </article>
           <article class="image-card" data-category="vinyl-liner in-ground">
-            <img src="assets/images/pool-08.jpg" alt="Finished vinyl liner pool with patterned interior" loading="lazy"  width="2500" height="1875" decoding="async"/>
+            <img src="assets/images/pool-08.webp" srcset="assets/images/thumbs/pool-08-640.webp 640w, assets/images/pool-08.webp 1280w" sizes="(max-width: 760px) 92vw, 420px" alt="Finished vinyl liner pool with patterned interior" loading="lazy" width="1280" height="960" decoding="async"/>
             <div class="image-caption">Finished vinyl liner pool</div>
           </article>
           <article class="image-card" data-category="in-ground">
-            <img src="assets/images/pool-09.jpg" alt="In-ground pool and patio at night with landscape lighting" loading="lazy"  width="836" height="627" decoding="async"/>
+            <img src="assets/images/pool-09.webp" srcset="assets/images/thumbs/pool-09-640.webp 640w, assets/images/pool-09.webp 836w" sizes="(max-width: 760px) 92vw, 420px" alt="Evening in-ground poolside setting" loading="lazy" width="836" height="627" decoding="async"/>
             <div class="image-caption">Evening poolside setting</div>
           </article>
-          <article class="image-card" data-category="vinyl-liner liner-replacement construction">
-            <img src="assets/images/pool-10.jpg" alt="Vinyl liner pool interior during replacement" loading="lazy"  width="2500" height="1875" decoding="async"/>
-            <div class="image-caption">Vinyl liner installation</div>
-          </article>
-          <article class="image-card" data-category="in-ground new-build">
-            <img src="assets/images/pool-11.jpg" alt="Residential pool installation project" loading="lazy"  width="2500" height="1875" decoding="async"/>
-            <div class="image-caption">Residential pool installation</div>
+          <article class="image-card" data-category="above-ground hybrid new-build">
+            <img src="assets/images/pool-06.webp" srcset="assets/images/thumbs/pool-06-640.webp 640w, assets/images/pool-06.webp 1280w" sizes="(max-width: 760px) 92vw, 420px" alt="Aquasport hybrid above-ground pool with deck and blue liner" loading="lazy" width="1280" height="960" decoding="async"/>
+            <div class="image-caption">Aquasport hybrid pool with deck surround</div>
           </article>
           <article class="image-card" data-category="above-ground hybrid new-build">
-            <img src="assets/images/pool-12.jpg" alt="Aquasport hybrid above-ground pool with stone surround" loading="lazy"  width="836" height="627" decoding="async"/>
-            <div class="image-caption">Aquasport hybrid above-ground pool</div>
+            <img src="assets/images/pool-12.webp" srcset="assets/images/thumbs/pool-12-640.webp 640w, assets/images/pool-12.webp 836w" sizes="(max-width: 760px) 92vw, 420px" alt="Aquasport hybrid above-ground pool with stone surround" loading="lazy" width="836" height="627" decoding="async"/>
+            <div class="image-caption">Aquasport hybrid pool with stone surround</div>
+          </article>
+          <article class="image-card" data-category="above-ground new-build">
+            <img src="assets/images/pool-07.webp" srcset="assets/images/thumbs/pool-07-640.webp 640w, assets/images/pool-07.webp 1280w" sizes="(max-width: 760px) 92vw, 420px" alt="Round above-ground pool with a retaining wall" loading="lazy" width="1280" height="960" decoding="async"/>
+            <div class="image-caption">Above-ground pool with retaining wall</div>
+          </article>
+          <article class="image-card" data-category="in-ground new-build">
+            <img src="assets/images/pool-11.webp" srcset="assets/images/thumbs/pool-11-640.webp 640w, assets/images/pool-11.webp 1280w" sizes="(max-width: 760px) 92vw, 420px" alt="Residential backyard pool installation surrounded by woods" loading="lazy" width="1280" height="960" decoding="async"/>
+            <div class="image-caption">Wooded backyard pool installation</div>
+          </article>
+          <article class="image-card" data-category="fiberglass in-ground construction splash-pad">
+            <img src="assets/images/pool-01.webp" srcset="assets/images/thumbs/pool-01-640.webp 640w, assets/images/pool-01.webp 1280w" sizes="(max-width: 760px) 92vw, 420px" alt="Fiberglass in-ground pool with splash pad under construction" loading="lazy" width="1280" height="960" decoding="async"/>
+            <div class="image-caption">Fiberglass splash-pad build in progress</div>
+          </article>
+          <article class="image-card" data-category="vinyl-liner liner-replacement construction">
+            <img src="assets/images/pool-03.webp" srcset="assets/images/thumbs/pool-03-640.webp 640w, assets/images/pool-03.webp 1280w" sizes="(max-width: 760px) 92vw, 420px" alt="Vinyl liner replacement in progress" loading="lazy" width="1280" height="960" decoding="async"/>
+            <div class="image-caption">Vinyl liner replacement in progress</div>
+          </article>
+          <article class="image-card" data-category="vinyl-liner liner-replacement construction">
+            <img src="assets/images/pool-10.webp" srcset="assets/images/thumbs/pool-10-640.webp 640w, assets/images/pool-10.webp 1280w" sizes="(max-width: 760px) 92vw, 420px" alt="Vinyl liner pool interior during replacement" loading="lazy" width="1280" height="960" decoding="async"/>
+            <div class="image-caption">Custom vinyl liner install</div>
+          </article>
+          <article class="image-card" data-category="above-ground construction">
+            <img src="assets/images/pool-04.webp" srcset="assets/images/thumbs/pool-04-640.webp 640w, assets/images/pool-04.webp 836w" sizes="(max-width: 760px) 92vw, 420px" alt="Above-ground pool installation with equipment system" loading="lazy" width="836" height="627" decoding="async"/>
+            <div class="image-caption">Above-ground pump &amp; filter setup</div>
+          </article>
+          <article class="image-card" data-category="above-ground hybrid construction">
+            <img src="assets/images/pool-05.webp" srcset="assets/images/thumbs/pool-05-640.webp 640w, assets/images/pool-05.webp 960w" sizes="(max-width: 760px) 92vw, 420px" alt="Hybrid Oasis above-ground pool, partially recessed with stone border" loading="lazy" width="960" height="1280" decoding="async"/>
+            <div class="image-caption">Hybrid Oasis — 27–30 in. max recess</div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section clinic reveal">
-      <div class="container clinic-card">
+    <section class="cta-band reveal">
+      <div class="container cta-band-inner">
         <div>
           <p class="eyebrow">Want a closer look?</p>
-          <h2>Let us share full project albums.</h2>
-          <p class="section-sub">Request a gallery walkthrough or schedule a site visit to see materials in person.</p>
+          <h2>Walk through finish boards and full project albums in person.</h2>
+          <p class="section-sub">Schedule a Franklinton showroom visit or property walkthrough to compare liners, shells, and coping options.</p>
         </div>
-        <div class="clinic-details">
-          <ul>
-            <li>Photo galleries and finish boards</li>
-            <li>Before and after renovation sets</li>
-            <li>On-site tours for active builds</li>
-          </ul>
-          <a class="btn btn-secondary" href="contact.html">Request Gallery Access</a>
+        <div class="hero-actions" style="margin-top:0">
+          <a class="btn btn-primary" href="contact.html">Schedule a Showroom Visit</a>
+          <a class="btn btn-ghost" href="calculator.html">Estimate Pool Cost</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
+    <footer class="site-footer">
     <div class="container">
       <div class="footer-inner">
         <div>
           <div class="brand">
-            <img src="assets/images/logo.png" alt="US-1 Pools logo" width="2500" height="1029" />
-            <span class="brand-name">US-1 Pools</span>
+            <span class="footer-wordmark">US-1 Pools</span>
+            <span class="footer-submark">Franklinton, NC &middot; Est. 2015</span>
           </div>
-          <p class="footer-tagline">Sales, service, and installation for above-ground pools, fiberglass in-ground shells, vinyl liner replacements, and hot tubs across Franklin and surrounding counties.</p>
+          <p class="footer-tagline">Sales, service, and installation for above-ground pools, in-ground builds, vinyl liner replacements, hot tubs, swim spas, and Chill Therapy cold plunges across Franklin and surrounding counties.</p>
           <div class="footer-social">
             <a href="https://www.facebook.com/us1pools" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
             <a href="https://www.youtube.com/@US-1Pools" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
           </div>
         </div>
         <div class="footer-links">
-          <span class="footer-links-heading">Quick links</span>
-          <a href="about.html">About</a>
-          <a href="pools.html">Pools &amp; Spas</a>
-          <a href="services.html">Services</a>
-          <a href="gallery.html">Gallery</a>
+          <span class="footer-links-heading">Pools &amp; Spas</span>
+          <a href="pools.html">View All Options</a>
+          <a href="above-ground.html">Above-Ground Pools</a>
+          <a href="in-ground.html">In-Ground Pools</a>
+          <a href="hot-tubs.html">Hot Tubs &amp; Swim Spas</a>
+          <a href="chill.html">Chill Therapy Series</a>
+          <a href="liners.html">Vinyl Liners</a>
+        </div>
+        <div class="footer-links">
+          <span class="footer-links-heading">Resources</span>
+          <a href="services.html">Services &amp; Repairs</a>
+          <a href="calculator.html">Pool Cost Calculator</a>
+          <a href="gallery.html">Project Gallery</a>
           <a href="videos.html">How-To Videos</a>
-          <a href="contact.html">Contact</a>
+          <a href="guides/pool-care.html">Pool Care Guide</a>
+          <a href="faq.html">FAQ</a>
+          <a href="about.html">About Us</a>
         </div>
         <div class="footer-meta">
-          <span class="footer-meta-heading">Get in touch</span>
+          <span class="footer-meta-heading">Visit &amp; Contact</span>
           <div class="footer-contact">
-            <div>3453 US Hwy 1 South</div>
-            <div>Franklinton, NC 27525</div>
-            <div><a href="tel:9194410033">919.441.0033</a></div>
+            <div>3453 US Hwy 1 South, Franklinton, NC 27525</div>
+            <div>Primary: <a href="tel:9194410033">919.441.0033</a></div>
+            <div>Secondary: <a href="tel:9198640277">919.864.0277</a></div>
             <div><a href="mailto:us1pools@gmail.com">us1pools@gmail.com</a></div>
-            <div data-seasonal>M-Th 11-3 &middot; Fri 11-5 &middot; Sat 10-5 &middot; Sun 12-3</div>
+            <div data-seasonal>Closed for the winter starting November 1. We&#8217;ll post spring hours when we reopen.</div>
           </div>
           <a class="btn btn-primary footer-quote-btn" href="contact.html">Get a Free Quote</a>
         </div>
       </div>
       <div class="footer-bottom">
         <span>&copy; 2026 US-1 Pools. All rights reserved.</span>
-        <a href="privacy-policy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-        <a href="payment.html" class="footer-pay-link">Pay Online</a>
+        <div class="footer-bottom-links">
+          <a href="privacy-policy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+          <a href="payment.html">Pay Online</a>
+        </div>
       </div>
     </div>
   </footer>
 
   <script defer data-domain="us1pools.com" src="https://plausible.io/js/script.js"></script>
-  <script src="script.js"></script>
-  <script src="gallery.js"></script>
+  <script src="/script.js" defer></script>
+  <script src="/gallery.js" defer></script>
   <script type="application/ld+json">
     {
           "@context": "https://schema.org",
@@ -256,6 +287,5 @@
           ]
     }
   </script>
-<script src="/scripts/scroll-reveal.js"></script>
 </body>
 </html>

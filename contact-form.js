@@ -4,12 +4,33 @@
   const contactForm = document.getElementById("contactForm");
   if (!contactForm) return;
 
+  // Pre-fill from calculator or product CTA query parameters
+  const params = new URLSearchParams(window.location.search);
+  const presetProject = params.get("project");
+  const presetNote = params.get("note");
+
+  if (presetProject) {
+    const projectSelect = contactForm.querySelector('select[name="project"]');
+    if (projectSelect) {
+      const match = Array.from(projectSelect.options).find(
+        (opt) => opt.value.toLowerCase() === presetProject.toLowerCase() || opt.textContent.toLowerCase() === presetProject.toLowerCase()
+      );
+      if (match) projectSelect.value = match.value;
+    }
+  }
+
+  if (presetNote) {
+    const detailsField = contactForm.querySelector('textarea[name="details"]');
+    if (detailsField && !detailsField.value) {
+      detailsField.value = presetNote.slice(0, 600);
+    }
+  }
+
   const readResponsePayload = async (response) => {
     const contentType = response.headers.get("content-type") || "";
     if (contentType.includes("application/json")) {
       return response.json();
     }
-
     const text = await response.text();
     return { error: text.trim() };
   };
@@ -53,4 +74,3 @@
     }
   });
 })();
-

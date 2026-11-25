@@ -18,6 +18,7 @@ const ALLOWED_PROJECTS = new Set([
   "Above ground pool",
   "In-ground pool",
   "Hot tub / spa",
+  "Chill Therapy cold plunge",
   "Service / maintenance",
   "Equipment upgrade",
   "Retail / water testing",
