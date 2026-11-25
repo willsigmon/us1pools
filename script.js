@@ -101,6 +101,7 @@
     if (header) {
       header.classList.toggle("scrolled", y > 24);
     }
+    document.body.classList.toggle("scrolled-past-fold", y > 220);
   };
 
   const onScroll = () => {

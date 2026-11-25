@@ -3060,7 +3060,8 @@
     }
 
     .brand img {
-      width: 126px;
+      width: 124px;
+      margin-top: 2px;
     }
 
     .header-mobile-call {
@@ -3191,14 +3192,25 @@
     }
 
     .chat-widget {
-      bottom: 0.7rem;
-      right: 0.7rem;
+      bottom: 0.75rem;
+      right: 0.75rem;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(10px);
+      transition: opacity var(--dur-med) var(--ease-out), transform var(--dur-med) var(--ease-out);
+    }
+
+    body.scrolled-past-fold .chat-widget,
+    .chat-widget:has(.chat-panel.open) {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
     }
 
     .chat-toggle {
       width: 44px;
       height: 44px;
-      opacity: 0.92;
+      opacity: 0.94;
     }
 
     .chat-toggle svg {
