@@ -86,10 +86,18 @@
 
   const floatingCta = document.getElementById("floatingCta");
 
-  const onScroll = () => {
+  let scrollTicking = false;
+  let cachedDocHeight = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+
+  const updateMetrics = () => {
+    cachedDocHeight = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+  };
+  window.addEventListener("resize", updateMetrics, { passive: true });
+
+  const applyScrollState = () => {
+    scrollTicking = false;
     const scrollY = window.scrollY;
-    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-    const progress = docHeight > 0 ? scrollY / docHeight : 0;
+    const progress = Math.min(Math.max(scrollY / cachedDocHeight, 0), 1);
     progressBar.style.transform = "scaleX(" + progress + ")";
 
     if (header) {
@@ -98,7 +106,14 @@
 
     if (floatingCta) {
       const showAfter = window.innerHeight * 0.8;
-      floatingCta.classList.toggle("visible", scrollY > showAfter);
+      const isVisible = scrollY > showAfter;
+      floatingCta.classList.toggle("visible", isVisible);
+      floatingCta.setAttribute("aria-hidden", String(!isVisible));
+      const ctaLink = floatingCta.querySelector("a");
+      if (ctaLink) {
+        if (isVisible) ctaLink.removeAttribute("tabindex");
+        else ctaLink.setAttribute("tabindex", "-1");
+      }
     }
 
     if (brandLogo) {
@@ -107,7 +122,7 @@
       brandLogo.style.setProperty("--logo-scroll-rotate", (-drift * 0.3) + "deg");
     }
 
-    /* Water → dry transition: wet fades out, dry fades in */
+    /* Water -> dry travertine transition */
     const dryStart = 0.4;
     const dryEnd = 0.85;
     const dryProgress = Math.min(Math.max((progress - dryStart) / (dryEnd - dryStart), 0), 1);
@@ -115,31 +130,33 @@
     scrollBgDry.style.opacity = String(dryProgress);
   };
 
+  const onScroll = () => {
+    if (!scrollTicking) {
+      scrollTicking = true;
+      window.requestAnimationFrame(applyScrollState);
+    }
+  };
+
   window.addEventListener("scroll", onScroll, { passive: true });
-  onScroll();
+  applyScrollState();
 
-  /* ── Water Texture Overlay ─────────────────────────────── */
-  const waterGrain = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-  waterGrain.setAttribute("class", "water-grain");
-  waterGrain.setAttribute("aria-hidden", "true");
-  const waterFilter = document.createElementNS("http://www.w3.org/2000/svg", "filter");
-  waterFilter.setAttribute("id", "water-texture");
-  const turbulence = document.createElementNS("http://www.w3.org/2000/svg", "feTurbulence");
-  turbulence.setAttribute("type", "fractalNoise");
-  turbulence.setAttribute("baseFrequency", "0.9");
-  turbulence.setAttribute("numOctaves", "4");
-  turbulence.setAttribute("stitchTiles", "stitch");
-  waterFilter.appendChild(turbulence);
-  waterGrain.appendChild(waterFilter);
-  const waterRect = document.createElementNS("http://www.w3.org/2000/svg", "rect");
-  waterRect.setAttribute("width", "100%");
-  waterRect.setAttribute("height", "100%");
-  waterRect.setAttribute("filter", "url(#water-texture)");
-  waterGrain.appendChild(waterRect);
-  document.body.appendChild(waterGrain);
-
-  /* ── Caustic Light Patches (pool floor refraction) ─────── */
   const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ── Click-to-Load Editorial YouTube Facades (/videos) ─── */
+  document.querySelectorAll(".video-facade[data-yt-id]").forEach((facade) => {
+    facade.addEventListener("click", () => {
+      const id = facade.getAttribute("data-yt-id");
+      const title = facade.getAttribute("data-yt-title") || "US-1 Pools video";
+      if (!id || !/^[a-zA-Z0-9_-]{6,20}$/.test(id)) return;
+      const iframe = document.createElement("iframe");
+      iframe.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(id) + "?autoplay=1&rel=0";
+      iframe.title = title;
+      iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+      iframe.allowFullscreen = true;
+      iframe.loading = "eager";
+      facade.replaceWith(iframe);
+    });
+  });
 
   /* ── Lightweight Haptic Feedback ───────────────────────── */
   const HAPTIC_PATTERNS = {
@@ -159,51 +176,24 @@
     navigator.vibrate(pattern);
   });
 
-  if (brand && brandLogo && !prefersReduced) {
-    brand.addEventListener("pointermove", (event) => {
-      const bounds = brand.getBoundingClientRect();
-      const offsetX = event.clientX - bounds.left - bounds.width / 2;
-      const offsetY = event.clientY - bounds.top - bounds.height / 2;
-      const translateX = Math.max(Math.min(offsetX * 0.08, 10), -10);
-      const translateY = Math.max(Math.min(offsetY * 0.08, 8), -8);
-      const rotateY = Math.max(Math.min(offsetX * 0.08, 8), -8);
-      const rotateX = Math.max(Math.min(offsetY * -0.08, 8), -8);
-
-      brandLogo.style.setProperty("--logo-hover-x", translateX + "px");
-      brandLogo.style.setProperty("--logo-hover-y", translateY + "px");
-      brandLogo.style.setProperty("--logo-hover-rotate-x", rotateX + "deg");
-      brandLogo.style.setProperty("--logo-hover-rotate-y", rotateY + "deg");
-    });
-
-    brand.addEventListener("pointerleave", () => {
-      brandLogo.style.setProperty("--logo-hover-x", "0px");
-      brandLogo.style.setProperty("--logo-hover-y", "0px");
-      brandLogo.style.setProperty("--logo-hover-rotate-x", "0deg");
-      brandLogo.style.setProperty("--logo-hover-rotate-y", "0deg");
-    });
-  }
-
-  if (!prefersReduced) {
-    const CAUSTIC_COUNT = 10;
-    const causticContainer = document.createDocumentFragment();
-
-    for (let i = 0; i < CAUSTIC_COUNT; i++) {
-      const patch = document.createElement("div");
-      patch.className = "caustic";
-      const w = 80 + Math.random() * 180;
-      const h = 50 + Math.random() * 120;
-      patch.style.width = w + "px";
-      patch.style.height = h + "px";
-      patch.style.left = (Math.random() * 100) + "%";
-      patch.style.bottom = (-h) + "px";
-      patch.style.animationDuration = (18 + Math.random() * 24) + "s";
-      patch.style.animationDelay = (Math.random() * 14) + "s";
-      const hue = 190 + Math.random() * 30;
-      const lightness = 55 + Math.random() * 15;
-      patch.style.background = "radial-gradient(ellipse at " + (30 + Math.random() * 40) + "% " + (30 + Math.random() * 40) + "%, hsla(" + hue + ", 60%, " + lightness + "%, 0.2) 0%, hsla(" + hue + ", 50%, " + lightness + "%, 0.08) 40%, transparent 70%)";
-      causticContainer.appendChild(patch);
-    }
-    document.body.appendChild(causticContainer);
+  /* ── Idle-load WebGL2 Pool-Water Sunlight Caustic Wash ─── */
+  if (document.querySelector(".hero") && !prefersReduced) {
+    const loadCaustics = () => {
+      if (document.querySelector('script[src="/caustic-field.js"]')) return;
+      const s = document.createElement("script");
+      s.src = "/caustic-field.js";
+      s.defer = true;
+      document.body.appendChild(s);
+    };
+    const scheduleCaustics = () => {
+      if (typeof window.requestIdleCallback === "function") {
+        window.requestIdleCallback(loadCaustics, { timeout: 2000 });
+      } else {
+        window.setTimeout(loadCaustics, 600);
+      }
+    };
+    if (document.readyState === "complete") scheduleCaustics();
+    else window.addEventListener("load", scheduleCaustics, { once: true });
   }
 
   /* ── Stagger Children Setup (must run before observer) ── */
@@ -363,7 +353,23 @@
   chatHeader.className = "chat-header";
   const avatar = document.createElement("div");
   avatar.className = "chat-header-avatar";
-  avatar.textContent = "\uD83C\uDF0A";
+  const avatarSvg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  avatarSvg.setAttribute("viewBox", "0 0 24 24");
+  avatarSvg.setAttribute("width", "20");
+  avatarSvg.setAttribute("height", "20");
+  avatarSvg.setAttribute("fill", "none");
+  avatarSvg.setAttribute("stroke", "currentColor");
+  avatarSvg.setAttribute("stroke-width", "2");
+  avatarSvg.setAttribute("stroke-linecap", "round");
+  avatarSvg.setAttribute("stroke-linejoin", "round");
+  avatarSvg.setAttribute("aria-hidden", "true");
+  const wave1 = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  wave1.setAttribute("d", "M2 10c2-2 4-2 6 0s4 2 6 0 4-2 6 0");
+  const wave2 = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  wave2.setAttribute("d", "M2 15c2-2 4-2 6 0s4 2 6 0 4-2 6 0");
+  avatarSvg.appendChild(wave1);
+  avatarSvg.appendChild(wave2);
+  avatar.appendChild(avatarSvg);
   const headerInfo = document.createElement("div");
   headerInfo.className = "chat-header-info";
   const headerTitle = document.createElement("h4");
@@ -695,13 +701,23 @@ TOOL CALLING CAPABILITIES:
           setTimeout(() => {
             const card = document.createElement("div");
             card.className = "chat-calculation-card";
-            card.innerHTML = `
-              <div class="chat-calc-title">🏊 Estimated Price Range</div>
-              <div class="chat-calc-desc">${calc.description}</div>
-              <div class="chat-calc-price">${calc.formattedEstimate}</div>
-              <div class="chat-calc-footnote">This is a rough estimate. For an accurate quote, drop by our showroom or click below!</div>
-              <a href="/contact.html" class="chat-calc-btn">Request a Final Quote</a>
-            `;
+            const titleEl = document.createElement("div");
+            titleEl.className = "chat-calc-title";
+            titleEl.textContent = "Estimated Price Range";
+            const descEl = document.createElement("div");
+            descEl.className = "chat-calc-desc";
+            descEl.textContent = String(calc.description || "");
+            const priceEl = document.createElement("div");
+            priceEl.className = "chat-calc-price";
+            priceEl.textContent = String(calc.formattedEstimate || "");
+            const footEl = document.createElement("div");
+            footEl.className = "chat-calc-footnote";
+            footEl.textContent = "This is a rough estimate. For an accurate quote, drop by our showroom or click below.";
+            const ctaEl = document.createElement("a");
+            ctaEl.href = "/contact";
+            ctaEl.className = "chat-calc-btn";
+            ctaEl.textContent = "Request a Final Quote";
+            card.append(titleEl, descEl, priceEl, footEl, ctaEl);
             chatMessages.appendChild(card);
             chatMessages.scrollTop = chatMessages.scrollHeight;
           }, 800);
@@ -717,7 +733,7 @@ TOOL CALLING CAPABILITIES:
       const index = parseInt(galleryMatch[1], 10);
       setTimeout(() => {
         window.dispatchEvent(new CustomEvent("us1-pools-open-lightbox", { detail: { index } }));
-        addMessage("✨ Opened the gallery lightbox for you!", "bot");
+        addMessage("Opened the gallery lightbox for you.", "bot");
       }, 800);
     }
 
@@ -731,13 +747,13 @@ TOOL CALLING CAPABILITIES:
       
       if (window.US1PoolsMCP) {
         try {
-          addMessage("📝 Submitting your quote request to our sales team...", "bot");
+          addMessage("Submitting your quote request to our sales team...", "bot");
           window.US1PoolsMCP.submitContactRequest({ name, email, phone, message }).then(result => {
             setTimeout(() => {
               if (result.success) {
-                addMessage("✅ Inquiry submitted successfully! Shayne or the team will get in touch with you shortly.", "bot");
+                addMessage("Inquiry submitted successfully. Shayne or the team will get in touch with you shortly.", "bot");
               } else {
-                 addMessage(`❌ Submission failed: ${result.message}. Please call us at 919.441.0033!`, "bot");
+                addMessage(`Submission failed: ${result.message}. Please call us at 919.441.0033.`, "bot");
               }
             }, 800);
           });
@@ -846,51 +862,4 @@ TOOL CALLING CAPABILITIES:
   quickActions.querySelectorAll(".chat-quick-btn").forEach((btn) => {
     btn.addEventListener("click", () => sendChatMessage(btn.dataset.msg));
   });
-
-  /* ── Add Interactive Classes to Existing Elements ───── */
-  document.querySelectorAll(".service-card, .list-card, .video-card, .highlight, .trust-item, .stat").forEach((card) => {
-    card.classList.add("hover-lift", "card-shine");
-  });
-
-  document.querySelectorAll(".image-card").forEach((card) => {
-    card.classList.add("card-shine");
-  });
-
-  document.querySelectorAll(".btn-primary").forEach((btn) => {
-    btn.classList.add("magnetic-btn");
-  });
-
-  document.querySelectorAll(".clinic-card").forEach((card) => {
-    card.classList.add("tilt-card");
-  });
-
-/* ── Cookie Consent Banner ─────────────────────────────── */
-const cookieBanner = document.createElement("div");
-cookieBanner.className = "cookie-banner";
-cookieBanner.setAttribute("role", "region");
-cookieBanner.setAttribute("aria-label", "Cookie consent");
-
-const cookieText = document.createElement("p");
-cookieText.innerHTML = 'We use minimal cookies for payment processing. We use <a href="https://plausible.io" target="_blank" rel="noopener noreferrer">Plausible Analytics</a> which is cookie-free. <a href="/privacy-policy.html">Privacy Policy</a>';
-
-const cookieActions = document.createElement("div");
-cookieActions.className = "cookie-banner-actions";
-
-const acceptBtn = document.createElement("button");
-acceptBtn.type = "button";
-acceptBtn.className = "btn-accept";
-acceptBtn.textContent = "Got it";
-acceptBtn.addEventListener("click", () => {
-  localStorage.setItem("us1pools_cookie_consent", "accepted");
-  cookieBanner.classList.remove("is-visible");
-});
-
-cookieActions.appendChild(acceptBtn);
-cookieBanner.appendChild(cookieText);
-cookieBanner.appendChild(cookieActions);
-document.body.appendChild(cookieBanner);
-
-if (!localStorage.getItem("us1pools_cookie_consent")) {
-  setTimeout(() => cookieBanner.classList.add("is-visible"), 1500);
-}
 })();

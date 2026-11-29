@@ -42,9 +42,6 @@
 <body data-page="home">
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <div class="bg-orb orb-1" aria-hidden="true"></div>
-  <div class="bg-orb orb-2" aria-hidden="true"></div>
-  <div class="bg-orb orb-3" aria-hidden="true"></div>
 
   <header class="site-header" id="top">
     <div class="container header-inner">
@@ -123,7 +120,7 @@
             </div>
           </div>
         </div>
-        <div class="hero-media" aria-hidden="true">
+        <div class="hero-media">
           <figure class="image-card">
             <img src="assets/images/customer-pool-sunset.webp" alt="Steel wall in-ground pool at sunset installed by US-1 Pools" loading="eager" fetchpriority="high" width="1800" height="1350" />
             <span class="image-caption">Steel wall in-ground pool at sunset</span>
@@ -145,7 +142,7 @@
         </div>
         <div class="trust-item">
           <strong>Financing options</strong>
-          <p>Ask about LightStream and HFS programs.</p>
+          <p>Ask about HFS financing programs.</p>
         </div>
         <div class="trust-item">
           <strong>Service area</strong>
@@ -414,34 +411,34 @@
         <h2>Serving 7 communities across Franklin &amp; surrounding counties</h2>
         <p class="section-sub">From our Franklinton shop, we're within 30 minutes of your backyard.</p>
         <div class="areas-grid">
-          <div class="area-card">
+          <a class="area-card" href="areas/franklinton.html">
             <strong>Franklinton</strong>
             <span>Franklin County — HQ</span>
-          </div>
-          <div class="area-card">
+          </a>
+          <a class="area-card" href="areas/wake-forest.html">
             <strong>Wake Forest</strong>
             <span>Wake County</span>
-          </div>
-          <div class="area-card">
+          </a>
+          <a class="area-card" href="areas/youngsville.html">
             <strong>Youngsville</strong>
             <span>Franklin County</span>
-          </div>
-          <div class="area-card">
+          </a>
+          <a class="area-card" href="areas/louisburg.html">
             <strong>Louisburg</strong>
             <span>Franklin County</span>
-          </div>
-          <div class="area-card">
+          </a>
+          <a class="area-card" href="areas/raleigh.html">
             <strong>Raleigh</strong>
             <span>Wake County</span>
-          </div>
-          <div class="area-card">
+          </a>
+          <a class="area-card" href="areas/durham.html">
             <strong>Durham</strong>
             <span>Durham County</span>
-          </div>
-          <div class="area-card">
+          </a>
+          <a class="area-card" href="areas/henderson.html">
             <strong>Henderson</strong>
             <span>Vance County</span>
-          </div>
+          </a>
         </div>
         <div class="section-cta">
           <a class="btn btn-primary" data-haptic="nudge" href="contact.html">Get a Free Quote</a>
@@ -509,6 +506,9 @@
           <a href="gallery.html">Gallery</a>
           <a href="videos.html">How-To Videos</a>
           <a href="contact.html">Contact</a>
+                  <a href="/calculator">Pool Cost Calculator</a>
+          <a href="/faq">FAQ</a>
+          <a href="/guides/pool-care">Pool Care Guide</a>
         </div>
         <div class="footer-meta">
           <span class="footer-meta-heading">Get in touch</span>
@@ -536,18 +536,13 @@
   </div>
 
   <script defer data-domain="us1pools.com" src="https://plausible.io/js/script.js"></script>
-  <script src="script.js"></script>
+  <script src="script.js" defer></script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
       "name": "US-1 Pools",
-      "url": "https://www.us1pools.com",
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": "https://www.us1pools.com/?s={search_term_string}",
-        "query-input": "required name=search_term_string"
-      }
+      "url": "https://www.us1pools.com"
     }
   </script>
   <script type="application/ld+json">
@@ -611,7 +606,6 @@
           { "@type": "OfferCatalog", "name": "Pool Installation", "itemListElement": [
             { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Above-Ground Pool Installation" } },
             { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "In-Ground Pool Installation" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "In-Ground Pool Installation" } },
             { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hot Tub & Swim Spa Installation" } }
           ]},
           { "@type": "OfferCatalog", "name": "Pool Maintenance & Repair", "itemListElement": [
@@ -655,6 +649,5 @@
     }
   </script>
 
-<script src="/scripts/scroll-reveal.js"></script>
 </body>
 </html>

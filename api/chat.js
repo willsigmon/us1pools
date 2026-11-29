@@ -1,9 +1,11 @@
 import {
   enforceRateLimit,
   isAllowedOrigin,
+  isBodyWithinLimit,
   jsonError,
   normalizeText,
   setApiHeaders,
+  verifyTurnstile,
 } from "./_utils.js";
 
 const SYSTEM_PROMPT = `You are the US-1 Pools virtual assistant. You help customers learn about pools, hot tubs, services, and getting started.
@@ -91,6 +93,10 @@ export default async function handler(req, res) {
     return jsonError(res, 403, "Forbidden");
   }
 
+  if (!isBodyWithinLimit(req)) {
+    return jsonError(res, 413, "Request payload too large");
+  }
+
   const rateLimit = enforceRateLimit(req, res, {
     namespace: "chat",
     windowMs: 10 * 60 * 1000,
@@ -101,6 +107,11 @@ export default async function handler(req, res) {
   }
 
   const body = req.body && typeof req.body === "object" ? req.body : {};
+  const turnstile = await verifyTurnstile(body.turnstileToken || body["cf-turnstile-response"], { req });
+  if (!turnstile.ok) {
+    return jsonError(res, 400, turnstile.error);
+  }
+
   const message = normalizeText(body.message, MAX_MESSAGE_LENGTH);
   const history = Array.isArray(body.history) ? body.history : [];
 
@@ -129,7 +140,7 @@ export default async function handler(req, res) {
   try {
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 15000);
-    const modelName = process.env.GEMINI_MODEL || "gemini-3.1-pro-preview";
+    const modelName = process.env.GEMINI_MODEL || "gemini-2.5-flash";
     const response = await fetch(
       `https://generativelanguage.googleapis.com/v1beta/models/${modelName}:generateContent?key=${apiKey}`,
       {

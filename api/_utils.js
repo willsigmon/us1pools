@@ -1,5 +1,13 @@
 const GLOBAL_RATE_LIMITS = globalThis.__us1poolsRateLimits ??= new Map();
 
+const ALLOWED_ORIGINS = new Set([
+  "https://www.us1pools.com",
+  "https://us1pools.com",
+]);
+
+const TURNSTILE_VERIFY_URL = "https://challenges.cloudflare.com/turnstile/v0/siteverify";
+export const MAX_API_BODY_BYTES = 16 * 1024;
+
 export function setApiHeaders(res) {
   if (typeof res?.setHeader !== "function") return;
   res.setHeader("Cache-Control", "no-store, max-age=0");
@@ -18,7 +26,7 @@ export function getHeader(req, name) {
 }
 
 export function getClientIp(req) {
-  const forwardedFor = getHeader(req, "x-forwarded-for");
+  const forwardedFor = getHeader(req, "x-vercel-forwarded-for") || getHeader(req, "x-forwarded-for");
   if (forwardedFor) {
     return forwardedFor.split(",")[0].trim();
   }
@@ -31,21 +39,84 @@ export function getClientIp(req) {
   );
 }
 
-export function isAllowedOrigin(req) {
+export function isAllowedOrigin(req, env = process.env) {
   const origin = getHeader(req, "origin");
-  if (!origin) return true;
+  const isProd = String(env.VERCEL_ENV || "").toLowerCase() === "production";
+
+  if (!origin) {
+    return !isProd;
+  }
+
+  if (ALLOWED_ORIGINS.has(origin)) return true;
+  if (/^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin)) return true;
 
   try {
     const originUrl = new URL(origin);
+    if (String(env.VERCEL_ENV || "").toLowerCase() === "preview" && originUrl.protocol === "https:" && originUrl.hostname.endsWith(".vercel.app")) {
+      return true;
+    }
+
     const requestHost =
       getHeader(req, "x-forwarded-host") ||
       getHeader(req, "host");
 
-    if (!requestHost) return true;
-
+    if (!requestHost) return false;
     return originUrl.host === requestHost;
   } catch {
     return false;
+  }
+}
+
+export function isBodyWithinLimit(req, maxBytes = MAX_API_BODY_BYTES) {
+  const contentLength = Number(getHeader(req, "content-length") || 0);
+  if (contentLength > maxBytes) return false;
+  if (typeof req?.body === "string") {
+    return Buffer.byteLength(req.body, "utf8") <= maxBytes;
+  }
+  if (req?.body && typeof req.body === "object") {
+    try {
+      return Buffer.byteLength(JSON.stringify(req.body), "utf8") <= maxBytes;
+    } catch {
+      return false;
+    }
+  }
+  return true;
+}
+
+export async function verifyTurnstile(token, { req, env = process.env, fetchImpl = fetch } = {}) {
+  const secret = String(env.TURNSTILE_SECRET_KEY || "").trim();
+  if (!secret) {
+    return { ok: true, skipped: true };
+  }
+
+  const cleaned = normalizeText(token, 4096);
+  if (!cleaned) {
+    return { ok: false, error: "Security verification required. Please try again." };
+  }
+
+  const form = new URLSearchParams();
+  form.set("secret", secret);
+  form.set("response", cleaned);
+  const ip = req ? getClientIp(req) : "";
+  if (ip && ip !== "unknown") form.set("remoteip", ip);
+
+  try {
+    const response = await fetchImpl(TURNSTILE_VERIFY_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: form.toString(),
+      signal: typeof AbortSignal !== "undefined" && AbortSignal.timeout ? AbortSignal.timeout(5000) : undefined,
+    });
+    if (!response.ok) {
+      return { ok: false, error: "Security verification failed. Please retry." };
+    }
+    const data = await response.json().catch(() => null);
+    if (!data || data.success !== true) {
+      return { ok: false, error: "Security verification did not pass. Please retry." };
+    }
+    return { ok: true, skipped: false };
+  } catch {
+    return { ok: false, error: "Could not complete security verification." };
   }
 }
 
@@ -79,6 +150,13 @@ export function isValidEmail(email) {
 
 export function enforceRateLimit(req, res, { namespace, windowMs, maxRequests }) {
   const now = Date.now();
+  if (GLOBAL_RATE_LIMITS.size > 1000) {
+    for (const [k, stamps] of GLOBAL_RATE_LIMITS.entries()) {
+      const fresh = stamps.filter((ts) => now - ts < windowMs);
+      if (fresh.length) GLOBAL_RATE_LIMITS.set(k, fresh);
+      else GLOBAL_RATE_LIMITS.delete(k);
+    }
+  }
   const key = `${namespace}:${getClientIp(req)}`;
   const existing = GLOBAL_RATE_LIMITS.get(key) ?? [];
   const recent = existing.filter((timestamp) => now - timestamp < windowMs);
