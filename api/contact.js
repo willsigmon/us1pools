@@ -7,11 +7,13 @@ import {
   digitsOnly,
   enforceRateLimit,
   isAllowedOrigin,
+  isBodyWithinLimit,
   isValidEmail,
   jsonError,
   normalizeMultilineText,
   normalizeText,
   setApiHeaders,
+  verifyTurnstile,
 } from "./_utils.js";
 
 const ALLOWED_PROJECTS = new Set([
@@ -52,6 +54,10 @@ export default async function handler(req, res) {
     return jsonError(res, 403, "Forbidden");
   }
 
+  if (!isBodyWithinLimit(req)) {
+    return jsonError(res, 413, "Request payload too large");
+  }
+
   const rateLimit = enforceRateLimit(req, res, {
     namespace: "contact",
     windowMs: 30 * 60 * 1000,
@@ -73,6 +79,8 @@ export default async function handler(req, res) {
     location,
     install_address: installAddress,
     website,
+    turnstileToken,
+    "cf-turnstile-response": cfTurnstileResponse,
   } = body;
 
   const cleanedName = normalizeText(name, 100);
@@ -116,6 +124,11 @@ export default async function handler(req, res) {
     return jsonError(res, 400, 'Invalid submission');
   }
 
+  const turnstile = await verifyTurnstile(turnstileToken || cfTurnstileResponse, { req });
+  if (!turnstile.ok) {
+    return jsonError(res, 400, turnstile.error);
+  }
+
   try {
     // Format email body
     const emailBody = `
@@ -152,7 +165,8 @@ Submitted: ${new Date().toLocaleString('en-US', { timeZone: 'America/New_York' }
           reply_to: cleanedEmail,
           subject: `New Contact: ${cleanedProject} - ${cleanedName}`,
           text: emailBody
-        })
+        }),
+        signal: typeof AbortSignal !== "undefined" && AbortSignal.timeout ? AbortSignal.timeout(8000) : undefined,
       });
 
       if (!resendResponse.ok) {

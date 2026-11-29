@@ -1,6 +1,6 @@
 # US-1 Pools — Full Site Content
 
-> Plain-text corpus of every public page on us1pools.com. Generated for AI crawlers and language models. Last build: 2026-05-14
+> Plain-text corpus of every public page on us1pools.com. Generated for AI crawlers and language models. Last build: 2026-11-29
 
 ## Home
 Source: https://www.us1pools.com/
@@ -56,7 +56,7 @@ We help customers navigate permit paperwork and county coordination.
 
 
 Financing options
-Ask about LightStream and HFS programs.
+Ask about HFS financing programs.
 
 
 Service area
@@ -911,7 +911,7 @@ We will measure your pool, help you pick a pattern, and handle the full installa
 
 On-site measurement and pattern selection
 Same-day installation for most pools
-Financing available through LightStream and HFS
+Financing available through HFS
 
 Get a Free Quote
 
@@ -1161,6 +1161,11 @@ Our most-watched video — a complete walkthrough of your pool's pump and filter
 
 
 
+Featured
+
+
+
+
 
 
 
@@ -1179,6 +1184,11 @@ Each video covers a specific pool care topic so you can find exactly what you ne
 
 
 
+
+11 min
+
+
+
 General Chemical Information
 Learn the basics of pool water chemistry — what to test, when to add chemicals, and how to keep your water balanced.
 11 min
@@ -1188,6 +1198,11 @@ Learn the basics of pool water chemistry — what to test, when to add chemicals
 
 
 
+
+
+
+
+12 min
 
 
 
@@ -1203,6 +1218,11 @@ Step-by-step guide to brushing, vacuuming, and skimming your pool for crystal-cl
 
 
 
+
+10 min
+
+
+
 Sanitation System Operation
 How your pool's sanitation system works — chlorine, salt, and oxygen-based options explained.
 10 min
@@ -1212,6 +1232,11 @@ How your pool's sanitation system works — chlorine, salt, and oxygen-based opt
 
 
 
+
+
+
+
+3 min
 
 
 
@@ -1227,6 +1252,11 @@ Automatic pool cleaners — types, setup, and tips for getting the most out of y
 
 
 
+
+3 min
+
+
+
 Protecting Your Pool's Investments
 How to protect your pool equipment and extend the life of pumps, filters, and liners.
 3 min
@@ -1236,6 +1266,11 @@ How to protect your pool equipment and extend the life of pumps, filters, and li
 
 
 
+
+
+
+
+3 min
 
 
 
@@ -1509,6 +1544,7 @@ Tell us about your issue or project idea
 
 
 
+
 Get a Free Quote
 
 ---
@@ -1531,7 +1567,7 @@ Financing
 
 
 Do you offer financing?
-Yes. Financing is available through LightStream and HFS for qualified buyers. Ask us for current options and requirements.
+Yes. Financing is available through HFS for qualified buyers. Ask us for current options and requirements.
 
 
 Where do you service?
@@ -1682,7 +1718,6 @@ Durham is the western edge of our service window — but worth the drive. We've 
 
 
 
-
 Durham's farther-but-faithful pool company
 We maintain weekly routes for a small set of long-term customers in 27707 and 27712, and we take new Durham installs on a 4-6 week consult window — enough time to walk the site, pull permits, and stage the build properly. The drive is longer; the work is the same: in-house crew, no subcontractors, quotes that match invoices.
 What we bring to Durham:
@@ -1707,7 +1742,6 @@ Trinity Park and Northgate
 South Durham: 27713
 
 Drive time: ~40 minutes from our Franklinton shop. New installs typically book a 4-6 week consult window.
-
 
 
 
@@ -1763,7 +1797,6 @@ This is home. Our showroom at 3453 US Hwy 1 South is the closest thing US-1 Pool
 
 
 
-
 Franklinton's hometown pool company
 Franklinton is home base. Our showroom and warehouse sit on US Hwy 1 South — neighbors stop in for chemicals, owners drop off water samples on the way home, and our crews stage from here every morning before fanning out across Franklin County. Same-day water testing, in-stock chemicals and parts, and a service window measured in minutes, not hours.
 What we bring to Franklinton:
@@ -1788,7 +1821,6 @@ NC-56 and US-1 corridors
 Adjacent rural Franklin County addresses
 
 Drive time: we're already here — 0 minutes from the shop.
-
 
 
 
@@ -1856,7 +1888,6 @@ Henderson and the Kerr Lake corridor sit at the northern edge of our service are
 
 
 
-
 Henderson and the Kerr Lake corridor
 We've done above-ground installs across the Vance County lakeshore, in-ground builds on the older Henderson estate lots, and we coordinate water testing with the Henderson YMCA's seasonal pool prep. Our crews handle the long drive by stacking Henderson and Louisburg work into the same day — efficiency means honest pricing.
 What we bring to Henderson:
@@ -1881,7 +1912,6 @@ Downtown Henderson and historic estate lots
 Vance County rural lake addresses
 
 Drive time: ~30 minutes north from our Franklinton shop.
-
 
 
 
@@ -1937,7 +1967,6 @@ Louisburg is the Franklin County seat and one of our oldest service areas. We wo
 
 
 
-
 Louisburg's pool company since 2015
 Permit coordination with Franklin County happens in Louisburg — the same building we file in — so paperwork moves fast on Louisburg projects. We've installed pools on Tar River lots that need engineered fill, in the College Park grid, and on acreage outside town with their own septic and well considerations.
 What we bring to Louisburg:
@@ -1962,7 +1991,6 @@ Tar River corridor
 Bunn outskirts and rural Franklin County
 
 Drive time: ~22 minutes from our Franklinton shop.
-
 
 
 
@@ -2010,17 +2038,16 @@ Henderson ~30 min · Vance County
 Source: https://www.us1pools.com/areas/raleigh.html
 
 Service Area
-Pool Services in Raleigh, NC
-Professional pool installation, maintenance, and repair serving Raleigh and nearby communities.
+Pool Sales, Service & Installation in Raleigh, NC
+From North Raleigh to Brier Creek and the Falls Lake corridor, we bring owner-led pool installs, service, and water care from our Franklinton shop.
 
 
 
 
 
 
-
-Raleigh's Trusted Pool Experts
-From our Franklinton location, US-1 Pools proudly serves homeowners and businesses throughout Raleigh, NC. Whether you're in North Raleigh, downtown, or the outskirts, we deliver the same quality installations and service that have made us a local favorite for over two decades.
+Raleigh's nearby pool company
+We serve Raleigh in focused routes from our US-1 shop, with the same in-house crew, clear scheduling, and practical site planning we use closer to home. Whether the project is a backyard install, seasonal maintenance, or equipment repair, the goal is simple: calm communication and work that matches the quote.
 What we bring to Raleigh:
 
 Complete above-ground and in-ground pool installations
@@ -2033,7 +2060,7 @@ Chemical testing and water care support
 
 
 
-Service Coverage in Raleigh
+Service coverage in Raleigh
 We regularly work in these Raleigh neighborhoods and zip codes:
 
 North Raleigh: 27609, 27615, 27614
@@ -2042,8 +2069,7 @@ West Raleigh: 27606, 27607, 27608
 Southeast Raleigh: 27610, 27612
 Brier Creek, Falls Lake areas
 
-Drive time: ~30 minutes from our Franklinton shop
-
+Drive time: ~30 minutes from our Franklinton shop. New installs are scheduled around route density, site access, and permit timing.
 
 
 
@@ -2067,22 +2093,22 @@ Call (919) 441-0033
 
 
 
-Why Raleigh Homeowners Choose US-1 Pools
+Why Raleigh homeowners choose US-1 Pools
 
 
-📍 Local & Reliable
-Based in nearby Franklinton, we're never far away when you need us.
+Nearby and reliable
+Based in Franklinton, we can support Raleigh projects without sending you through a franchise call center.
 
 
-🏆 20+ Years Experience
-Founded by industry veterans who know the local soil, climate, and code requirements.
+Experienced leadership
+Owners Shayne and Cathy Parrish bring decades of pool experience, CPO certification, and practical local build knowledge.
 
 
-💰 Transparent Pricing
+Transparent pricing
 No hidden fees. Clear quotes that match our final invoices.
 
 
-🔧 Full-Service Support
+Full-service support
 From design and permitting to installation and ongoing maintenance — we handle it all.
 
 
@@ -2105,7 +2131,6 @@ Source: https://www.us1pools.com/areas/wake-forest.html
 Service Area
 Pool Sales, Service & Installation in Wake Forest, NC
 Wake Forest backyards lean clay-heavy, which means our crews lean on engineered base prep and proper drainage on every install — no shortcuts on the dirt work.
-
 
 
 
@@ -2136,7 +2161,6 @@ Olde Mill and historic downtown loop
 Falls Lake south shore
 
 Drive time: ~25 minutes from our Franklinton shop.
-
 
 
 
@@ -2192,7 +2216,6 @@ Youngsville is right next door — 12 minutes that puts our trucks on your grave
 
 
 
-
 Youngsville's neighbors next door
 We've installed pools across Lake Royale, the new Holden Road builds, and acreage off NC-96. Our weekly maintenance routes through Youngsville run Mondays and Thursdays, and emergency service from Franklinton typically lands within an hour during active season.
 What we bring to Youngsville:
@@ -2217,7 +2240,6 @@ NC-96 corridor
 Adjacent rural Franklin County addresses
 
 Drive time: ~12 minutes from our Franklinton shop.
-
 
 
 
