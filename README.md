@@ -208,7 +208,16 @@ For full functionality, set these in Vercel:
 
 ```bash
 RESEND_API_KEY=your_resend_api_key_here
+SENTRY_DSN=your_sentry_dsn_here
 ```
+
+## Error monitoring (Sentry)
+
+- **Project slug**: `us1-pools` (org `will-sigmon-media-company`, US ingest region)
+- **Browser monitoring**: Static HTML pages load `/sentry-init.js` and the Sentry loader script in `<head>` before other scripts. Environment is derived from `location.hostname` (`production` on `us1pools.com` and `www.us1pools.com`, `preview` on `*.vercel.app`, `development` otherwise).
+- **Serverless monitoring**: `api/contact.js` and `api/chat.js` use `@sentry/node` via `api/_sentry.js` when `SENTRY_DSN` is set in the environment. When `SENTRY_DSN` is unset, server-side Sentry is disabled. Source map uploads are not applicable to this static site, so `SENTRY_AUTH_TOKEN` is not used.
+- **Filtering and privacy**: `sendDefaultPii` is `false`, session replay is disabled, and `tracesSampleRate` is `0.1`. Browser events are dropped on `localhost`, `127.0.0.1`, `*.local`, and bot/crawler/Lighthouse user agents. Browser extension URLs, third-party tracker scripts, and common ResizeObserver, Script error, AbortError, and hydration noise are filtered.
+- **Alert routing**: Alerts route to Cody, not email.
 
 ## 📄 License
 

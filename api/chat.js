@@ -1,3 +1,4 @@
+import { captureApiError } from "./_sentry.js";
 import {
   enforceRateLimit,
   isAllowedOrigin,
@@ -160,6 +161,9 @@ export default async function handler(req, res) {
     return res.status(200).json({ reply });
   } catch (err) {
     console.error("Chat API error:", err);
+    await captureApiError(err, {
+      tags: { route: "/api/chat" },
+    });
     return jsonError(res, 500, "Failed to reach AI service");
   }
 }
