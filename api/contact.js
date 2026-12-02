@@ -3,6 +3,7 @@
  * Sends email via Resend API (free tier: 100 emails/day)
  */
 
+import { captureApiError } from "./_sentry.js";
 import {
   digitsOnly,
   enforceRateLimit,
@@ -185,6 +186,9 @@ Submitted: ${new Date().toLocaleString('en-US', { timeZone: 'America/New_York' }
       project: cleanedProject,
       hasEmail: Boolean(cleanedEmail),
       hasPhone: Boolean(cleanedPhone),
+    });
+    await captureApiError(error, {
+      tags: { route: "/api/contact" },
     });
     return jsonError(res, 500, 'Failed to send message. Please call us at (919) 441-0033.');
   }
