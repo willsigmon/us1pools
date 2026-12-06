@@ -1,4 +1,14 @@
 {
+  "redirects": [
+    { "source": "/home", "destination": "/", "permanent": true },
+    { "source": "/aboveground-examples", "destination": "/above-ground", "permanent": true },
+    { "source": "/steel-pools", "destination": "/above-ground", "permanent": true },
+    { "source": "/resin-examples", "destination": "/above-ground", "permanent": true },
+    { "source": "/hybrid", "destination": "/above-ground", "permanent": true },
+    { "source": "/fiberglass", "destination": "/in-ground", "permanent": true },
+    { "source": "/store", "destination": "/", "permanent": true },
+    { "source": "/customer-faqs", "destination": "/faq", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/pools-spas", "destination": "/pools.html" },
     { "source": "/hotwater", "destination": "/hot-tubs.html" },
