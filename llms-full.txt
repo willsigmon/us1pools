@@ -1,6 +1,11 @@
 # US-1 Pools — Full Site Content
 
-> Plain-text corpus of every public page on us1pools.com. Generated for AI crawlers and language models. Last build: 2026-11-25
+> Plain-text corpus of every public page on us1pools.com. Generated for AI crawlers and language models. Last build: 2026-12-06
+
+## Current Hours
+
+- Current Status: Closed for the winter starting November 1. Spring hours are posted when we reopen; call for inquiries.
+- Regular Seasonal Hours (Mar-Oct, not current): Mon-Thu 11-3, Fri 11-5, Sat 10-5, Sun 12-3
 
 ## Home
 Source: https://www.us1pools.com/
@@ -28,7 +33,11 @@ NC Licensed & CPO Certified
 
 
 
-Imagine Fiberglass in-ground pool
+
+
+
+
+Rectangular in-ground pool at sunset
 View gallery
 
 
@@ -36,7 +45,7 @@ View gallery
 
 
 
-Steel wall in-ground at sunset
+Imagine Fiberglass in-ground pool
 
 
 Experience
@@ -285,6 +294,59 @@ Final walkthrough, water balancing, and equipment training — plus our showroom
 
 
 
+
+Recent Work
+Finished backyard pools.
+A look at completed pool installations, liners, coping, and deck layouts.
+
+
+View full gallery
+
+
+
+
+
+
+
+
+
+
+Finished oval pool set in pavers
+
+
+
+
+
+
+
+
+In-ground pool with tanning ledge and concrete deck
+
+
+
+
+
+
+
+
+Rectangular in-ground pool with gray slide
+
+
+
+
+
+
+
+
+In-ground pool with deep blue patterned liner and stone coping
+
+
+
+
+
+
+
+
 Customer Reviews
 Trusted by families across the Triangle.
 Honest pricing, same-day troubleshooting when it counts, and year-round water care from neighbors you know by name.
@@ -428,7 +490,7 @@ Read FAQ
 ---
 
 ## About
-Source: https://www.us1pools.com/about.html
+Source: https://www.us1pools.com/about
 
 About Us
 Family-owned, locally rooted since 2015.
@@ -512,7 +574,7 @@ Start Your Project
 ---
 
 ## Pools and Spas Overview
-Source: https://www.us1pools.com/pools.html
+Source: https://www.us1pools.com/pools
 
 Pools & Spas
 Find the right pool for how you live outside.
@@ -638,7 +700,7 @@ Schedule a Consult
 ---
 
 ## Above-Ground Pools
-Source: https://www.us1pools.com/above-ground.html
+Source: https://www.us1pools.com/above-ground
 
 Above Ground
 Fast installs with clean, modern profiles.
@@ -660,7 +722,11 @@ Discovery
 
 
 
-Resin above-ground pool system (Nakoma)
+
+
+
+
+Oval above-ground pool with gray wall panels and gravel border
 
 
 
@@ -679,7 +745,11 @@ Oasis
 
 
 
-Hybrid Oasis with deck package
+
+
+
+
+Finished oval pool with patterned liner, gray coping, and gazebo
 
 
 
@@ -700,7 +770,11 @@ Southport
 
 
 
-Above-ground equipment setup
+
+
+
+
+Oval above-ground pool at dusk with string lights and pavers
 
 
 
@@ -723,7 +797,7 @@ Get a Free Quote
 ---
 
 ## In-Ground Pools
-Source: https://www.us1pools.com/in-ground.html
+Source: https://www.us1pools.com/in-ground
 
 In-Ground Pools
 Steel wall, vinyl liner, and fiberglass options — clearly separated.
@@ -745,7 +819,11 @@ Imagine Fiberglass
 
 
 
-Fiberglass in-ground pool with splash pad
+
+
+
+
+Filled in-ground pool with tanning ledge and concrete deck
 
 
 
@@ -763,7 +841,11 @@ Latham
 
 
 
-Steel wall in-ground pool at sunset
+
+
+
+
+Finished rectangular in-ground pool with deep blue patterned liner
 
 
 
@@ -792,6 +874,68 @@ Equipment options are planned around how you actually use the pool.
 
 
 Evening poolside setting
+
+
+
+
+
+
+
+
+Recent In-Ground Work
+Finished builds and installs in progress.
+Completed rectangular layouts alongside mid-install milestones before decking and fill.
+
+
+View full gallery
+
+
+
+
+
+
+
+
+
+
+Rectangular in-ground pool with gray slide
+
+
+
+
+
+
+
+Rectangular in-ground pool with slide at sunset
+
+
+
+
+
+
+
+In-ground pool with tanning ledge and new concrete deck, install nearly finished
+
+
+
+Installations in progress
+
+
+
+
+
+
+
+In progress: empty in-ground pool with dark speckled interior and tanning ledge
+
+
+
+
+
+
+
+In progress: white fiberglass pool shell set in red clay
+
 
 
 
@@ -1106,7 +1250,11 @@ GLI in-ground mesh safety covers are custom-fit for winter protection. Solid cov
 
 
 
-Vinyl liner replacement in progress
+
+
+
+
+Vinyl liner installation in progress
 
 
 
@@ -1130,7 +1278,11 @@ Latham's premium liner material with enhanced durability and stain resistance fo
 
 
 
-Steel wall in-ground pool at sunset
+
+
+
+
+Finished rectangular in-ground pool with deep blue patterned liner
 
 
 
@@ -1149,7 +1301,11 @@ GLI
 
 
 
-Patterned vinyl liner finish
+
+
+
+
+Oval pool with patterned tile-look liner and waterline border
 
 
 
@@ -1172,7 +1328,7 @@ Get a Free Quote
 ---
 
 ## Services
-Source: https://www.us1pools.com/services.html
+Source: https://www.us1pools.com/services
 
 Services
 Sales, service, and installation under one roof.
@@ -1270,7 +1426,7 @@ Request Service
 ---
 
 ## Gallery
-Source: https://www.us1pools.com/gallery.html
+Source: https://www.us1pools.com/gallery
 
 Gallery
 Projects built for light, water, and long weekends.
@@ -1289,16 +1445,108 @@ Above-ground
 Hybrid
 Construction
 
-Showing 15 of 15 projects
+Showing 26 of 26 projects
 
+
+
+
+
+
+
+
+Rectangular in-ground pool with slide at sunset
+
+
+
+
+
+
+
+Finished oval pool set in pavers
+
+
+
+
+
+
+
+In-ground pool with tanning ledge and concrete deck
+
+
+
+
+
+
+
+Rectangular in-ground pool with gray slide
+
+
+
+
+
+
+
+In-ground pool with deep blue patterned liner
+
+
+
+
+
+
+
+Oval pool with patterned liner, gray coping, and gazebo
+
+
+
+
+
+
+
+Oval above-ground pool with gray wall panels and deck
+
+
+
+
+
+
+
+Oval above-ground pool at dusk with string lights
+
+
+
+
+
+
+
+In-ground pool with new concrete deck (nearly finished)
+
+
+
+
+
+
+
+Empty in-ground pool with tanning ledge (in progress)
+
+
+
+
+
+
+
+Vinyl liner install with roman steps (in progress)
+
+
+
+
+
+
+
+Fiberglass pool shell set in red clay (in progress)
 
 
 
 Imagine Fiberglass in-ground pool
-
-
-
-Steel wall in-ground pool at sunset
 
 
 
@@ -1370,7 +1618,7 @@ Estimate Pool Cost
 ---
 
 ## How-To Videos
-Source: https://www.us1pools.com/videos.html
+Source: https://www.us1pools.com/videos
 
 How-To Videos
 Pool care tips from the pros.
@@ -1519,7 +1767,7 @@ Request Service
 ---
 
 ## Pool Cost Calculator
-Source: https://www.us1pools.com/calculator.html
+Source: https://www.us1pools.com/calculator
 
 Estimate Your Project
 Pool Cost Calculator
@@ -1656,7 +1904,7 @@ Financing available through HFS Financial and Allegro Credit for qualified buyer
 ---
 
 ## Contact
-Source: https://www.us1pools.com/contact.html
+Source: https://www.us1pools.com/contact
 
 Contact Us
 Tell us about your pool issue or project idea.
@@ -1780,7 +2028,7 @@ Sent directly to Shayne, Cathy, Tonni, and Alan in Franklinton — never shared 
 ---
 
 ## Frequently Asked Questions
-Source: https://www.us1pools.com/faq.html
+Source: https://www.us1pools.com/faq
 
 FAQ
 Answers to common pool questions.
@@ -1812,7 +2060,7 @@ Absolutely. Stop by the showroom and we will test your water and recommend the r
 
 
 What are your seasonal hours?
-Closed for the winter starting November 1. We&#8217;ll post spring hours when we reopen. Active season hours (March–October): M-Th 11am-3pm · Fri 11am-5pm · Sat 10am-5pm · Sun 12pm-3pm.
+Closed for the winter starting November 1. We&#8217;ll post spring hours when we reopen. Regular seasonal hours (Mar-Oct, not current): M-Th 11am-3pm, Fri 11am-5pm, Sat 10am-5pm, Sun 12pm-3pm.
 
 
 

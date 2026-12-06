@@ -11,19 +11,19 @@ const SITE = "https://www.us1pools.com";
 
 const PAGES = [
   { file: "index.html", url: "/", title: "Home" },
-  { file: "about.html", url: "/about.html", title: "About" },
-  { file: "pools.html", url: "/pools.html", title: "Pools and Spas Overview" },
-  { file: "above-ground.html", url: "/above-ground.html", title: "Above-Ground Pools" },
-  { file: "in-ground.html", url: "/in-ground.html", title: "In-Ground Pools" },
+  { file: "about.html", url: "/about", title: "About" },
+  { file: "pools.html", url: "/pools", title: "Pools and Spas Overview" },
+  { file: "above-ground.html", url: "/above-ground", title: "Above-Ground Pools" },
+  { file: "in-ground.html", url: "/in-ground", title: "In-Ground Pools" },
   { file: "hot-tubs.html", url: "/hot-tubs", title: "Hot Tubs and Swim Spas" },
   { file: "chill.html", url: "/chill", title: "Chill Therapy Series" },
   { file: "liners.html", url: "/liners", title: "Vinyl Liners" },
-  { file: "services.html", url: "/services.html", title: "Services" },
-  { file: "gallery.html", url: "/gallery.html", title: "Gallery" },
-  { file: "videos.html", url: "/videos.html", title: "How-To Videos" },
-  { file: "calculator.html", url: "/calculator.html", title: "Pool Cost Calculator" },
-  { file: "contact.html", url: "/contact.html", title: "Contact" },
-  { file: "faq.html", url: "/faq.html", title: "Frequently Asked Questions" },
+  { file: "services.html", url: "/services", title: "Services" },
+  { file: "gallery.html", url: "/gallery", title: "Gallery" },
+  { file: "videos.html", url: "/videos", title: "How-To Videos" },
+  { file: "calculator.html", url: "/calculator", title: "Pool Cost Calculator" },
+  { file: "contact.html", url: "/contact", title: "Contact" },
+  { file: "faq.html", url: "/faq", title: "Frequently Asked Questions" },
   { file: "guides/pool-care.html", url: "/guides/pool-care.html", title: "Pool Care Guide" },
 ];
 
@@ -72,6 +72,11 @@ async function main() {
     "# US-1 Pools — Full Site Content",
     "",
     "> Plain-text corpus of every public page on us1pools.com. Generated for AI crawlers and language models. Last build: " + new Date().toISOString().slice(0, 10),
+    "",
+    "## Current Hours",
+    "",
+    "- Current Status: Closed for the winter starting November 1. Spring hours are posted when we reopen; call for inquiries.",
+    "- Regular Seasonal Hours (Mar-Oct, not current): Mon-Thu 11-3, Fri 11-5, Sat 10-5, Sun 12-3",
     "",
   ];
 
