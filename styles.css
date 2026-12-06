@@ -4,11 +4,11 @@
    ========================================================================== */
 
 @font-face {
-  font-family: "Newsreader";
+  font-family: "Bricolage Grotesque";
   font-style: normal;
-  font-weight: 200 800;
+  font-weight: 400 700;
   font-display: swap;
-  src: url("/assets/fonts/newsreader-latin.woff2") format("woff2");
+  src: url("/assets/fonts/bricolage-grotesque-latin.woff2") format("woff2");
 }
 
 @font-face {
@@ -105,13 +105,13 @@
     --shadow-lg: 0 24px 56px -16px oklch(0.222 0.036 228 / 0.22);
 
     /* Typography */
-    --font-display: "Newsreader", Georgia, "Times New Roman", serif;
+    --font-display: "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", sans-serif;
     --font-body: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
     /* Fluid Modular Type Scale */
-    --text-hero: clamp(2.45rem, 1.7rem + 3.1vw, 4.35rem);
-    --text-h1: clamp(2.15rem, 1.5rem + 2.4vw, 3.45rem);
-    --text-h2: clamp(1.75rem, 1.35rem + 1.6vw, 2.7rem);
+    --text-hero: clamp(2.25rem, 1.55rem + 2.85vw, 4.05rem);
+    --text-h1: clamp(1.98rem, 1.4rem + 2.2vw, 3.2rem);
+    --text-h2: clamp(1.62rem, 1.25rem + 1.45vw, 2.5rem);
     --text-h3: clamp(1.18rem, 1.08rem + 0.45vw, 1.42rem);
     --text-lead: clamp(1.0625rem, 1rem + 0.28vw, 1.22rem);
     --text-body: 1rem;
@@ -169,15 +169,16 @@
 
   h1, h2 {
     font-family: var(--font-display);
-    font-weight: 500;
-    letter-spacing: -0.025em;
-    line-height: 1.08;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
     text-wrap: balance;
     font-optical-sizing: auto;
   }
 
   h1 {
     font-size: var(--text-h1);
+    letter-spacing: -0.033em;
   }
 
   h2 {
@@ -917,8 +918,9 @@
 
   .card-num {
     font-family: var(--font-display);
-    font-size: 1.55rem;
+    font-size: 1.45rem;
     font-weight: 500;
+    letter-spacing: -0.025em;
     color: var(--ocean);
     line-height: 1;
     font-variant-numeric: tabular-nums;
@@ -1111,11 +1113,11 @@
 
   .footer-wordmark {
     font-family: var(--font-display);
-    font-size: 1.75rem;
-    font-weight: 500;
-    letter-spacing: -0.02em;
+    font-size: 1.65rem;
+    font-weight: 600;
+    letter-spacing: -0.03em;
     color: var(--on-basin);
-    line-height: 1;
+    line-height: 1.05;
   }
 
   .footer-submark {
@@ -1286,9 +1288,9 @@
   }
 
   .hero h1 {
-    font-size: clamp(2.35rem, 1.6rem + 2.9vw, 4rem);
-    line-height: 1.05;
-    letter-spacing: -0.028em;
+    font-size: clamp(2.2rem, 1.5rem + 2.65vw, 3.72rem);
+    line-height: 1.08;
+    letter-spacing: -0.036em;
     max-width: 15ch;
   }
 
@@ -1355,9 +1357,10 @@
 
   .hero-stat-num {
     font-family: var(--font-display);
-    font-size: clamp(2.1rem, 2.9vw, 2.65rem);
-    font-weight: 500;
-    line-height: 1;
+    font-size: clamp(1.95rem, 2.7vw, 2.45rem);
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    line-height: 1.04;
     color: var(--on-basin);
     font-variant-numeric: tabular-nums;
   }
@@ -1448,8 +1451,9 @@
 
   .partner-roster li {
     font-family: var(--font-display);
-    font-size: 1.02rem;
+    font-size: 0.98rem;
     font-weight: 500;
+    letter-spacing: -0.015em;
     color: var(--ink);
     opacity: 0.86;
   }
@@ -1532,8 +1536,10 @@
 
   .catalog-body h3 {
     font-family: var(--font-display);
-    font-size: 1.55rem;
-    font-weight: 500;
+    font-size: 1.44rem;
+    font-weight: 600;
+    letter-spacing: -0.025em;
+    line-height: 1.16;
     color: var(--ink);
   }
 
@@ -1579,8 +1585,9 @@
 
   .step-index {
     font-family: var(--font-display);
-    font-size: 2.15rem;
-    font-weight: 400;
+    font-size: 1.95rem;
+    font-weight: 500;
+    letter-spacing: -0.03em;
     color: var(--water-line);
     line-height: 1;
     margin-bottom: 1rem;
@@ -1698,8 +1705,10 @@
 
   .testimonial-quote {
     font-family: var(--font-display);
-    font-size: 1.12rem;
-    line-height: 1.55;
+    font-size: 1.05rem;
+    font-weight: 400;
+    letter-spacing: -0.012em;
+    line-height: 1.54;
     color: var(--ink);
   }
 
@@ -1744,8 +1753,10 @@
 
   .area-card strong {
     font-family: var(--font-display);
-    font-size: 1.22rem;
+    font-size: 1.14rem;
     font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
     color: var(--ink);
   }
 
@@ -1809,11 +1820,12 @@
 
   .temp-range {
     font-family: var(--font-display);
-    font-size: clamp(1.6rem, 2.6vw, 2.15rem);
-    font-weight: 500;
+    font-size: clamp(1.5rem, 2.4vw, 2rem);
+    font-weight: 600;
+    line-height: 1.1;
     color: var(--on-basin);
     font-variant-numeric: tabular-nums;
-    letter-spacing: -0.01em;
+    letter-spacing: -0.025em;
   }
 
   .temp-callout p {
@@ -1858,8 +1870,9 @@
   .thermal-end strong {
     display: block;
     font-family: var(--font-display);
-    font-size: 1.7rem;
-    font-weight: 500;
+    font-size: 1.58rem;
+    font-weight: 600;
+    letter-spacing: -0.025em;
     line-height: 1.1;
     color: var(--ink);
     font-variant-numeric: tabular-nums;
@@ -1898,8 +1911,10 @@
   .chill-metric strong {
     display: block;
     font-family: var(--font-display);
-    font-size: 1.35rem;
-    font-weight: 500;
+    font-size: 1.26rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
     color: var(--ink);
     font-variant-numeric: tabular-nums;
   }
@@ -2273,7 +2288,9 @@
   }
 
   .calculator-step h2 {
-    font-size: clamp(1.45rem, 2.2vw, 2rem);
+    font-size: clamp(1.36rem, 2vw, 1.86rem);
+    letter-spacing: -0.026em;
+    line-height: 1.14;
     margin-bottom: var(--s-3);
   }
 
@@ -2322,8 +2339,10 @@
 
   .calculator-result h3 {
     font-family: var(--font-display);
-    font-size: clamp(2.1rem, 4vw, 3.1rem);
-    font-weight: 500;
+    font-size: clamp(1.95rem, 3.7vw, 2.85rem);
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
     color: var(--on-basin);
     font-variant-numeric: tabular-nums;
     margin-block: 0.5rem;
@@ -2572,7 +2591,8 @@
   .faq-list summary::after {
     content: "+";
     font-family: var(--font-display);
-    font-size: 1.4rem;
+    font-size: 1.35rem;
+    font-weight: 500;
     color: var(--ocean);
     line-height: 1;
     flex-shrink: 0;
@@ -2591,7 +2611,9 @@
   /* ── Guides, Legal & Area Pages ────────────────────────── */
   .guide-article h2,
   .legal-content h2 {
-    font-size: clamp(1.45rem, 2.2vw, 1.95rem);
+    font-size: clamp(1.36rem, 2vw, 1.82rem);
+    letter-spacing: -0.026em;
+    line-height: 1.14;
     margin-top: 2.25rem;
     margin-bottom: 0.85rem;
   }
@@ -2898,7 +2920,10 @@
 
   .chat-calc-price {
     font-family: var(--font-display);
-    font-size: 1.45rem;
+    font-size: 1.36rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
     font-variant-numeric: tabular-nums;
   }
 
@@ -3124,8 +3149,9 @@
     }
 
     .hero h1 {
-      font-size: 1.92rem;
-      line-height: 1.06;
+      font-size: 1.8rem;
+      line-height: 1.1;
+      letter-spacing: -0.032em;
     }
 
     .hero .lead {
