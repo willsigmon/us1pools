@@ -45,6 +45,10 @@
     height: auto;
   }
 
+  picture {
+    display: block;
+  }
+
   button, input, select, textarea {
     font: inherit;
     color: inherit;
@@ -802,6 +806,19 @@
     aspect-ratio: 4 / 5;
     object-fit: cover;
     object-position: center 18%;
+  }
+
+  .photo-crop-sunset {
+    object-position: center 46%;
+  }
+
+  .photo-crop-oval {
+    object-position: center 78%;
+  }
+
+  .photo-group-heading {
+    margin-top: var(--s-5);
+    margin-bottom: var(--s-2);
   }
 
   .image-card:hover img {
