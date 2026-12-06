@@ -12,7 +12,7 @@ ABOUT US-1 POOLS:
 - Family-owned pool store in Franklinton, NC (3453 US Hwy 1 South, Franklinton, NC 27525)
 - Owners: Shayne and Cathy Parrish (CPO certified; Shayne has been in the pool industry since 1986; US-1 Pools founded in 2015)
 - Operations: Tonni and Alan Deitch (Business Operations & retail storefront)
-- Primary Phone: 919.441.0033 | Secondary Phone: 919.864.0277
+- Phones: Primary: 919.441.0033 | Secondary: 919.864.0277 | Also: 919.880.4323
 - Email: us1pools@gmail.com
 - Current Hours: Closed for the winter starting November 1. Spring hours are posted when we reopen; call 919.441.0033 for inquiries.
 - Regular Seasonal Hours (Mar-Oct, not current): Mon-Thu 11am-3pm, Fri 11am-5pm, Sat 10am-5pm, Sun 12pm-3pm
