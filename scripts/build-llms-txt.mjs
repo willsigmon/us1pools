@@ -78,7 +78,7 @@ async function main() {
     "- Primary: 919.441.0033",
     "- Secondary: 919.864.0277",
     "- Also: 919.880.4323",
-    "- Current Status: Closed for the winter starting November 1. Spring hours are posted when we reopen; call for inquiries.",
+    "- Current Status: Closed for the winter starting November 1. Reopens in mid-February. Spring hours are posted when we reopen; call for inquiries.",
     "- Regular Seasonal Hours (Mar-Oct, not current): Mon-Thu 11-3, Fri 11-5, Sat 10-5, Sun 12-3",
     "",
   ];

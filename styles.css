@@ -3190,15 +3190,19 @@
 
     .utility-inner {
       min-height: 30px;
-      padding-block: 0.2rem;
-      flex-wrap: nowrap;
+      padding-block: 0.35rem;
+      flex-wrap: wrap;
     }
 
     .utility-status {
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
+      align-items: flex-start;
+      line-height: 1.35;
+      white-space: normal;
       min-width: 0;
+    }
+
+    .utility-status .utility-dot {
+      margin-top: 0.32em;
     }
 
     .utility-links {

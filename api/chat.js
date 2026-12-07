@@ -14,7 +14,7 @@ ABOUT US-1 POOLS:
 - Operations: Tonni and Alan Deitch (Business Operations & retail storefront)
 - Phones: Primary: 919.441.0033 | Secondary: 919.864.0277 | Also: 919.880.4323
 - Email: us1pools@gmail.com
-- Current Hours: Closed for the winter starting November 1. Spring hours are posted when we reopen; call 919.441.0033 for inquiries.
+- Current Hours: Closed for the winter starting November 1. Reopens in mid-February. Spring hours are posted when we reopen; call 919.441.0033 for inquiries.
 - Regular Seasonal Hours (Mar-Oct, not current): Mon-Thu 11am-3pm, Fri 11am-5pm, Sat 10am-5pm, Sun 12pm-3pm
 - Financing: Available through HFS Financial and Allegro Credit for qualified buyers.
 

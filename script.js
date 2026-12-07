@@ -171,10 +171,10 @@
     const month = new Date().getMonth(); // 0=Jan ... 10=Nov, 11=Dec
     const isWinter = month >= 10 || month <= 1;
     const shortMsg = isWinter
-      ? "Closed for the winter starting Nov 1 — call for inquiries"
+      ? "Closed for the winter starting Nov 1. Reopening mid-February. Call for inquiries."
       : "M-Th 11-3 · Fri 11-5 · Sat 10-5 · Sun 12-3";
     const fullMsg = isWinter
-      ? "Closed for the winter starting November 1. We\u2019ll post spring hours when we reopen."
+      ? "Closed for the winter starting November 1. We reopen in mid-February and will post spring hours then."
       : "M-Th 11am-3pm \u00b7 Fri 11am-5pm \u00b7 Sat 10am-5pm \u00b7 Sun 12pm-3pm";
 
     document.querySelectorAll("[data-seasonal]").forEach((el) => {
