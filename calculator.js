@@ -9,6 +9,9 @@
 
   const calculatorSteps = Array.from(calculator.querySelectorAll(".calculator-step"));
   const calculatorOptions = calculator.querySelectorAll(".calculator-option");
+  const progressLabel = document.getElementById("calcProgressLabel");
+  const progressFill = document.getElementById("calcProgressFill");
+  const quoteLink = document.getElementById("calculatorQuoteLink");
 
   const typeLabels = {
     "above-ground": "Above-ground pool",
@@ -17,10 +20,17 @@
     spa: "Hot tub / spa",
   };
 
+  const projectMap = {
+    "above-ground": "Above ground pool",
+    "in-ground-vinyl": "In-ground pool",
+    "in-ground-fiberglass": "In-ground pool",
+    spa: "Hot tub / spa",
+  };
+
   const sizeLabels = {
-    small: "small",
-    medium: "medium",
-    large: "large",
+    small: "Small",
+    medium: "Medium",
+    large: "Large",
   };
 
   const featureLabels = {
@@ -29,7 +39,27 @@
     premium: "premium",
   };
 
+  const timelineLabels = {
+    spring: "Spring (March-May)",
+    summer: "Summer (June-August)",
+    fall: "Fall (September-November)",
+    planning: "Just planning",
+  };
+
+  const updateProgress = (stepKey) => {
+    if (!progressLabel || !progressFill) return;
+    if (stepKey === "result") {
+      progressLabel.textContent = "Estimate Ready";
+      progressFill.style.width = "100%";
+      return;
+    }
+    const n = Number(stepKey) || 1;
+    progressLabel.textContent = `Step ${n} of 4`;
+    progressFill.style.width = `${(n / 4) * 100}%`;
+  };
+
   const setActiveStep = (stepKey) => {
+    updateProgress(stepKey);
     calculatorSteps.forEach((step) => {
       const isActive = step.dataset.step === String(stepKey);
       step.classList.toggle("active", isActive);
@@ -54,31 +84,44 @@
     let highEstimate = Number.parseInt(baseCostRange[1], 10);
 
     const multiplier = selections.step2?.multiplier || 1;
-    lowEstimate *= multiplier;
-    highEstimate *= multiplier;
+    lowEstimate = Math.round(lowEstimate * multiplier);
+    highEstimate = Math.round(highEstimate * multiplier);
 
     const additionLow = selections.step3?.additionLow ?? 0;
     const additionHigh = selections.step3?.additionHigh ?? additionLow;
     lowEstimate += additionLow;
     highEstimate += additionHigh;
 
+    const rangeText = `$${lowEstimate.toLocaleString()} - $${highEstimate.toLocaleString()}`;
+    const summaryText = `${sizeLabels[selections.step2?.value] || ""} ${typeLabels[selections.step1?.value] || ""} with ${featureLabels[selections.step3?.value] || ""} features`.trim();
+    const timelineText = timelineLabels[selections.step4?.value] || "";
+
     const resultEl = document.getElementById("calculatorResult");
-    resultEl.textContent = `$${lowEstimate.toLocaleString()} - $${highEstimate.toLocaleString()}`;
+    resultEl.textContent = rangeText;
 
     const detailsEl = document.getElementById("calculatorDetails");
-    detailsEl.textContent = `${sizeLabels[selections.step2?.value] || ""} ${typeLabels[selections.step1?.value] || ""} with ${featureLabels[selections.step3?.value] || ""} features`.trim();
+    detailsEl.textContent = timelineText ? `${summaryText} · Target: ${timelineText}` : summaryText;
+
+    if (quoteLink) {
+      const params = new URLSearchParams();
+      const mappedProject = projectMap[selections.step1?.value];
+      if (mappedProject) params.set("project", mappedProject);
+      params.set(
+        "note",
+        `Pool Cost Calculator estimate: ${rangeText} (${summaryText}${timelineText ? `, Timeline: ${timelineText}` : ""}).`
+      );
+      quoteLink.href = `contact.html?${params.toString()}`;
+    }
 
     setActiveStep("result");
   };
 
   const nextStep = () => {
     currentStep += 1;
-
     if (currentStep === 5) {
       calculateResult();
       return;
     }
-
     setActiveStep(currentStep);
   };
 
@@ -111,11 +154,10 @@
         additionHigh: Number.parseInt(option.dataset.additionHigh || option.dataset.additionLow || option.dataset.addition || "0", 10),
       };
 
-      window.setTimeout(nextStep, 400);
+      window.setTimeout(nextStep, 260);
     };
 
     option.addEventListener("click", handleSelect);
-
     option.addEventListener("keydown", (e) => {
       if (e.key === "Enter" || e.key === " ") {
         e.preventDefault();
@@ -131,4 +173,6 @@
   calculator.querySelectorAll("[data-calculator-reset]").forEach((button) => {
     button.addEventListener("click", resetCalculator);
   });
+
+  updateProgress(1);
 })();

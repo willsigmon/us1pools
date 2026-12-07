@@ -1,11 +1,44 @@
 {
+  "redirects": [
+    { "source": "/home", "destination": "/", "permanent": true },
+    { "source": "/aboveground-examples", "destination": "/above-ground", "permanent": true },
+    { "source": "/steel-pools", "destination": "/above-ground", "permanent": true },
+    { "source": "/resin-examples", "destination": "/above-ground", "permanent": true },
+    { "source": "/hybrid", "destination": "/above-ground", "permanent": true },
+    { "source": "/fiberglass", "destination": "/in-ground", "permanent": true },
+    { "source": "/store", "destination": "/", "permanent": true },
+    { "source": "/customer-faqs", "destination": "/faq", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/pools-spas", "destination": "/pools.html" },
+    { "source": "/hotwater", "destination": "/hot-tubs.html" },
+    { "source": "/cool-water", "destination": "/pools.html" },
+    { "source": "/hotwater-1", "destination": "/liners.html" },
+    { "source": "/how-to-videos", "destination": "/videos.html" },
+    { "source": "/chill", "destination": "/chill.html" },
+    { "source": "/about", "destination": "/about.html" },
+    { "source": "/pools", "destination": "/pools.html" },
+    { "source": "/above-ground", "destination": "/above-ground.html" },
+    { "source": "/in-ground", "destination": "/in-ground.html" },
+    { "source": "/hot-tubs", "destination": "/hot-tubs.html" },
+    { "source": "/liners", "destination": "/liners.html" },
+    { "source": "/services", "destination": "/services.html" },
+    { "source": "/gallery", "destination": "/gallery.html" },
+    { "source": "/videos", "destination": "/videos.html" },
+    { "source": "/calculator", "destination": "/calculator.html" },
+    { "source": "/contact", "destination": "/contact.html" },
+    { "source": "/faq", "destination": "/faq.html" },
+    { "source": "/payment", "destination": "/payment.html" },
+    { "source": "/privacy-policy", "destination": "/privacy-policy.html" },
+    { "source": "/terms", "destination": "/terms.html" }
+  ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; object-src 'none'; script-src 'self' 'sha256-AzX2QGl4Br0uIvjabuUp9XZWHOCrEfJww/6DAvIJ0Nk=' https://plausible.io; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://plausible.io; frame-src https://www.google.com; manifest-src 'self'; upgrade-insecure-requests"
+          "value": "default-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; object-src 'none'; script-src 'self' 'sha256-AzX2QGl4Br0uIvjabuUp9XZWHOCrEfJww/6DAvIJ0Nk=' https://plausible.io; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://plausible.io https://vitals.vercel-insights.com; frame-src https://www.google.com https://maps.google.com https://www.youtube.com https://www.youtube-nocookie.com; manifest-src 'self'; upgrade-insecure-requests"
         },
         {
           "key": "Permissions-Policy",
@@ -26,6 +59,15 @@
         {
           "key": "X-Frame-Options",
           "value": "DENY"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(fonts|images)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
         }
       ]
     },

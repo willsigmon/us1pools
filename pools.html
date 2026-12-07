@@ -26,27 +26,38 @@
   <meta name="description" content="Explore above-ground pools, fiberglass in-ground shells, vinyl liner replacements, and hot tubs with US-1 Pools in Franklinton." />
   <meta name="ai-content-declaration" content="human-authored, human-edited" />
   <link rel="alternate" type="text/markdown" href="https://www.us1pools.com/llms-full.txt" />
-  <link rel="icon" type="image/png" href="assets/images/logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="icon" type="image/png" href="/assets/images/logo.png" />
   <link rel="preconnect" href="https://plausible.io" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/manrope-latin.woff2" crossorigin />
+  <link rel="stylesheet" href="/styles.css" />
 </head>
 <body data-page="pools">
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <div class="bg-orb orb-1" aria-hidden="true"></div>
-  <div class="bg-orb orb-3" aria-hidden="true"></div>
+    <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-status">
+        <span class="utility-dot" aria-hidden="true"></span>
+        <span data-seasonal="short">Closed for the winter starting Nov 1. Reopening mid-February. Call for inquiries.</span>
+      </div>
+      <div class="utility-links">
+        <span>3453 US Hwy 1 South, Franklinton, NC</span>
+        <span class="utility-sep" aria-hidden="true">|</span>
+        <a href="payment.html">Pay Online</a>
+      </div>
+    </div>
+  </div>
 
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a class="brand" href="index.html">
-        <img src="assets/images/logo.png" alt="US-1 Pools logo" width="2500" height="1029" />
+        <img src="assets/images/logo.webp" alt="US-1 Pools logo" width="480" height="198" loading="eager" decoding="async" />
         <span class="brand-name">US-1 Pools</span>
       </a>
-            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
-      <nav class="nav-links" id="nav-links">
+      <a class="header-mobile-call" href="tel:9194410033">919.441.0033</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
         <div class="nav-primary">
           <div class="nav-dropdown">
             <button class="nav-link dropdown-toggle" type="button" aria-expanded="false" aria-controls="dropdown-pools" data-page-link="pools">
@@ -57,23 +68,24 @@
             </button>
             <div class="dropdown-menu" id="dropdown-pools">
               <a href="pools.html">View All Pools &amp; Spas</a>
-              <a href="above-ground.html">Above Ground</a>
+              <a href="above-ground.html">Above-Ground Pools</a>
               <a href="in-ground.html">In-Ground Options</a>
               <a href="hot-tubs.html">Hot Tubs &amp; Swim Spas</a>
-              <a href="liners.html">Liners</a>
-              <a href="gallery.html">Gallery</a>
-              <a href="https://www.glipoolproducts.com/" target="_blank" rel="noopener noreferrer">GLI Liners ↗</a>
-              <a href="https://www.lathampool.com/" target="_blank" rel="noopener noreferrer">Latham Pools ↗</a>
+              <a href="chill.html">Chill Therapy Series</a>
+              <a href="liners.html">Vinyl Liners</a>
+              <a href="gallery.html">Project Gallery</a>
+              <div class="dropdown-divider" role="separator"></div>
+              <a href="https://www.glipoolproducts.com/" target="_blank" rel="noopener noreferrer">GLI Liners <span>&#8599;</span></a>
+              <a href="https://www.lathampool.com/" target="_blank" rel="noopener noreferrer">Latham Pools <span>&#8599;</span></a>
             </div>
           </div>
           <a class="nav-link" href="services.html" data-page-link="services">Services</a>
-          <a class="nav-link nav-highlight" href="videos.html" data-page-link="videos">How-To Videos</a>
+          <a class="nav-link" href="calculator.html" data-page-link="calculator">Cost Calculator</a>
+          <a class="nav-link" href="videos.html" data-page-link="videos">How-To Videos</a>
           <a class="nav-link" href="about.html" data-page-link="about">About</a>
         </div>
         <div class="nav-actions">
-          <span class="nav-hours" data-seasonal>Hours: M-Th 11-3 · Fri 11-5 · Sat 10-5 · Sun 12-3</span>
           <a class="nav-phone" href="tel:9194410033">919.441.0033</a>
-          <a class="btn btn-pay" href="payment.html">Pay Online</a>
           <a class="btn btn-primary" data-haptic="nudge" href="contact.html">Get a Free Quote</a>
         </div>
       </nav>
@@ -86,12 +98,6 @@
         <p class="eyebrow">Pools & Spas</p>
         <h1>Find the right pool for how you live outside.</h1>
         <p>US-1 Pools separates the choice clearly: above-ground systems, in-ground steel wall, vinyl liner and fiberglass options, and hot tubs or swim spas.</p>
-        <div class="page-meta">
-          <span class="meta-chip">Above Ground</span>
-          <span class="meta-chip">In-Ground</span>
-          <span class="meta-chip">Vinyl Liners</span>
-          <span class="meta-chip">Hot Tubs</span>
-        </div>
       </div>
     </section>
 
@@ -109,7 +115,7 @@
           <a class="btn btn-ghost" href="above-ground.html">Explore above-ground</a>
         </div>
         <div class="image-card">
-          <img src="assets/images/gallery-05.webp" alt="Hybrid Oasis above-ground pool with wraparound deck package" loading="lazy"  width="2500" height="1215" decoding="async"/>
+          <img src="assets/images/gallery-05.webp" srcset="assets/images/thumbs/gallery-05-640.webp 640w, assets/images/gallery-05.webp 1280w" sizes="(max-width: 760px) 92vw, 560px" alt="Hybrid Oasis above-ground pool with wraparound deck package" loading="lazy"  width="1280" height="622" decoding="async"/>
           <span class="image-caption">Hybrid Oasis with deck package</span>
         </div>
       </div>
@@ -129,7 +135,7 @@
           <a class="btn btn-ghost" href="in-ground.html">Explore in-ground</a>
         </div>
         <div class="image-card">
-          <img src="assets/images/gallery-04.webp" alt="Fiberglass in-ground pool with splash pad and finished concrete deck" loading="lazy"  width="2500" height="1875" decoding="async"/>
+          <img src="assets/images/gallery-04.webp" srcset="assets/images/thumbs/gallery-04-640.webp 640w, assets/images/gallery-04.webp 1280w" sizes="(max-width: 760px) 92vw, 560px" alt="Fiberglass in-ground pool with splash pad and finished concrete deck" loading="lazy"  width="1280" height="960" decoding="async"/>
           <span class="image-caption">Fiberglass in-ground pool with splash pad</span>
         </div>
       </div>
@@ -148,8 +154,29 @@
           <a class="btn btn-ghost" href="hot-tubs.html">Explore Spas</a>
         </div>
         <div class="image-card">
-          <img src="assets/images/hero-secondary.webp" alt="Pool chemicals, nets, and cleaning accessories in the US-1 Pools showroom" loading="lazy"  width="2500" height="1875" decoding="async"/>
-          <span class="image-caption">Showroom water-care supplies</span>
+          <img src="assets/images/garden-leisure-swim-spa.webp" alt="Garden Leisure swim spa with stainless jets and LED lighting" loading="lazy"  width="548" height="422" decoding="async"/>
+          <span class="image-caption">Garden Leisure hot tubs &amp; swim spas</span>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="section reveal" id="chill-therapy">
+      <div class="container content-grid">
+        <div>
+          <p class="eyebrow">Cold Plunge &amp; Recovery</p>
+          <h2>Chill Therapy Series (40&#176;F &ndash; 104&#176;F).</h2>
+          <p class="section-sub">Cold-plunge performance with spa-grade comfort. Features a mini-inverter chiller, HydroPur filter plus ozone, 120V/7.5A digital topside control, and matching cover and step.</p>
+          <div class="model-list">
+            <span class="model-chip">40&#176;F&ndash;104&#176;F Range</span>
+            <span class="model-chip">120V Plug-and-Play</span>
+            <span class="model-chip">HydroPur + Ozone</span>
+          </div>
+          <a class="btn btn-ghost" href="chill.html">Explore Chill Therapy</a>
+        </div>
+        <div class="image-card">
+          <img src="assets/images/chill-therapy-tub.webp" alt="Chill Therapy cold-plunge tub with matching step" loading="lazy" width="702" height="416" decoding="async" />
+          <span class="image-caption">Chill Therapy Series with matching cover &amp; step</span>
         </div>
       </div>
     </section>
@@ -168,7 +195,7 @@
           <a class="btn btn-ghost" href="liners.html">Explore liners</a>
         </div>
         <div class="image-card">
-          <img src="assets/images/customer-pool-sunset.webp" alt="Steel wall in-ground pool at sunset" loading="lazy"  width="1800" height="1350" decoding="async"/>
+          <img src="assets/images/customer-pool-sunset.webp" srcset="assets/images/thumbs/customer-pool-sunset-640.webp 640w, assets/images/customer-pool-sunset.webp 1280w" sizes="(max-width: 760px) 92vw, 560px" alt="Steel wall in-ground pool at sunset" loading="lazy"  width="1280" height="960" decoding="async"/>
           <span class="image-caption">Steel wall in-ground pool</span>
         </div>
       </div>
@@ -193,59 +220,72 @@
     </section>
   </main>
 
-  <footer class="site-footer">
+    <footer class="site-footer">
     <div class="container">
       <div class="footer-inner">
         <div>
           <div class="brand">
-            <img src="assets/images/logo.png" alt="US-1 Pools logo" width="2500" height="1029" />
-            <span class="brand-name">US-1 Pools</span>
+            <span class="footer-wordmark">US-1 Pools</span>
+            <span class="footer-submark">Franklinton, NC &middot; Est. 2015</span>
           </div>
-          <p class="footer-tagline">Sales, service, and installation for above-ground pools, fiberglass in-ground shells, vinyl liner replacements, and hot tubs across Franklin and surrounding counties.</p>
+          <p class="footer-tagline">Sales, service, and installation for above-ground pools, in-ground builds, vinyl liner replacements, hot tubs, swim spas, and Chill Therapy cold plunges across Franklin and surrounding counties.</p>
           <div class="footer-social">
             <a href="https://www.facebook.com/us1pools" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
             <a href="https://www.youtube.com/@US-1Pools" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
           </div>
         </div>
         <div class="footer-links">
-          <span class="footer-links-heading">Quick links</span>
-          <a href="about.html">About</a>
-          <a href="pools.html">Pools &amp; Spas</a>
-          <a href="services.html">Services</a>
-          <a href="gallery.html">Gallery</a>
+          <span class="footer-links-heading">Pools &amp; Spas</span>
+          <a href="pools.html">View All Options</a>
+          <a href="above-ground.html">Above-Ground Pools</a>
+          <a href="in-ground.html">In-Ground Pools</a>
+          <a href="hot-tubs.html">Hot Tubs &amp; Swim Spas</a>
+          <a href="chill.html">Chill Therapy Series</a>
+          <a href="liners.html">Vinyl Liners</a>
+        </div>
+        <div class="footer-links">
+          <span class="footer-links-heading">Resources</span>
+          <a href="services.html">Services &amp; Repairs</a>
+          <a href="calculator.html">Pool Cost Calculator</a>
+          <a href="gallery.html">Project Gallery</a>
           <a href="videos.html">How-To Videos</a>
-          <a href="contact.html">Contact</a>
+          <a href="guides/pool-care.html">Pool Care Guide</a>
+          <a href="faq.html">FAQ</a>
+          <a href="about.html">About Us</a>
         </div>
         <div class="footer-meta">
-          <span class="footer-meta-heading">Get in touch</span>
+          <span class="footer-meta-heading">Visit &amp; Contact</span>
           <div class="footer-contact">
-            <div>3453 US Hwy 1 South</div>
-            <div>Franklinton, NC 27525</div>
-            <div><a href="tel:9194410033">919.441.0033</a></div>
+            <div>3453 US Hwy 1 South, Franklinton, NC 27525</div>
+            <div>Primary: <a href="tel:9194410033">919.441.0033</a></div>
+            <div>Secondary: <a href="tel:9198640277">919.864.0277</a></div>
+            <div>Also: <a href="tel:9198804323">919.880.4323</a></div>
             <div><a href="mailto:us1pools@gmail.com">us1pools@gmail.com</a></div>
-            <div data-seasonal>M-Th 11-3 &middot; Fri 11-5 &middot; Sat 10-5 &middot; Sun 12-3</div>
+            <div data-seasonal>Closed for the winter starting November 1. We reopen in mid-February and will post spring hours then.</div>
           </div>
           <a class="btn btn-primary footer-quote-btn" href="contact.html">Get a Free Quote</a>
         </div>
       </div>
       <div class="footer-bottom">
         <span>&copy; 2026 US-1 Pools. All rights reserved.</span>
-        <a href="privacy-policy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-        <a href="payment.html" class="footer-pay-link">Pay Online</a>
+        <div class="footer-bottom-links">
+          <a href="privacy-policy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+          <a href="payment.html">Pay Online</a>
+        </div>
       </div>
     </div>
   </footer>
 
   <script defer data-domain="us1pools.com" src="https://plausible.io/js/script.js"></script>
-  <script src="script.js"></script>
+  <script src="/script.js" defer></script>
   <script type="application/ld+json">
     {
           "@context": "https://schema.org",
           "@type": "CollectionPage",
           "name": "Pools & Spas",
           "description": "Browse above-ground pools, fiberglass in-ground shells, vinyl liner replacement, hot tubs, and swim spas from US-1 Pools in Franklinton, NC.",
-          "url": "https://www.us1pools.com/pools.html",
+          "url": "https://www.us1pools.com/pools",
           "mainEntity": {
                 "@type": "ItemList",
                 "itemListElement": [
@@ -253,25 +293,25 @@
                             "@type": "ListItem",
                             "position": 1,
                             "name": "Above-Ground Pools",
-                            "url": "https://www.us1pools.com/above-ground.html"
+                            "url": "https://www.us1pools.com/above-ground"
                       },
                       {
                             "@type": "ListItem",
                             "position": 2,
                             "name": "In-Ground Pool Options",
-                            "url": "https://www.us1pools.com/in-ground.html"
+                            "url": "https://www.us1pools.com/in-ground"
                       },
                       {
                             "@type": "ListItem",
                             "position": 3,
                             "name": "Hot Tubs & Swim Spas",
-                            "url": "https://www.us1pools.com/hot-tubs.html"
+                            "url": "https://www.us1pools.com/hot-tubs"
                       },
                       {
                             "@type": "ListItem",
                             "position": 4,
                             "name": "Pool Liners",
-                            "url": "https://www.us1pools.com/liners.html"
+                            "url": "https://www.us1pools.com/liners"
                       }
                 ]
           }
@@ -296,6 +336,5 @@
           ]
     }
   </script>
-<script src="/scripts/scroll-reveal.js"></script>
 </body>
 </html>

@@ -20,47 +20,66 @@
   <meta name="ai-content-declaration" content="human-authored, human-edited" />
   <link rel="canonical" href="https://www.us1pools.com/areas/louisburg.html" />
   <link rel="alternate" type="text/markdown" href="https://www.us1pools.com/llms-full.txt" />
-  <link rel="icon" type="image/png" href="../assets/images/logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="icon" type="image/png" href="/assets/images/logo.png" />
   <link rel="preconnect" href="https://plausible.io" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css" />
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/manrope-latin.woff2" crossorigin />
+  <link rel="stylesheet" href="/styles.css" />
 </head>
 <body data-page="areas">
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="bg-orb orb-1" aria-hidden="true"></div>
-  <div class="bg-orb orb-2" aria-hidden="true"></div>
+
+    <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-status">
+        <span class="utility-dot" aria-hidden="true"></span>
+        <span data-seasonal="short">Closed for the winter starting Nov 1. Reopening mid-February. Call for inquiries.</span>
+      </div>
+      <div class="utility-links">
+        <span>3453 US Hwy 1 South, Franklinton, NC</span>
+        <span class="utility-sep" aria-hidden="true">|</span>
+        <a href="../payment.html">Pay Online</a>
+      </div>
+    </div>
+  </div>
 
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a class="brand" href="../index.html"><img src="../assets/images/logo.png" alt="US-1 Pools logo" width="2500" height="1029" /><span class="brand-name">US-1 Pools</span></a>
+      <a class="brand" href="../index.html">
+        <img src="../assets/images/logo.webp" alt="US-1 Pools logo" width="480" height="198" loading="eager" decoding="async" />
+        <span class="brand-name">US-1 Pools</span>
+      </a>
+      <a class="header-mobile-call" href="tel:9194410033">919.441.0033</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
-      <nav class="nav-links" id="nav-links">
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
         <div class="nav-primary">
           <div class="nav-dropdown">
-            <button class="nav-link dropdown-toggle" type="button" aria-expanded="false" aria-controls="dropdown-pools" data-page-link="pools">Pools &amp; Spas
-              <svg class="dropdown-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            <button class="nav-link dropdown-toggle" type="button" aria-expanded="false" aria-controls="dropdown-pools" data-page-link="pools">
+              Pools &amp; Spas
+              <svg class="dropdown-chevron" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
             </button>
             <div class="dropdown-menu" id="dropdown-pools">
               <a href="../pools.html">View All Pools &amp; Spas</a>
-              <a href="../above-ground.html">Above Ground</a>
+              <a href="../above-ground.html">Above-Ground Pools</a>
               <a href="../in-ground.html">In-Ground Options</a>
               <a href="../hot-tubs.html">Hot Tubs &amp; Swim Spas</a>
-              <a href="../liners.html">Liners</a>
-              <a href="../gallery.html">Gallery</a>
-              <a href="https://www.glipoolproducts.com/" target="_blank" rel="noopener noreferrer">GLI Liners ↗</a>
-              <a href="https://www.lathampool.com/" target="_blank" rel="noopener noreferrer">Latham Pools ↗</a>
+              <a href="../chill.html">Chill Therapy Series</a>
+              <a href="../liners.html">Vinyl Liners</a>
+              <a href="../gallery.html">Project Gallery</a>
+              <div class="dropdown-divider" role="separator"></div>
+              <a href="https://www.glipoolproducts.com/" target="_blank" rel="noopener noreferrer">GLI Liners <span>&#8599;</span></a>
+              <a href="https://www.lathampool.com/" target="_blank" rel="noopener noreferrer">Latham Pools <span>&#8599;</span></a>
             </div>
           </div>
           <a class="nav-link" href="../services.html" data-page-link="services">Services</a>
-          <a class="nav-link nav-highlight" href="../videos.html" data-page-link="videos">How-To Videos</a>
+          <a class="nav-link" href="../calculator.html" data-page-link="calculator">Cost Calculator</a>
+          <a class="nav-link" href="../videos.html" data-page-link="videos">How-To Videos</a>
           <a class="nav-link" href="../about.html" data-page-link="about">About</a>
         </div>
         <div class="nav-actions">
-          <span class="nav-hours" data-seasonal>Hours: M-Th 11-3 · Fri 11-5 · Sat 10-5 · Sun 12-3</span>
           <a class="nav-phone" href="tel:9194410033">919.441.0033</a>
-          <a class="btn btn-pay" href="../payment.html">Pay Online</a>
           <a class="btn btn-primary" data-haptic="nudge" href="../contact.html">Get a Free Quote</a>
         </div>
       </nav>
@@ -68,16 +87,15 @@
   </header>
 
   <main id="main">
-    <nav class="breadcrumbs container" aria-label="Breadcrumb">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
       <ol>
         <li><a href="../index.html">Home</a></li>
         <li><a href="../index.html#service-areas">Service Areas</a></li>
         <li aria-current="page">Louisburg, NC</li>
       </ol>
     </nav>
-
-    <section class="page-hero">
-      <div class="container">
         <p class="eyebrow">Service Area</p>
         <h1>Pool Sales, Service & Installation in Louisburg, NC</h1>
         <p>Louisburg is the Franklin County seat and one of our oldest service areas. We work pools across Tar River bottomland, the College Park district, and the rural farms north of town.</p>
@@ -156,55 +174,70 @@
     </section>
   </main>
 
-  <footer class="site-footer">
+    <footer class="site-footer">
     <div class="container">
       <div class="footer-inner">
         <div>
-          <div class="brand"><img src="../assets/images/logo.png" alt="US-1 Pools logo" width="2500" height="1029" /><span class="brand-name">US-1 Pools</span></div>
-          <p class="footer-tagline">Sales, service, and installation for above-ground pools, fiberglass in-ground shells, vinyl liner replacements, and hot tubs across Franklin and surrounding counties.</p>
+          <div class="brand">
+            <span class="footer-wordmark">US-1 Pools</span>
+            <span class="footer-submark">Franklinton, NC &middot; Est. 2015</span>
+          </div>
+          <p class="footer-tagline">Sales, service, and installation for above-ground pools, in-ground builds, vinyl liner replacements, hot tubs, swim spas, and Chill Therapy cold plunges across Franklin and surrounding counties.</p>
           <div class="footer-social">
             <a href="https://www.facebook.com/us1pools" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
             <a href="https://www.youtube.com/@US-1Pools" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
           </div>
         </div>
         <div class="footer-links">
-          <span class="footer-links-heading">Service areas</span>
-          <a href="franklinton.html">Franklinton</a>
-          <a href="wake-forest.html">Wake Forest</a>
-          <a href="youngsville.html">Youngsville</a>
-          <a href="louisburg.html">Louisburg</a>
-          <a href="raleigh.html">Raleigh</a>
-          <a href="durham.html">Durham</a>
-          <a href="henderson.html">Henderson</a>
+          <span class="footer-links-heading">Pools &amp; Spas</span>
+          <a href="../pools.html">View All Options</a>
+          <a href="../above-ground.html">Above-Ground Pools</a>
+          <a href="../in-ground.html">In-Ground Pools</a>
+          <a href="../hot-tubs.html">Hot Tubs &amp; Swim Spas</a>
+          <a href="../chill.html">Chill Therapy Series</a>
+          <a href="../liners.html">Vinyl Liners</a>
+        </div>
+        <div class="footer-links">
+          <span class="footer-links-heading">Resources</span>
+          <a href="../services.html">Services &amp; Repairs</a>
+          <a href="../calculator.html">Pool Cost Calculator</a>
+          <a href="../gallery.html">Project Gallery</a>
+          <a href="../videos.html">How-To Videos</a>
+          <a href="../guides/pool-care.html">Pool Care Guide</a>
+          <a href="../faq.html">FAQ</a>
+          <a href="../about.html">About Us</a>
         </div>
         <div class="footer-meta">
-          <span class="footer-meta-heading">Get in touch</span>
+          <span class="footer-meta-heading">Visit &amp; Contact</span>
           <div class="footer-contact">
-            <div>3453 US Hwy 1 South</div>
-            <div>Franklinton, NC 27525</div>
-            <div><a href="tel:9194410033">919.441.0033</a></div>
+            <div>3453 US Hwy 1 South, Franklinton, NC 27525</div>
+            <div>Primary: <a href="tel:9194410033">919.441.0033</a></div>
+            <div>Secondary: <a href="tel:9198640277">919.864.0277</a></div>
+            <div>Also: <a href="tel:9198804323">919.880.4323</a></div>
             <div><a href="mailto:us1pools@gmail.com">us1pools@gmail.com</a></div>
-            <div data-seasonal>M-Th 11-3 · Fri 11-5 · Sat 10-5 · Sun 12-3</div>
+            <div data-seasonal>Closed for the winter starting November 1. We reopen in mid-February and will post spring hours then.</div>
           </div>
           <a class="btn btn-primary footer-quote-btn" href="../contact.html">Get a Free Quote</a>
         </div>
       </div>
       <div class="footer-bottom">
         <span>&copy; 2026 US-1 Pools. All rights reserved.</span>
-        <a href="../privacy-policy.html">Privacy</a>
-        <a href="../terms.html">Terms</a>
-        <a href="../payment.html" class="footer-pay-link">Pay Online</a>
+        <div class="footer-bottom-links">
+          <a href="../privacy-policy.html">Privacy</a>
+          <a href="../terms.html">Terms</a>
+          <a href="../payment.html">Pay Online</a>
+        </div>
       </div>
     </div>
   </footer>
 
   <script defer data-domain="us1pools.com" src="https://plausible.io/js/script.js"></script>
-  <script src="../script.js" defer></script>
+  <script src="/script.js" defer></script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.us1pools.com/"},{"@type":"ListItem","position":2,"name":"Service Areas","item":"https://www.us1pools.com/#service-areas"},{"@type":"ListItem","position":3,"name":"Louisburg, NC","item":"https://www.us1pools.com/areas/louisburg.html"}]}
   </script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"LocalBusiness","name":"US-1 Pools — Louisburg, NC","description":"Pool sales, service, and installation serving Louisburg, NC and the Franklin County seat.","url":"https://www.us1pools.com/areas/louisburg.html","telephone":"+1-919-441-0033","email":"us1pools@gmail.com","image":"https://www.us1pools.com/assets/images/gallery-04.webp","priceRange":"$$","address":{"@type":"PostalAddress","streetAddress":"3453 US Hwy 1 South","addressLocality":"Franklinton","addressRegion":"NC","postalCode":"27525","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":36.1026,"longitude":-78.4578},"areaServed":{"@type":"City","name":"Louisburg","address":{"@type":"PostalAddress","addressLocality":"Louisburg","addressRegion":"NC","addressCountry":"US"}}}
+  {"@context":"https://schema.org","@type":"LocalBusiness","name":"US-1 Pools — Louisburg, NC","description":"Pool sales, service, and installation serving Louisburg, NC and the Franklin County seat.","url":"https://www.us1pools.com/areas/louisburg.html","telephone":"+1-919-441-0033","contactPoint":[{"@type":"ContactPoint","telephone":"+1-919-441-0033","contactType":"Primary"},{"@type":"ContactPoint","telephone":"+1-919-864-0277","contactType":"Secondary"},{"@type":"ContactPoint","telephone":"+1-919-880-4323","contactType":"Also"}],"email":"us1pools@gmail.com","image":"https://www.us1pools.com/assets/images/gallery-04.webp","priceRange":"$$","address":{"@type":"PostalAddress","streetAddress":"3453 US Hwy 1 South","addressLocality":"Franklinton","addressRegion":"NC","postalCode":"27525","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":36.1026,"longitude":-78.4578},"areaServed":{"@type":"City","name":"Louisburg","address":{"@type":"PostalAddress","addressLocality":"Louisburg","addressRegion":"NC","addressCountry":"US"}}}
   </script>
 </body>
 </html>
