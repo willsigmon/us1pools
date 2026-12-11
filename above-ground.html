@@ -27,7 +27,6 @@
   <meta name="ai-content-declaration" content="human-authored, human-edited" />
   <link rel="alternate" type="text/markdown" href="https://www.us1pools.com/llms-full.txt" />
   <link rel="icon" type="image/png" href="/assets/images/logo.png" />
-  <link rel="preconnect" href="https://plausible.io" crossorigin />
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin.woff2" crossorigin />
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/manrope-latin.woff2" crossorigin />
   <link rel="stylesheet" href="/styles.css" />
@@ -35,7 +34,7 @@
 <body data-page="pools">
   <a class="skip-link" href="#main">Skip to content</a>
 
-    <div class="utility-bar">
+    <div class="utility-bar" role="region" aria-label="Showroom information">
     <div class="container utility-inner">
       <div class="utility-status">
         <span class="utility-dot" aria-hidden="true"></span>
@@ -53,7 +52,7 @@
     <div class="container header-inner">
       <a class="brand" href="index.html">
         <img src="assets/images/logo.webp" alt="US-1 Pools logo" width="480" height="198" loading="eager" decoding="async" />
-        <span class="brand-name">US-1 Pools</span>
+        <span class="brand-name" aria-hidden="true">US-1 Pools</span>
       </a>
       <a class="header-mobile-call" href="tel:9194410033">919.441.0033</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
@@ -75,8 +74,8 @@
               <a href="liners.html">Vinyl Liners</a>
               <a href="gallery.html">Project Gallery</a>
               <div class="dropdown-divider" role="separator"></div>
-              <a href="https://www.glipoolproducts.com/" target="_blank" rel="noopener noreferrer">GLI Liners <span>&#8599;</span></a>
-              <a href="https://www.lathampool.com/" target="_blank" rel="noopener noreferrer">Latham Pools <span>&#8599;</span></a>
+              <a href="https://www.glipoolproducts.com/" target="_blank" rel="noopener noreferrer">GLI Liners</a>
+              <a href="https://www.lathampool.com/" target="_blank" rel="noopener noreferrer">Latham Pools</a>
             </div>
           </div>
           <a class="nav-link" href="services.html" data-page-link="services">Services</a>
@@ -92,7 +91,7 @@
     </div>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section class="page-hero">
       <div class="container">
         <p class="eyebrow">Above Ground</p>
@@ -101,7 +100,7 @@
       </div>
     </section>
 
-    <section class="section reveal">
+    <section class="section">
       <div class="container content-grid">
         <div>
           <p class="eyebrow">Resin pools</p>
@@ -117,15 +116,15 @@
           <picture>
             <source type="image/avif" srcset="assets/images/jobs/above-ground-gray-wall-640.avif 640w, assets/images/jobs/above-ground-gray-wall-1280.avif 1280w" sizes="(max-width: 760px) 92vw, 560px" />
             <source type="image/webp" srcset="assets/images/jobs/above-ground-gray-wall-640.webp 640w, assets/images/jobs/above-ground-gray-wall-1280.webp 1280w" sizes="(max-width: 760px) 92vw, 560px" />
-            <img src="assets/images/jobs/above-ground-gray-wall-1280.webp" alt="Oval above-ground pool with gray wall panels, gravel border, deck, and screened porch behind" loading="lazy" width="1280" height="960" decoding="async" />
+            <img src="assets/images/jobs/above-ground-gray-wall-1280.webp" alt="Oval above-ground pool with gray wall panels, gravel border, deck, and screened porch behind" loading="eager" width="1280" height="960" decoding="async" />
           </picture>
           <span class="image-caption">Oval above-ground pool with gray wall panels and gravel border</span>
         </div>
       </div>
     </section>
 
-    <section class="section split reveal">
-      <div class="container content-grid">
+    <section class="section split">
+      <div class="container content-grid content-grid--reverse">
         <div>
           <p class="eyebrow">Hybrid pools</p>
           <h2>Aquasport and Oasis hybrid pools.</h2>
@@ -147,8 +146,7 @@
       </div>
     </section>
 
-
-    <section class="section reveal">
+    <section class="section">
       <div class="container content-grid">
         <div>
           <p class="eyebrow">Steel wall options</p>
@@ -173,7 +171,7 @@
       </div>
     </section>
 
-    <section class="section clinic reveal">
+    <section class="section clinic">
       <div class="container clinic-card">
         <div>
           <p class="eyebrow">Need pricing?</p>

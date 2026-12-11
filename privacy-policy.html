@@ -42,7 +42,6 @@
   }
   </script>
   <link rel="icon" type="image/png" href="/assets/images/logo.png" />
-  <link rel="preconnect" href="https://plausible.io" crossorigin />
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin.woff2" crossorigin />
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/manrope-latin.woff2" crossorigin />
   <link rel="stylesheet" href="/styles.css" />
@@ -50,7 +49,7 @@
 <body data-page="legal">
   <a class="skip-link" href="#main">Skip to content</a>
 
-    <div class="utility-bar">
+    <div class="utility-bar" role="region" aria-label="Showroom information">
     <div class="container utility-inner">
       <div class="utility-status">
         <span class="utility-dot" aria-hidden="true"></span>
@@ -68,7 +67,7 @@
     <div class="container header-inner">
       <a class="brand" href="index.html">
         <img src="assets/images/logo.webp" alt="US-1 Pools logo" width="480" height="198" loading="eager" decoding="async" />
-        <span class="brand-name">US-1 Pools</span>
+        <span class="brand-name" aria-hidden="true">US-1 Pools</span>
       </a>
       <a class="header-mobile-call" href="tel:9194410033">919.441.0033</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
@@ -90,8 +89,8 @@
               <a href="liners.html">Vinyl Liners</a>
               <a href="gallery.html">Project Gallery</a>
               <div class="dropdown-divider" role="separator"></div>
-              <a href="https://www.glipoolproducts.com/" target="_blank" rel="noopener noreferrer">GLI Liners <span>&#8599;</span></a>
-              <a href="https://www.lathampool.com/" target="_blank" rel="noopener noreferrer">Latham Pools <span>&#8599;</span></a>
+              <a href="https://www.glipoolproducts.com/" target="_blank" rel="noopener noreferrer">GLI Liners</a>
+              <a href="https://www.lathampool.com/" target="_blank" rel="noopener noreferrer">Latham Pools</a>
             </div>
           </div>
           <a class="nav-link" href="services.html" data-page-link="services">Services</a>
@@ -107,7 +106,7 @@
     </div>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section class="page-hero">
       <div class="container">
         <p class="eyebrow">Legal</p>
@@ -116,7 +115,7 @@
       </div>
     </section>
 
-    <section class="section reveal">
+    <section class="section">
       <div class="container">
         <div class="section-head">
           <div>
@@ -125,18 +124,18 @@
         </div>
         <p class="section-sub">When you use our contact form or interact with our website, we may collect the following information:</p>
         <ul>
-          <li><strong>Name</strong> &mdash; to identify you and personalize our communication</li>
-          <li><strong>Email address</strong> &mdash; to respond to your inquiry</li>
-          <li><strong>Phone number</strong> &mdash; to reach you about your project</li>
-          <li><strong>City or ZIP code</strong> &mdash; to determine if your location is within our service area</li>
-          <li><strong>Project details</strong> &mdash; including project type, budget range, timeline, and description of your space</li>
-          <li><strong>Installation address</strong> &mdash; if provided, to plan site visits</li>
+          <li><strong>Name</strong>: to identify you and personalize our communication</li>
+          <li><strong>Email address</strong>: to respond to your inquiry</li>
+          <li><strong>Phone number</strong>: to reach you about your project</li>
+          <li><strong>City or ZIP code</strong>: to determine if your location is within our service area</li>
+          <li><strong>Project details</strong>: including project type, budget range, timeline, and description of your space</li>
+          <li><strong>Installation address</strong>: if provided, to plan site visits</li>
         </ul>
         <p>We only collect information that you voluntarily provide through our contact form or direct communication.</p>
       </div>
     </section>
 
-    <section class="section reveal">
+    <section class="section">
       <div class="container">
         <div class="section-head">
           <div>
@@ -155,7 +154,7 @@
       </div>
     </section>
 
-    <section class="section reveal">
+    <section class="section">
       <div class="container">
         <div class="section-head">
           <div>
@@ -175,7 +174,7 @@
       </div>
     </section>
 
-    <section class="section reveal">
+    <section class="section">
       <div class="container">
         <div class="section-head">
           <div>
@@ -187,7 +186,7 @@
       </div>
     </section>
 
-    <section class="section reveal">
+    <section class="section">
       <div class="container">
         <div class="section-head">
           <div>
@@ -198,7 +197,7 @@
       </div>
     </section>
 
-    <section class="section reveal">
+    <section class="section">
       <div class="container">
         <div class="section-head">
           <div>
@@ -216,7 +215,7 @@
       </div>
     </section>
 
-    <section class="section reveal">
+    <section class="section">
       <div class="container">
         <div class="section-head">
           <div>
@@ -227,7 +226,7 @@
       </div>
     </section>
 
-    <section class="section reveal">
+    <section class="section">
       <div class="container clinic-card">
         <div>
           <p class="eyebrow">Questions?</p>

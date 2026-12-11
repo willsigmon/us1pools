@@ -42,7 +42,6 @@
   }
   </script>
   <link rel="icon" type="image/png" href="/assets/images/logo.png" />
-  <link rel="preconnect" href="https://plausible.io" crossorigin />
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin.woff2" crossorigin />
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/manrope-latin.woff2" crossorigin />
   <link rel="stylesheet" href="/styles.css" />
@@ -50,7 +49,7 @@
 <body data-page="legal">
   <a class="skip-link" href="#main">Skip to content</a>
 
-    <div class="utility-bar">
+    <div class="utility-bar" role="region" aria-label="Showroom information">
     <div class="container utility-inner">
       <div class="utility-status">
         <span class="utility-dot" aria-hidden="true"></span>
@@ -68,7 +67,7 @@
     <div class="container header-inner">
       <a class="brand" href="index.html">
         <img src="assets/images/logo.webp" alt="US-1 Pools logo" width="480" height="198" loading="eager" decoding="async" />
-        <span class="brand-name">US-1 Pools</span>
+        <span class="brand-name" aria-hidden="true">US-1 Pools</span>
       </a>
       <a class="header-mobile-call" href="tel:9194410033">919.441.0033</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
@@ -90,8 +89,8 @@
               <a href="liners.html">Vinyl Liners</a>
               <a href="gallery.html">Project Gallery</a>
               <div class="dropdown-divider" role="separator"></div>
-              <a href="https://www.glipoolproducts.com/" target="_blank" rel="noopener noreferrer">GLI Liners <span>&#8599;</span></a>
-              <a href="https://www.lathampool.com/" target="_blank" rel="noopener noreferrer">Latham Pools <span>&#8599;</span></a>
+              <a href="https://www.glipoolproducts.com/" target="_blank" rel="noopener noreferrer">GLI Liners</a>
+              <a href="https://www.lathampool.com/" target="_blank" rel="noopener noreferrer">Latham Pools</a>
             </div>
           </div>
           <a class="nav-link" href="services.html" data-page-link="services">Services</a>
@@ -107,7 +106,7 @@
     </div>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section class="page-hero">
       <div class="container">
         <p class="eyebrow">Legal</p>
@@ -116,7 +115,7 @@
       </div>
     </section>
 
-    <section class="section reveal">
+    <section class="section">
       <div class="container">
         <div class="section-head">
           <div>
@@ -128,7 +127,7 @@
       </div>
     </section>
 
-    <section class="section reveal">
+    <section class="section">
       <div class="container">
         <div class="section-head">
           <div>
@@ -137,18 +136,18 @@
         </div>
         <p class="section-sub">US-1 Pools provides the following services:</p>
         <ul>
-          <li><strong>Pool installation</strong> &mdash; above-ground systems, fiberglass in-ground shells, vinyl liner pool work, and setup</li>
-          <li><strong>Hot tub and swim spa sales</strong> &mdash; supply and installation of hot tubs and swim spas</li>
-          <li><strong>Pool maintenance and service</strong> &mdash; seasonal openings and closings, equipment repair, water testing, and ongoing maintenance</li>
-          <li><strong>Liner replacement</strong> &mdash; vinyl liner measurement, supply, and installation</li>
-          <li><strong>Equipment upgrades</strong> &mdash; pumps, filters, heaters, and automation systems</li>
-          <li><strong>Retail</strong> &mdash; pool chemicals, parts, accessories, and water testing at our showroom</li>
+          <li><strong>Pool installation</strong>: above-ground systems, fiberglass in-ground shells, vinyl liner pool work, and setup</li>
+          <li><strong>Hot tub and swim spa sales</strong>: supply and installation of hot tubs and swim spas</li>
+          <li><strong>Pool maintenance and service</strong>: seasonal openings and closings, equipment repair, water testing, and ongoing maintenance</li>
+          <li><strong>Liner replacement</strong>: vinyl liner measurement, supply, and installation</li>
+          <li><strong>Equipment upgrades</strong>: pumps, filters, heaters, and automation systems</li>
+          <li><strong>Retail</strong>: pool chemicals, parts, accessories, and water testing at our showroom</li>
         </ul>
         <p>All services are subject to availability, site conditions, and applicable permits. Specific terms for your project will be outlined in your service agreement or proposal.</p>
       </div>
     </section>
 
-    <section class="section reveal">
+    <section class="section">
       <div class="container">
         <div class="section-head">
           <div>
@@ -167,7 +166,7 @@
       </div>
     </section>
 
-    <section class="section reveal">
+    <section class="section">
       <div class="container">
         <div class="section-head">
           <div>
@@ -176,17 +175,17 @@
         </div>
         <p class="section-sub">Payment policies vary by service type:</p>
         <ul>
-          <li><strong>Deposits</strong> &mdash; installation projects typically require a deposit to reserve scheduling and order materials. Deposit amounts are specified in your service agreement.</li>
-          <li><strong>Progress payments</strong> &mdash; larger projects may include milestone-based payments as outlined in your agreement.</li>
-          <li><strong>Final payment</strong> &mdash; balance is due upon completion of work unless otherwise specified.</li>
-          <li><strong>Retail purchases</strong> &mdash; payment is due at time of purchase.</li>
-          <li><strong>Online payments</strong> &mdash; invoiced amounts can be paid online through Stripe, our secure payment processor. You will receive a payment link or can access it through our website.</li>
+          <li><strong>Deposits</strong>: installation projects typically require a deposit to reserve scheduling and order materials. Deposit amounts are specified in your service agreement.</li>
+          <li><strong>Progress payments</strong>: larger projects may include milestone-based payments as outlined in your agreement.</li>
+          <li><strong>Final payment</strong>: balance is due upon completion of work unless otherwise specified.</li>
+          <li><strong>Retail purchases</strong>: payment is due at time of purchase.</li>
+          <li><strong>Online payments</strong>: invoiced amounts can be paid online through Stripe, our secure payment processor. You will receive a payment link or can access it through our website.</li>
         </ul>
         <p>Overdue balances may be subject to late fees as specified in your service agreement. We reserve the right to suspend work on projects with outstanding balances.</p>
       </div>
     </section>
 
-    <section class="section reveal">
+    <section class="section">
       <div class="container">
         <div class="section-head">
           <div>
@@ -195,15 +194,15 @@
         </div>
         <p>Warranty coverage depends on the type of product or service:</p>
         <ul>
-          <li><strong>Manufacturer warranties</strong> &mdash; pools, hot tubs, equipment, and parts are covered by their respective manufacturer warranties. Coverage terms and duration vary by product.</li>
-          <li><strong>Installation workmanship</strong> &mdash; US-1 Pools warrants our installation workmanship as specified in your service agreement.</li>
-          <li><strong>Exclusions</strong> &mdash; warranties do not cover damage caused by improper maintenance, unauthorized modifications, acts of nature, or normal wear and tear.</li>
+          <li><strong>Manufacturer warranties</strong>: pools, hot tubs, equipment, and parts are covered by their respective manufacturer warranties. Coverage terms and duration vary by product.</li>
+          <li><strong>Installation workmanship</strong>: US-1 Pools warrants our installation workmanship as specified in your service agreement.</li>
+          <li><strong>Exclusions</strong>: warranties do not cover damage caused by improper maintenance, unauthorized modifications, acts of nature, or normal wear and tear.</li>
         </ul>
         <p>Warranty claims should be reported to us promptly. We will work with you and the manufacturer to resolve valid claims.</p>
       </div>
     </section>
 
-    <section class="section reveal">
+    <section class="section">
       <div class="container">
         <div class="section-head">
           <div>
@@ -221,7 +220,7 @@
       </div>
     </section>
 
-    <section class="section reveal">
+    <section class="section">
       <div class="container">
         <div class="section-head">
           <div>
@@ -238,7 +237,7 @@
       </div>
     </section>
 
-    <section class="section reveal">
+    <section class="section">
       <div class="container">
         <div class="section-head">
           <div>
@@ -249,7 +248,7 @@
       </div>
     </section>
 
-    <section class="section reveal">
+    <section class="section">
       <div class="container">
         <div class="section-head">
           <div>
@@ -260,7 +259,7 @@
       </div>
     </section>
 
-    <section class="section reveal">
+    <section class="section">
       <div class="container clinic-card">
         <div>
           <p class="eyebrow">Questions?</p>

@@ -21,7 +21,6 @@
   <meta name="ai-content-declaration" content="human-authored, human-edited" />
   <link rel="alternate" type="text/markdown" href="https://www.us1pools.com/llms-full.txt" />
   <link rel="icon" type="image/png" href="/assets/images/logo.png" />
-  <link rel="preconnect" href="https://plausible.io" crossorigin />
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin.woff2" crossorigin />
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/manrope-latin.woff2" crossorigin />
   <link rel="stylesheet" href="/styles.css" />
@@ -29,7 +28,7 @@
 <body data-page="contact">
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <div class="utility-bar">
+  <div class="utility-bar" role="region" aria-label="Showroom information">
     <div class="container utility-inner">
       <div class="utility-status">
         <span class="utility-dot" aria-hidden="true"></span>
@@ -47,7 +46,7 @@
     <div class="container header-inner">
       <a class="brand" href="index.html">
         <img src="assets/images/logo.webp" alt="US-1 Pools logo" width="480" height="198" loading="eager" decoding="async" />
-        <span class="brand-name">US-1 Pools</span>
+        <span class="brand-name" aria-hidden="true">US-1 Pools</span>
       </a>
       <a class="header-mobile-call" href="tel:9194410033">919.441.0033</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
@@ -69,8 +68,8 @@
               <a href="liners.html">Vinyl Liners</a>
               <a href="gallery.html">Project Gallery</a>
               <div class="dropdown-divider" role="separator"></div>
-              <a href="https://www.glipoolproducts.com/" target="_blank" rel="noopener noreferrer">GLI Liners <span>&#8599;</span></a>
-              <a href="https://www.lathampool.com/" target="_blank" rel="noopener noreferrer">Latham Pools <span>&#8599;</span></a>
+              <a href="https://www.glipoolproducts.com/" target="_blank" rel="noopener noreferrer">GLI Liners</a>
+              <a href="https://www.lathampool.com/" target="_blank" rel="noopener noreferrer">Latham Pools</a>
             </div>
           </div>
           <a class="nav-link" href="services.html" data-page-link="services">Services</a>
@@ -86,7 +85,7 @@
     </div>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section class="page-hero">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
@@ -95,64 +94,15 @@
             <li aria-current="page">Contact</li>
           </ol>
         </nav>
-        <p class="eyebrow">Contact Us</p>
         <h1>Tell us about your pool issue or project idea.</h1>
         <p>Share a few details and our Franklinton team will guide the next steps. We reply within two business days.</p>
       </div>
     </section>
 
-    <section class="section reveal">
+    <section class="section">
       <div class="container contact-grid">
-        <div>
-          <p class="eyebrow">Showroom &amp; Phone</p>
-          <h2>Call, email, or visit US-1 Pools.</h2>
-          <p class="section-sub">Based in Franklinton and serving Franklin, Wake, Durham, and Vance counties.</p>
-
-          <div class="contact-cards">
-            <div>
-              <h4>Storefront Address</h4>
-              <p>3453 US Hwy 1 South<br />Franklinton, NC 27525</p>
-            </div>
-            <div>
-              <h4>Phone</h4>
-              <p>
-                Primary: <a href="tel:9194410033">919.441.0033</a><br />
-                Secondary: <a href="tel:9198640277">919.864.0277</a><br />
-                Also: <a href="tel:9198804323">919.880.4323</a>
-              </p>
-            </div>
-            <div>
-              <h4>Email</h4>
-              <p><a href="mailto:us1pools@gmail.com">us1pools@gmail.com</a></p>
-              <p style="font-size:0.84rem; color:var(--ink-soft); margin-top:0.35rem">Replies within 2 business days.</p>
-            </div>
-            <div>
-              <h4>Seasonal Hours</h4>
-              <p data-seasonal>Closed for the winter starting November 1. We reopen in mid-February and will post spring hours then.</p>
-            </div>
-          </div>
-
-          <div class="hero-actions">
-            <a class="btn btn-secondary" href="tel:9194410033">Call 919.441.0033</a>
-            <a class="btn btn-ghost" href="calculator.html">Estimate Pool Cost</a>
-          </div>
-
-          <div class="map-embed">
-            <div class="map-embed-header">
-              <span>US-1 Pools &middot; 3453 US Hwy 1 South, Franklinton, NC</span>
-              <a class="text-link" href="https://www.google.com/maps/place/3453+US-1,+Franklinton,+NC+27525/@36.1021,-78.467581,17z/data=!3m1!4b1!4m5!3m4!1s0x89adb27bb0fa0753:0x89773ef102495bb4!8m2!3d36.1021!4d-78.467581" target="_blank" rel="noopener noreferrer">Directions &#8599;</a>
-            </div>
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14000.0!2d-78.467581!3d36.1021!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89adb27bb0fa0753%3A0x89773ef102495bb4!2sUS-1%20Pools!5e0!3m2!1sen!2sus!4v1700000000000"
-              class="map-embed-frame"
-              allowfullscreen
-              referrerpolicy="no-referrer-when-downgrade"
-              title="US-1 Pools Franklinton showroom map">
-            </iframe>
-          </div>
-        </div>
-
-        <form class="contact-form" id="contactForm">
+        <form class="contact-form" aria-labelledby="quote-heading" id="contactForm">
+          <h2 id="quote-heading">Contact Us</h2>
           <div class="form-grid">
             <label>
               <span class="label-row">Full name <span class="required" aria-hidden="true">*</span></span>
@@ -214,11 +164,60 @@
             Tell us about your issue or project idea
             <textarea name="details" rows="4" placeholder="Pool issue, service need, or project goals"></textarea>
           </label>
-          <input type="text" name="website" class="honeypot-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <input type="text" name="website" class="honeypot-field" aria-label="Website" tabindex="-1" autocomplete="off" aria-hidden="true" />
           <div id="formStatus" class="form-status" hidden aria-live="polite" role="status"></div>
           <button class="btn btn-primary" data-haptic="nudge" type="submit" id="submitBtn">Get a Free Quote</button>
-          <p style="font-size:0.82rem; color:var(--ink-soft); text-align:center; margin-top:-0.25rem">Sent directly to Shayne, Cathy, Tonni, and Alan in Franklinton — never shared with lead brokers.</p>
+          <p>Sent directly to Shayne, Cathy, Tonni, and Alan in Franklinton, never shared with lead brokers.</p>
         </form>
+
+        <div>
+          <p class="eyebrow">Showroom &amp; Phone</p>
+          <h2>Call, email, or visit US-1 Pools.</h2>
+          <p class="section-sub">Based in Franklinton and serving Franklin, Wake, Durham, and Vance counties.</p>
+
+          <div class="contact-cards">
+            <div>
+              <h3>Storefront Address</h3>
+              <p>3453 US Hwy 1 South<br />Franklinton, NC 27525</p>
+            </div>
+            <div>
+              <h3>Phone</h3>
+              <p>
+                Primary: <a href="tel:9194410033">919.441.0033</a><br />
+                Secondary: <a href="tel:9198640277">919.864.0277</a><br />
+                Also: <a href="tel:9198804323">919.880.4323</a>
+              </p>
+            </div>
+            <div>
+              <h3>Email</h3>
+              <p><a href="mailto:us1pools@gmail.com">us1pools@gmail.com</a></p>
+              <p>Replies within 2 business days.</p>
+            </div>
+            <div>
+              <h3>Seasonal Hours</h3>
+              <p data-seasonal>Closed for the winter starting November 1. We reopen in mid-February and will post spring hours then.</p>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-secondary" href="tel:9194410033">Call 919.441.0033</a>
+            <a class="btn btn-ghost" href="calculator.html">Estimate Pool Cost</a>
+          </div>
+
+          <div class="map-embed">
+            <div class="map-embed-header">
+              <span>US-1 Pools &middot; 3453 US Hwy 1 South, Franklinton, NC</span>
+              <a class="text-link" href="https://www.google.com/maps/place/3453+US-1,+Franklinton,+NC+27525/@36.1021,-78.467581,17z/data=!3m1!4b1!4m5!3m4!1s0x89adb27bb0fa0753:0x89773ef102495bb4!8m2!3d36.1021!4d-78.467581" target="_blank" rel="noopener noreferrer">Directions</a>
+            </div>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14000.0!2d-78.467581!3d36.1021!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89adb27bb0fa0753%3A0x89773ef102495bb4!2sUS-1%20Pools!5e0!3m2!1sen!2sus!4v1700000000000"
+              class="map-embed-frame" loading="lazy"
+              allowfullscreen
+              referrerpolicy="no-referrer-when-downgrade"
+              title="US-1 Pools Franklinton showroom map">
+            </iframe>
+          </div>
+        </div>
       </div>
     </section>
   </main>

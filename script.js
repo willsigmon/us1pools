@@ -7,9 +7,6 @@
 (() => {
   "use strict";
 
-  document.documentElement.classList.add("reveal-ready");
-  const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
   /* ── Lazy WebMCP Loader ────────────────────────────────── */
   let webmcpLoaded = false;
   const loadWebMCP = () => {
@@ -27,97 +24,59 @@
   /* ── Navigation & Dropdowns ────────────────────────────── */
   const navToggle = document.querySelector(".nav-toggle");
   const navLinks = document.querySelector(".nav-links");
-  const dropdownToggles = document.querySelectorAll(".dropdown-toggle");
+  const dropdown = document.querySelector(".nav-dropdown");
+  const dropdownToggle = dropdown?.querySelector(".dropdown-toggle");
 
-  const closeNavMenus = () => {
-    navLinks?.classList.remove("open");
-    navToggle?.setAttribute("aria-expanded", "false");
-    dropdownToggles.forEach((btn) => {
-      btn.setAttribute("aria-expanded", "false");
-      btn.closest(".nav-dropdown")?.classList.remove("open");
-    });
-  };
+  if (navToggle && navLinks && dropdown && dropdownToggle) {
+    const mobile = window.matchMedia("(max-width: 64rem)");
+    const expand = (toggle, panel, open) => {
+      toggle.setAttribute("aria-expanded", String(open));
+      panel.classList.toggle("open", open);
+    };
+    const closeDropdown = () => expand(dropdownToggle, dropdown, false);
+    const closeNav = () => {
+      closeDropdown();
+      expand(navToggle, navLinks, false);
+    };
 
-  if (navToggle && navLinks) {
     navToggle.addEventListener("click", () => {
-      const isOpen = navLinks.classList.toggle("open");
-      navToggle.setAttribute("aria-expanded", String(isOpen));
+      if (navLinks.classList.contains("open")) closeNav();
+      else expand(navToggle, navLinks, true);
     });
-    navLinks.addEventListener("click", (e) => {
-      if (e.target.closest("a") && navLinks.classList.contains("open")) {
-        closeNavMenus();
+    dropdownToggle.addEventListener("click", () => {
+      expand(dropdownToggle, dropdown, !dropdown.classList.contains("open"));
+    });
+    navLinks.addEventListener("click", (event) => {
+      if (event.target.closest("a")) closeNav();
+    });
+    const dismissOutside = ({ target }) => {
+      if (!dropdown.contains(target)) closeDropdown();
+      if (!navLinks.contains(target) && !navToggle.contains(target)) closeNav();
+    };
+    document.addEventListener("click", dismissOutside);
+    document.addEventListener("focusin", dismissOutside);
+    document.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape") return;
+      if (dropdown.classList.contains("open")) {
+        closeDropdown();
+        dropdownToggle.focus();
+      } else if (navLinks.classList.contains("open")) {
+        closeNav();
+        navToggle.focus();
       }
     });
+    mobile.addEventListener("change", closeNav);
+
+    // The canonical maps rewrite aliases to the exact page, even within Pools & Spas.
+    const canonical = document.querySelector('link[rel="canonical"]');
+    const path = new URL(canonical?.href || location.href).pathname.replace(/\.html$/, "");
+    for (const link of navLinks.querySelectorAll("a[href]")) {
+      if (new URL(link.href).pathname.replace(/\.html$/, "") === path) {
+        link.setAttribute("aria-current", "page");
+      }
+    }
+    if (document.body?.dataset.page === dropdownToggle.dataset.pageLink) dropdownToggle.classList.add("active");
   }
-
-  dropdownToggles.forEach((btn) => {
-    btn.addEventListener("click", (e) => {
-      e.preventDefault();
-      const wrapper = btn.closest(".nav-dropdown");
-      const isOpen = wrapper ? wrapper.classList.toggle("open") : false;
-      btn.setAttribute("aria-expanded", String(isOpen));
-    });
-  });
-
-  document.addEventListener("click", (e) => {
-    if (!navLinks || !navToggle) return;
-    if (!navLinks.contains(e.target) && !navToggle.contains(e.target)) {
-      closeNavMenus();
-    }
-  });
-
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") closeNavMenus();
-  });
-
-  /* ── Active Page Highlight ─────────────────────────────── */
-  const currentPage = document.body.dataset.page;
-  if (currentPage) {
-    document.querySelectorAll(`[data-page-link="${currentPage}"]`).forEach((link) => {
-      link.classList.add("active");
-      link.setAttribute("aria-current", "page");
-    });
-  }
-
-  /* ── rAF-Throttled Scroll Progress & Header State ──────── */
-  const progressBar = document.createElement("div");
-  progressBar.className = "scroll-progress";
-  progressBar.setAttribute("aria-hidden", "true");
-  document.body.prepend(progressBar);
-
-  const header = document.querySelector(".site-header");
-  let maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-  let rafScheduled = false;
-
-  const measureScroll = () => {
-    maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-  };
-
-  const applyScroll = () => {
-    rafScheduled = false;
-    const y = window.scrollY;
-    const progress = Math.min(Math.max(y / maxScroll, 0), 1);
-    progressBar.style.transform = `scaleX(${progress})`;
-    if (header) {
-      header.classList.toggle("scrolled", y > 24);
-    }
-    document.body.classList.toggle("scrolled-past-fold", y > 220);
-  };
-
-  const onScroll = () => {
-    if (!rafScheduled) {
-      rafScheduled = true;
-      window.requestAnimationFrame(applyScroll);
-    }
-  };
-
-  window.addEventListener("scroll", onScroll, { passive: true });
-  window.addEventListener("resize", measureScroll, { passive: true });
-  window.addEventListener("load", () => {
-    measureScroll();
-    applyScroll();
-  }, { once: true });
-  applyScroll();
 
   /* ── Lightweight Haptic Feedback ───────────────────────── */
   const HAPTIC_PATTERNS = {
@@ -135,36 +94,6 @@
     const pattern = HAPTIC_PATTERNS[target.getAttribute("data-haptic") || "light"] || HAPTIC_PATTERNS.light;
     navigator.vibrate(pattern);
   });
-
-  /* ── Scroll Reveal Observer ────────────────────────────── */
-  document.querySelectorAll("[data-stagger]").forEach((parent) => {
-    Array.from(parent.children).forEach((child, i) => {
-      child.classList.add("reveal", `stagger-${Math.min(i + 1, 4)}`);
-    });
-  });
-
-  const revealItems = document.querySelectorAll(".reveal");
-  if (revealItems.length > 0) {
-    if (prefersReduced || !("IntersectionObserver" in window)) {
-      revealItems.forEach((item) => item.classList.add("is-visible"));
-    } else {
-      const revealObserver = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add("is-visible");
-              revealObserver.unobserve(entry.target);
-            }
-          });
-        },
-        { threshold: 0.08, rootMargin: "0px 0px -30px 0px" }
-      );
-      revealItems.forEach((item) => revealObserver.observe(item));
-      window.setTimeout(() => {
-        revealItems.forEach((item) => item.classList.add("is-visible"));
-      }, 2500);
-    }
-  }
 
   /* ── Seasonal Showroom Hours ───────────────────────────── */
   const updateSeasonalMessage = () => {
@@ -185,6 +114,14 @@
 
   /* ── Lite YouTube Facades (Click-to-Load) ──────────────── */
   document.querySelectorAll(".yt-lite[data-yt-id]").forEach((btn) => {
+    // A blocked thumbnail should not cover the named play control with broken-image text.
+    const thumbnail = btn.querySelector("img");
+    if (thumbnail) {
+      const hideThumbnail = () => { thumbnail.hidden = true; };
+      if (thumbnail.complete && !thumbnail.naturalWidth) hideThumbnail();
+      else thumbnail.addEventListener("error", hideThumbnail, { once: true });
+    }
+
     btn.addEventListener("click", () => {
       const id = btn.dataset.ytId;
       const title = btn.dataset.ytTitle || "US-1 Pools How-To Video";
@@ -195,10 +132,12 @@
       iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
       iframe.allowFullscreen = true;
       btn.replaceWith(iframe);
+      iframe.focus({ preventScroll: true });
     });
   });
 
   /* ── AI Assistant Drawer (Emoji-Free, Safe DOM) ────────── */
+  if (!document.body) return;
   const chatWidget = document.createElement("div");
   chatWidget.className = "chat-widget";
 
@@ -245,7 +184,7 @@
 
   const headerInfo = document.createElement("div");
   headerInfo.className = "chat-header-info";
-  const headerTitle = document.createElement("h4");
+  const headerTitle = document.createElement("h2");
   headerTitle.id = "chatPanelTitle";
   headerTitle.textContent = "US-1 Pools Assistant";
   const headerSub = document.createElement("p");
@@ -312,14 +251,15 @@
   chatPanel.appendChild(inputWrap);
 
   chatWidget.append(chatToggleBtn, chatPanel);
+  // On narrow screens the launcher lives in the utility row, never over a form or photo.
   document.body.appendChild(chatWidget);
 
   let chatOpen = false;
   const conversationHistory = [];
   let chatRequestInFlight = false;
 
-  chatToggleBtn.addEventListener("click", () => {
-    chatOpen = !chatOpen;
+  const showChat = (open) => {
+    chatOpen = open;
     chatPanel.classList.toggle("open", chatOpen);
     chatToggleBtn.classList.toggle("open", chatOpen);
     chatToggleBtn.setAttribute("aria-expanded", String(chatOpen));
@@ -329,7 +269,21 @@
       loadWebMCP();
       chatInput.focus();
     }
+  };
+
+  chatToggleBtn.addEventListener("click", () => showChat(!chatOpen));
+  chatWidget.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && chatOpen) {
+      showChat(false);
+      chatToggleBtn.focus();
+    }
   });
+
+  const dismissChatOutside = ({ target }) => {
+    if (chatOpen && !chatWidget.contains(target)) showChat(false);
+  };
+  document.addEventListener("click", dismissChatOutside);
+  document.addEventListener("focusin", dismissChatOutside);
 
   const appendInlineFormattedText = (parent, text) => {
     const segments = String(text ?? "").split(/(\*\*[^*]+\*\*)/g).filter(Boolean);

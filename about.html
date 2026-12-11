@@ -22,7 +22,6 @@
   <meta name="ai-content-declaration" content="human-authored, human-edited" />
   <link rel="alternate" type="text/markdown" href="https://www.us1pools.com/llms-full.txt" />
   <link rel="icon" type="image/png" href="/assets/images/logo.png" />
-  <link rel="preconnect" href="https://plausible.io" crossorigin />
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin.woff2" crossorigin />
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/manrope-latin.woff2" crossorigin />
   <link rel="stylesheet" href="/styles.css" />
@@ -30,7 +29,7 @@
 <body data-page="about">
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <div class="utility-bar">
+  <div class="utility-bar" role="region" aria-label="Showroom information">
     <div class="container utility-inner">
       <div class="utility-status">
         <span class="utility-dot" aria-hidden="true"></span>
@@ -48,7 +47,7 @@
     <div class="container header-inner">
       <a class="brand" href="index.html">
         <img src="assets/images/logo.webp" alt="US-1 Pools logo" width="480" height="198" loading="eager" decoding="async" />
-        <span class="brand-name">US-1 Pools</span>
+        <span class="brand-name" aria-hidden="true">US-1 Pools</span>
       </a>
       <a class="header-mobile-call" href="tel:9194410033">919.441.0033</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
@@ -70,8 +69,8 @@
               <a href="liners.html">Vinyl Liners</a>
               <a href="gallery.html">Project Gallery</a>
               <div class="dropdown-divider" role="separator"></div>
-              <a href="https://www.glipoolproducts.com/" target="_blank" rel="noopener noreferrer">GLI Liners <span>&#8599;</span></a>
-              <a href="https://www.lathampool.com/" target="_blank" rel="noopener noreferrer">Latham Pools <span>&#8599;</span></a>
+              <a href="https://www.glipoolproducts.com/" target="_blank" rel="noopener noreferrer">GLI Liners</a>
+              <a href="https://www.lathampool.com/" target="_blank" rel="noopener noreferrer">Latham Pools</a>
             </div>
           </div>
           <a class="nav-link" href="services.html" data-page-link="services">Services</a>
@@ -87,27 +86,43 @@
     </div>
   </header>
 
-  <main id="main">
-    <section class="page-hero">
+  <main id="main" tabindex="-1">
+    <section class="page-hero page-hero--story">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
-      <ol>
-        <li><a href="index.html">Home</a></li>
-        <li aria-current="page">About Us</li>
-      </ol>
-    </nav>
-        <p class="eyebrow">About Us</p>
-        <h1>Family-owned, locally rooted since 2015.</h1>
-        <p>US-1 Pools was founded by Shayne and Cathy Parrish to give Wake Forest, Franklinton, and surrounding rural communities honest pool service, quality installations, and real expertise close to home.</p>
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li aria-current="page">About Us</li>
+          </ol>
+        </nav>
+        <div class="story-intro">
+          <h1>Family-owned, locally rooted since 2015.</h1>
+          <p>US-1 Pools was founded by Shayne and Cathy Parrish to give Wake Forest, Franklinton, and surrounding rural communities honest pool service, quality installations, and real expertise close to home.</p>
+        </div>
+        <figure class="image-card image-card--portrait">
+          <img
+            src="assets/images/shayne-parrish.webp"
+            srcset="assets/images/thumbs/shayne-parrish-640.webp 640w, assets/images/shayne-parrish.webp 960w"
+            sizes="(max-width: 1080px) 92vw, 520px"
+            alt="Shayne Parrish, founder and co-owner of US-1 Pools"
+            width="960"
+            height="1280"
+            fetchpriority="high"
+            decoding="async"
+          />
+          <figcaption class="image-caption">Shayne Parrish - Owner &amp; CPO Certified</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="section reveal">
-      <div class="container content-grid">
+    <section class="section">
+      <div class="container story-letter">
         <div>
           <p class="eyebrow">Founder's Note</p>
           <h2>In the pool business since 1986.</h2>
-          <div style="display:grid; gap:1rem; margin-top:1.15rem;">
+        </div>
+        <div>
+          <div class="founder-letter">
             <p>My name is Shayne Parrish and I have been in the pool business since 1986. For 25 years, I was a teacher while simultaneously installing and servicing pools.</p>
             <p>I have been happily married for 32 years with 3 children who have all graduated from NC State University. I grew up in Raleigh, NC and reside in Wake Forest, where I have lived since 2002.</p>
             <p>US-1 Pools was founded in 2015 with the intention to serve Wake Forest and the surrounding rural areas. We wanted to help customers who previously had to travel long distances for dependable pool service and professional advice.</p>
@@ -119,32 +134,19 @@
             <span class="badge">Water Care Experts</span>
           </div>
         </div>
-        <figure class="image-card image-card--portrait">
-          <img
-            src="assets/images/shayne-parrish.webp"
-            srcset="assets/images/thumbs/shayne-parrish-640.webp 640w, assets/images/shayne-parrish.webp 960w"
-            sizes="(max-width: 1080px) 92vw, 520px"
-            alt="Shayne Parrish, founder and co-owner of US-1 Pools"
-            width="960"
-            height="1280"
-            loading="eager"
-            decoding="async"
-          />
-          <figcaption class="image-caption">Shayne Parrish — Owner &amp; CPO Certified</figcaption>
-        </figure>
       </div>
     </section>
 
-    <section class="section split reveal">
+    <section class="section split">
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="eyebrow">Leadership</p>
+            <p class="eyebrow">About Us &middot; Leadership</p>
             <h2>Meet the US-1 Pools team.</h2>
           </div>
-          <p class="section-sub">A hands-on leadership team keeps every project aligned — from design and permitting to storefront water testing and service scheduling.</p>
+          <p class="section-sub">A hands-on leadership team keeps every project aligned, from design and permitting to storefront water testing and service scheduling.</p>
         </div>
-        <div class="card-grid card-grid--2col" data-stagger>
+        <div class="card-grid card-grid--2col">
           <article class="service-card">
             <h3>Shayne Parrish</h3>
             <p><strong>Owner &middot; CPO Certified</strong></p>
@@ -153,28 +155,28 @@
           <article class="service-card">
             <h3>Cathy Parrish</h3>
             <p><strong>Owner &middot; CPO Certified</strong></p>
-            <p>Operations and customer guidance — helping families navigate pool models, materials, water care, and project planning.</p>
+            <p>Operations and customer guidance, helping families navigate pool models, materials, water care, and project planning.</p>
           </article>
           <article class="service-card">
             <h3>Tonni Deitch</h3>
             <p><strong>Business Operations</strong></p>
-            <p>Customer care, service scheduling, and retail storefront support — the voice behind most service calls and showroom visits.</p>
+            <p>Customer care, service scheduling, and retail storefront support - the voice behind most service calls and showroom visits.</p>
           </article>
           <article class="service-card">
             <h3>Alan Deitch</h3>
             <p><strong>Business Operations</strong></p>
-            <p>Operations, retail counter expertise, and logistics — keeping parts, schedules, and customer support running smoothly.</p>
+            <p>Operations, retail counter expertise, and logistics, keeping parts, schedules, and customer support running smoothly.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section reveal">
+    <section class="section">
       <div class="container clinic-card">
         <div>
           <p class="eyebrow">Why US-1 Pools</p>
           <h2>We build it. We care for it.</h2>
-          <p class="section-sub">Our clients stay with us because we handle the full lifecycle — build, equipment upgrades, liner changes, and ongoing maintenance.</p>
+          <p class="section-sub">Our clients stay with us because we handle the full lifecycle - build, equipment upgrades, liner changes, and ongoing maintenance.</p>
         </div>
         <div class="clinic-details">
           <ul>
