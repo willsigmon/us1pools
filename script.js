@@ -67,13 +67,15 @@
     });
     mobile.addEventListener("change", closeNav);
 
-    const path = location.pathname.replace(/\.html$/, "");
+    // The canonical maps rewrite aliases to the exact page, even within Pools & Spas.
+    const canonical = document.querySelector('link[rel="canonical"]');
+    const path = new URL(canonical?.href || location.href).pathname.replace(/\.html$/, "");
     for (const link of navLinks.querySelectorAll("a[href]")) {
       if (new URL(link.href).pathname.replace(/\.html$/, "") === path) {
         link.setAttribute("aria-current", "page");
       }
     }
-    if (document.body.dataset.page === "pools") dropdownToggle.classList.add("active");
+    if (document.body?.dataset.page === dropdownToggle.dataset.pageLink) dropdownToggle.classList.add("active");
   }
 
   /* ── Lightweight Haptic Feedback ───────────────────────── */
@@ -135,6 +137,7 @@
   });
 
   /* ── AI Assistant Drawer (Emoji-Free, Safe DOM) ────────── */
+  if (!document.body) return;
   const chatWidget = document.createElement("div");
   chatWidget.className = "chat-widget";
 
@@ -249,7 +252,7 @@
 
   chatWidget.append(chatToggleBtn, chatPanel);
   // On narrow screens the launcher lives in the utility row, never over a form or photo.
-  document.querySelector(".utility-inner").appendChild(chatWidget);
+  document.body.appendChild(chatWidget);
 
   let chatOpen = false;
   const conversationHistory = [];

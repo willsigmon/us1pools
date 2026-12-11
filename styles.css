@@ -703,7 +703,8 @@
     color: var(--deck);
     border-radius: var(--corner);
   }
-  .chat-toggle { border-radius: 50%; border: 2px solid var(--deck); box-shadow: var(--lift); }
+  .chat-toggle { border-radius: 50%; border: 2px solid var(--deck); }
+  .chat-toggle:not(:focus-visible) { box-shadow: var(--lift); }
   :is(.chat-toggle,.chat-send):is(:hover,:focus-visible) { background: var(--deep); }
   :is(.chat-toggle,.chat-send) svg { width: 1.5rem; fill: currentColor; }
   .chat-toggle.open svg, .chat-panel { display: none; }
@@ -742,12 +743,6 @@
 
 @layer compact {
   @media (max-width: 72rem) {
-    .utility-inner { position: relative; }
-    .utility-links { margin-left: auto; }
-    .chat-widget { position: static; }
-    .chat-toggle { background: transparent; border: none; box-shadow: none; border-radius: var(--corner); width: var(--target); height: var(--target); }
-    .chat-toggle:is(:hover, :focus-visible, .open) { color: var(--wave); }
-    .chat-panel.open { top: 100%; bottom: auto; right: 0; width: min(24rem, 100%); }
     .header-inner { gap: var(--lg); }
     .nav-primary, .nav-actions { gap: var(--sm); }
     .nav-actions .btn { padding-inline: var(--sm); }
@@ -912,7 +907,6 @@
     .footer-meta { grid-row: auto; }
     .footer-links a { line-height: 1.45; padding-block: .375rem; }
     .footer-tagline { max-width: none; }
-    .footer-bottom { padding-right: 0; }
     .utility-inner { gap: var(--xs); }
   }
 }
