@@ -41,15 +41,13 @@
   }
   </script>
   <link rel="icon" type="image/png" href="/assets/images/logo.png" />
-  <link rel="preconnect" href="https://plausible.io" crossorigin />
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin.woff2" crossorigin />
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/manrope-latin.woff2" crossorigin />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body data-page="payment">
   <a class="skip-link" href="#main">Skip to content</a>
 
-    <div class="utility-bar">
+    <div class="utility-bar" role="region" aria-label="Showroom information">
     <div class="container utility-inner">
       <div class="utility-status">
         <span class="utility-dot" aria-hidden="true"></span>
@@ -67,7 +65,7 @@
     <div class="container header-inner">
       <a class="brand" href="index.html">
         <img src="assets/images/logo.webp" alt="US-1 Pools logo" width="480" height="198" loading="eager" decoding="async" />
-        <span class="brand-name">US-1 Pools</span>
+        <span class="brand-name" aria-hidden="true">US-1 Pools</span>
       </a>
       <a class="header-mobile-call" href="tel:9194410033">919.441.0033</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
@@ -89,8 +87,8 @@
               <a href="liners.html">Vinyl Liners</a>
               <a href="gallery.html">Project Gallery</a>
               <div class="dropdown-divider" role="separator"></div>
-              <a href="https://www.glipoolproducts.com/" target="_blank" rel="noopener noreferrer">GLI Liners <span>&#8599;</span></a>
-              <a href="https://www.lathampool.com/" target="_blank" rel="noopener noreferrer">Latham Pools <span>&#8599;</span></a>
+              <a href="https://www.glipoolproducts.com/" target="_blank" rel="noopener noreferrer">GLI Liners</a>
+              <a href="https://www.lathampool.com/" target="_blank" rel="noopener noreferrer">Latham Pools</a>
             </div>
           </div>
           <a class="nav-link" href="services.html" data-page-link="services">Services</a>
@@ -106,7 +104,7 @@
     </div>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section class="page-hero">
       <div class="container">
         <p class="eyebrow">Secure Payment</p>
@@ -115,8 +113,8 @@
       </div>
     </section>
 
-    <section class="section reveal">
-      <div class="container">
+    <div class="container payment-layout">
+      <section class="payment-help">
         <div class="section-head">
           <div>
             <h2>How it works</h2>
@@ -137,24 +135,20 @@
             <p>All payments are processed through <a href="https://stripe.com" target="_blank" rel="noopener noreferrer">Stripe</a>, a PCI-compliant payment platform trusted by millions of businesses. US-1 Pools never sees or stores your credit card information.</p>
           </article>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="section reveal">
-      <div class="container">
-        <div class="payment-panel">
-          <img class="payment-logo" src="assets/images/logo.webp" alt="US-1 Pools" width="480" height="198" />
-          <h2>Ready to pay?</h2>
-          <p class="section-sub">Click below to proceed to our secure Stripe payment page. You will be able to enter your payment amount and complete the transaction.</p>
-          <div class="hero-actions payment-actions">
-            <a class="btn btn-primary" href="https://buy.stripe.com/5kA4iY3xm30agFObII" target="_blank" rel="noopener noreferrer">Proceed to Secure Payment</a>
-          </div>
-          <p class="payment-note">You will be redirected to Stripe's secure payment page.</p>
+      <section class="payment-panel">
+        <img class="payment-logo" loading="lazy" src="assets/images/logo.webp" alt="US-1 Pools" width="480" height="198" />
+        <h2>Ready to pay?</h2>
+        <p class="section-sub">Click below to proceed to our secure Stripe payment page. You will be able to enter your payment amount and complete the transaction.</p>
+        <div class="hero-actions payment-actions">
+          <a class="btn btn-primary" href="https://buy.stripe.com/5kA4iY3xm30agFObII" target="_blank" rel="noopener noreferrer">Proceed to Secure Payment</a>
         </div>
-      </div>
-    </section>
+        <p class="payment-note">You will be redirected to Stripe's secure payment page.</p>
+      </section>
+    </div>
 
-    <section class="section reveal">
+    <section class="section">
       <div class="container clinic-card">
         <div>
           <p class="eyebrow">Need help?</p>

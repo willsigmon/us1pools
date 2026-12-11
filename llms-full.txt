@@ -1,6 +1,6 @@
 # US-1 Pools — Full Site Content
 
-> Plain-text corpus of every public page on us1pools.com. Generated for AI crawlers and language models. Last build: 2026-12-07
+> Plain-text corpus of every public page on us1pools.com. Generated for AI crawlers and language models. Last build: 2026-12-11
 
 ## Contact and Current Hours
 
@@ -15,11 +15,26 @@ Source: https://www.us1pools.com/
 
 Sales · Service · Installs · Retail
 The premier aquatic experts in The Triangle.
-Sales, service, and installation — US-1 Pools does it all. Above-ground packages, in-ground builds, Garden Leisure spas, Chill Therapy cold plunges, permitting, and water care across Franklin and surrounding counties.
+Sales, service, and installation: US-1 Pools does it all.
 
 Get a Free Quote
 Estimate Pool Cost
 
+
+
+
+
+Imagine Fiberglass in-ground pool
+
+
+View gallery
+
+
+
+
+
+
+Above-ground packages, in-ground builds, Garden Leisure spas, Chill Therapy cold plunges, permitting, and water care across Franklin and surrounding counties.
 
 
 
@@ -36,78 +51,9 @@ NC Licensed & CPO Certified
 
 
 
-
-
-
-
-Rectangular in-ground pool at sunset
-View gallery
-
-
-
-
-
-
-Imagine Fiberglass in-ground pool
-
-
-Experience
-
-1986
-Pool industry experience across North Carolina.
-
-4 Triangle Counties
-
-
-
-
-
-
-
-
-
-Family Owned Since 2015
-Direct local support from Shayne, Cathy, Tonni, and Alan in Franklinton.
-
-
-In-House Crew & Permitting
-Zero subcontractors; we handle county permits and HOA paperwork.
-
-
-HFS & Allegro Financing
-Flexible financing programs available for qualified pool and spa buyers.
-
-
-Full-Service Retail Shop
-Chemicals, parts, Dolphin cleaners, and free water testing off US Hwy 1.
-
-
-
-
-
-
-Authorized Dealer
-
-Imagine Fiberglass
-Latham Pools
-GLI Pool Products
-Cardinal Systems
-Pentair
-Garden Leisure
-Tranquility Spas
-Maytronics Dolphin
-Oxygen Pools
-
-
-
-
-
-
-
-
 Pools, Spas & Cold Plunge
 Find the right water for your backyard.
-Every option separated cleanly by placement and material — plus custom vinyl liners and ballpark budgeting.
+Every option separated cleanly by placement and material, plus custom vinyl liners and ballpark budgeting.
 
 
 Vinyl Liners
@@ -157,7 +103,7 @@ Hot Water
 
 
 Hot Tubs & Swim Spas
-Garden Leisure hot tubs and 13&prime;, 17&prime;, and 19&prime; swim spas alongside Tranquility models — complete with delivery, placement, and ongoing showroom water care.
+Garden Leisure hot tubs and 13&prime;, 17&prime;, and 19&prime; swim spas alongside Tranquility models, complete with delivery, placement, and ongoing showroom water care.
 
 Garden Leisure
 Swim Spas
@@ -183,6 +129,62 @@ HydroPur + Ozone
 View Chill Therapy Specs
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Rectangular in-ground pool at sunset
+
+
+
+Experience
+1986
+Pool industry experience across North Carolina.
+4 Triangle Counties
+
+
+
+Family Owned Since 2015
+Direct local support from Shayne, Cathy, Tonni, and Alan in Franklinton.
+
+
+In-House Crew & Permitting
+Zero subcontractors; we handle county permits and HOA paperwork.
+
+
+HFS & Allegro Financing
+Flexible financing programs available for qualified pool and spa buyers.
+
+
+Full-Service Retail Shop
+Chemicals, parts, Dolphin cleaners, and free water testing off US Hwy 1.
+
+
+
+
+
+
+
+Authorized Dealer
+
+Imagine Fiberglass
+Latham Pools
+GLI Pool Products
+Cardinal Systems
+Pentair
+Garden Leisure
+Tranquility Spas
+Maytronics Dolphin
+Oxygen Pools
 
 
 
@@ -230,7 +232,7 @@ Finished vinyl liner pool with clear water and coping
 
 
 Retail & Water Care
-Everything for the pool — in one Franklinton stop.
+Everything for the pool, in one Franklinton stop.
 Free water testing, chemicals, parts, Maytronics Dolphin robotic cleaners, and softer-water chlorine alternatives.
 
 
@@ -265,7 +267,7 @@ Convenient chemical and supply delivery so you never run short mid-summer.
 
 
 How It Works
-From first call to first swim — in 4 steps.
+From first call to first swim, in 4 steps.
 
 We handle site planning, county permitting, and installation in-house so there are no subcontractors and no surprises.
 
@@ -278,7 +280,7 @@ We visit your property, walk through your goals, and match the right pool type t
 
 02
 Permit
-Our team manages county permits, HOA coordination, and site paperwork — you sign, we file.
+Our team manages county permits, HOA coordination, and site paperwork: you sign, we file.
 
 
 03
@@ -288,7 +290,7 @@ Clean installation by our trained in-house crew with clear communication from ex
 
 04
 Enjoy
-Final walkthrough, water balancing, and equipment training — plus our showroom team whenever you need us.
+Final walkthrough, water balancing, and equipment training, plus our showroom team whenever you need us.
 
 
 
@@ -365,7 +367,7 @@ Honest pricing, same-day troubleshooting when it counts, and year-round water ca
 
 
 
-&ldquo;US-1 Pools installed our above-ground pool and deck last spring. Shayne and his team were professional, on time, and the install was flawless. We've been using their chemical concierge service all season — so convenient!&rdquo;
+&ldquo;US-1 Pools installed our above-ground pool and deck last spring. Shayne and his team were professional, on time, and the install was flawless. We've been using their chemical concierge service all season, so convenient!&rdquo;
 
 Jennifer M. · Wake Forest, NC
 
@@ -379,7 +381,7 @@ Jennifer M. · Wake Forest, NC
 
 
 
-&ldquo;After our pump failed mid-summer, US-1 came out same-day and got us back up and running. They didn't try to upsell us — just fixed the problem at a fair price. That's rare these days.&rdquo;
+&ldquo;After our pump failed mid-summer, US-1 came out same-day and got us back up and running. They didn't try to upsell us, just fixed the problem at a fair price. That's rare these days.&rdquo;
 
 David R. · Raleigh, NC
 
@@ -393,7 +395,7 @@ David R. · Raleigh, NC
 
 
 
-&ldquo;We've worked with US-1 Pools for 3 years now — weekly maintenance, winterization, spring openings. They're responsive, knowledgeable, and always leave our pool crystal clear. Highly recommend!&rdquo;
+&ldquo;We've worked with US-1 Pools for 3 years now: weekly maintenance, winterization, spring openings. They're responsive, knowledgeable, and always leave our pool crystal clear. Highly recommend!&rdquo;
 
 Lisa & Tom H. · Franklinton, NC
 
@@ -468,7 +470,7 @@ Watch How-To Videos
 
 
 
-Shayne & Cathy Parrish — family owned and operated
+Shayne & Cathy Parrish - family owned and operated
 
 
 
@@ -495,9 +497,13 @@ Read FAQ
 ## About
 Source: https://www.us1pools.com/about
 
-About Us
 Family-owned, locally rooted since 2015.
 US-1 Pools was founded by Shayne and Cathy Parrish to give Wake Forest, Franklinton, and surrounding rural communities honest pool service, quality installations, and real expertise close to home.
+
+
+
+Shayne Parrish - Owner & CPO Certified
+
 
 
 
@@ -506,6 +512,8 @@ US-1 Pools was founded by Shayne and Cathy Parrish to give Wake Forest, Franklin
 
 Founder's Note
 In the pool business since 1986.
+
+
 
 My name is Shayne Parrish and I have been in the pool business since 1986. For 25 years, I was a teacher while simultaneously installing and servicing pools.
 I have been happily married for 32 years with 3 children who have all graduated from NC State University. I grew up in Raleigh, NC and reside in Wake Forest, where I have lived since 2002.
@@ -520,19 +528,15 @@ Water Care Experts
 
 
 
-Shayne Parrish — Owner & CPO Certified
 
 
 
 
 
-
-
-
-Leadership
+About Us · Leadership
 Meet the US-1 Pools team.
 
-A hands-on leadership team keeps every project aligned — from design and permitting to storefront water testing and service scheduling.
+A hands-on leadership team keeps every project aligned, from design and permitting to storefront water testing and service scheduling.
 
 
 
@@ -543,17 +547,17 @@ Pool industry experience since 1986. Hands-on with every major build, site layou
 
 Cathy Parrish
 Owner · CPO Certified
-Operations and customer guidance — helping families navigate pool models, materials, water care, and project planning.
+Operations and customer guidance, helping families navigate pool models, materials, water care, and project planning.
 
 
 Tonni Deitch
 Business Operations
-Customer care, service scheduling, and retail storefront support — the voice behind most service calls and showroom visits.
+Customer care, service scheduling, and retail storefront support - the voice behind most service calls and showroom visits.
 
 
 Alan Deitch
 Business Operations
-Operations, retail counter expertise, and logistics — keeping parts, schedules, and customer support running smoothly.
+Operations, retail counter expertise, and logistics, keeping parts, schedules, and customer support running smoothly.
 
 
 
@@ -564,7 +568,7 @@ Operations, retail counter expertise, and logistics — keeping parts, schedules
 
 Why US-1 Pools
 We build it. We care for it.
-Our clients stay with us because we handle the full lifecycle — build, equipment upgrades, liner changes, and ongoing maintenance.
+Our clients stay with us because we handle the full lifecycle - build, equipment upgrades, liner changes, and ongoing maintenance.
 
 
 
@@ -803,7 +807,7 @@ Get a Free Quote
 Source: https://www.us1pools.com/in-ground
 
 In-Ground Pools
-Steel wall, vinyl liner, and fiberglass options — clearly separated.
+Steel wall, vinyl liner, and fiberglass options, clearly separated.
 US-1 Pools helps customers compare steel wall in-ground builds, vinyl liner replacements, fiberglass shell options, and the equipment that supports each pool type.
 
 
@@ -963,7 +967,6 @@ Get a Free Quote
 ## Hot Tubs and Swim Spas
 Source: https://www.us1pools.com/hot-tubs
 
-Hot Tubs & Swim Spas
 Year-round relaxation and backyard fitness.
 US-1 Pools carries Garden Leisure hot tubs, Garden Leisure swim spas, and Tranquility models with local delivery, electrical coordination guidance, and ongoing showroom water-care support.
 
@@ -974,7 +977,7 @@ US-1 Pools carries Garden Leisure hot tubs, Garden Leisure swim spas, and Tranqu
 
 Garden Leisure Hot Tubs
 Five-point insulation and everyday serenity.
-The Garden Leisure line of spas brings together stainless steel jets with optional backlighting, padded stitched UV-treated headrests, and an extra-large footwell — engineered with five-point insulation, energy-efficient filtration, and maintenance-free skirting.
+The Garden Leisure line of spas brings together stainless steel jets with optional backlighting, padded stitched UV-treated headrests, and an extra-large footwell, engineered with five-point insulation, energy-efficient filtration, and maintenance-free skirting.
 
 Stainless Steel Jets
 Five-Point Insulation
@@ -1016,7 +1019,7 @@ Water purification system supported by free in-store testing in Franklinton.
 
 
 
-Garden Leisure Swim Spa — 13&prime;, 17&prime;, and 19&prime; configurations
+Garden Leisure Swim Spa - 13&prime;, 17&prime;, and 19&prime; configurations
 
 
 
@@ -1025,7 +1028,7 @@ Garden Leisure Swim Spa — 13&prime;, 17&prime;, and 19&prime; configurations
 
 
 Service & Cold Therapy
-Keep your spa clear — or add cold-plunge recovery.
+Keep your spa clear, or add cold-plunge recovery.
 Our showroom stocks replacement filters, balancing chemicals, and accessories for year-round spa care. Interested in cold immersion? Explore our Chill Therapy Series.
 
 Explore Chill Therapy Series
@@ -1042,7 +1045,7 @@ Showroom water-care supplies and free water testing
 
 
 
-Ready to Relax?
+Hot Tubs & Swim Spas · Ready to Relax?
 Get a spa or swim spa quote.
 Share your seating, yard space, and delivery timeline, and our team will recommend the right model.
 
@@ -1059,9 +1062,8 @@ Get a Free Quote
 ## Chill Therapy Series
 Source: https://www.us1pools.com/chill
 
-Chill Therapy Series
 Cold-plunge performance with spa-grade comfort.
-Switch seamlessly between invigorating 40&#176;F recovery plunges and 104&#176;F hot-water relaxation in one compact, 120V plug-and-play unit — delivered and supported locally by US-1 Pools.
+Switch seamlessly between invigorating 40&#176;F recovery plunges and 104&#176;F hot-water relaxation in one compact, 120V plug-and-play unit, delivered and supported locally by US-1 Pools.
 
 Request Chill Therapy Quote
 View Specifications
@@ -1077,12 +1079,12 @@ Chill Therapy Series with matching step and cover
 
 
 
-Key Features
+Chill Therapy Series · Key Features
 Engineered for daily recovery and effortless upkeep.
 
 
 
-40&#176;F / 4&#176;C — 104&#176;F / 40&#176;C
+40&#176;F / 4&#176;C - 104&#176;F / 40&#176;C
 Full chill-to-heat range for cold-plunge recovery or evening hot-water relaxation.
 
 120V · 60 Hz · 7.5A Plug-and-Play
@@ -1152,7 +1154,7 @@ Standard 60 Hz household circuit
 
 
 Level concrete pad, patio, or reinforced deck rated for 955 lbs filled
-Dedicated 120V GFCI outlet — no 240V electrician panel upgrade required
+Dedicated 120V GFCI outlet - no 240V electrician panel upgrade required
 HydroPur&#8482; filter cartridges and water-care kits stocked in Franklinton
 
 
@@ -1214,7 +1216,7 @@ Call our Franklinton team or send a quick request for current Chill Therapy avai
 
 
 Local delivery and setup support
-Standard 120V household power — no 240V panel upgrade
+Standard 120V household power - no 240V panel upgrade
 Water-care supplies stocked in our Franklinton shop
 
 Get a Free Quote
@@ -1377,7 +1379,7 @@ Weekly checks, chemistry balance, and cleaning to keep your pool crystal clear.
 
 06
 Chemical concierge
-Delivery and support for regular chemical needs — never run out mid-season.
+Delivery and support for regular chemical needs, never run out mid-season.
 
 
 
@@ -1400,7 +1402,7 @@ Extend your season with efficient heat options.
 
 
 Robotic cleaners
-Maytronics Dolphin automatic cleaners — sales, setup, and warranty service.
+Maytronics Dolphin automatic cleaners - sales, setup, and warranty service.
 
 
 
@@ -1431,9 +1433,9 @@ Request Service
 ## Gallery
 Source: https://www.us1pools.com/gallery
 
-Gallery
 Projects built for light, water, and long weekends.
 Explore finished in-ground builds, fiberglass splash-pad installations, custom vinyl liner replacements, above-ground and hybrid setups, and build milestones across Franklin and surrounding counties.
+
 
 
 
@@ -1448,7 +1450,11 @@ Above-ground
 Hybrid
 Construction
 
+
+Gallery
 Showing 26 of 26 projects
+
+
 
 
 
@@ -1593,7 +1599,7 @@ Custom vinyl liner install
 
 
 
-Hybrid Oasis — 27–30 in. max recess
+Hybrid Oasis - 27–30 in. max recess
 
 
 
@@ -1623,9 +1629,8 @@ Estimate Pool Cost
 ## How-To Videos
 Source: https://www.us1pools.com/videos
 
-How-To Videos
 Pool care tips from the pros.
-Watch Shayne Parrish walk you through essential pool maintenance tasks — from chemical balancing to pump and filter operation. Click any video to play immediately.
+Watch Shayne Parrish walk you through essential pool maintenance tasks, from chemical balancing to pump and filter operation. Click any video to play immediately.
 
 
 
@@ -1641,16 +1646,16 @@ Play Video
 
 
 
-Featured Walkthrough
+How-To Videos · Featured Walkthrough
 General Operation of Pump & Filter System
-Our most-watched walkthrough — Shayne demonstrates priming, backwashing, and checking filter pressure on your pump and filter system.
+Our most-watched walkthrough: Shayne demonstrates priming, backwashing, and checking filter pressure on your pump and filter system.
 
 Priming the pump and checking basket flow
 Multiport valve positions and safe backwashing
 Reading clean vs. dirty filter pressure
 
 
-Visit US-1 Pools on YouTube &#8599;
+Visit US-1 Pools on YouTube
 
 
 
@@ -1675,7 +1680,7 @@ Play
 
 
 General Chemical Information
-Learn the basics of pool water chemistry — what to test, when to add chemicals, and how to keep your water balanced.
+Learn the basics of pool water chemistry - what to test, when to add chemicals, and how to keep your water balanced.
 
 
 
@@ -1703,7 +1708,7 @@ Play
 
 
 Sanitation System Operation
-How your pool's sanitation system works — chlorine, salt, and oxygen-based options explained.
+How your pool's sanitation system works - chlorine, salt, and oxygen-based options explained.
 
 
 
@@ -1717,7 +1722,7 @@ Play
 
 
 Auto Cleaner Information
-Automatic pool cleaners — types, setup, and tips for getting the most out of your unit.
+Automatic pool cleaners - types, setup, and tips for getting the most out of your unit.
 
 
 
@@ -1745,7 +1750,7 @@ Play
 
 
 General Information on Pool Ladders
-Choosing the right ladder for your pool — safety, sizing, and installation tips.
+Choosing the right ladder for your pool - safety, sizing, and installation tips.
 
 
 
@@ -1757,7 +1762,7 @@ Choosing the right ladder for your pool — safety, sizing, and installation tip
 
 Need Hands-On Help?
 Schedule a service visit.
-These videos cover the essentials — if you need equipment diagnostics or on-site help, we are a phone call away.
+These videos cover the essentials - if you need equipment diagnostics or on-site help, we are a phone call away.
 
 
 
@@ -1909,7 +1914,6 @@ Financing available through HFS Financial and Allegro Credit for qualified buyer
 ## Contact
 Source: https://www.us1pools.com/contact
 
-Contact Us
 Tell us about your pool issue or project idea.
 Share a few details and our Franklinton team will guide the next steps. We reply within two business days.
 
@@ -1918,50 +1922,7 @@ Share a few details and our Franklinton team will guide the next steps. We reply
 
 
 
-Showroom & Phone
-Call, email, or visit US-1 Pools.
-Based in Franklinton and serving Franklin, Wake, Durham, and Vance counties.
-
-
-
-Storefront Address
-3453 US Hwy 1 South Franklinton, NC 27525
-
-
-Phone
-
-Primary: 919.441.0033
-Secondary: 919.864.0277
-Also: 919.880.4323
-
-
-
-Email
-us1pools@gmail.com
-Replies within 2 business days.
-
-
-Seasonal Hours
-Closed for the winter starting November 1. We reopen in mid-February and will post spring hours then.
-
-
-
-
-Call 919.441.0033
-Estimate Pool Cost
-
-
-
-
-US-1 Pools · 3453 US Hwy 1 South, Franklinton, NC
-Directions &#8599;
-
-
-
-
-
-
-
+Contact Us
 
 
 Full name *
@@ -2026,7 +1987,47 @@ Tell us about your issue or project idea
 
 
 Get a Free Quote
-Sent directly to Shayne, Cathy, Tonni, and Alan in Franklinton — never shared with lead brokers.
+Sent directly to Shayne, Cathy, Tonni, and Alan in Franklinton, never shared with lead brokers.
+
+
+
+Showroom & Phone
+Call, email, or visit US-1 Pools.
+Based in Franklinton and serving Franklin, Wake, Durham, and Vance counties.
+
+
+
+Storefront Address
+3453 US Hwy 1 South Franklinton, NC 27525
+
+
+Phone
+
+Primary: 919.441.0033
+Secondary: 919.864.0277
+Also: 919.880.4323
+
+
+
+Email
+us1pools@gmail.com
+Replies within 2 business days.
+
+
+Seasonal Hours
+Closed for the winter starting November 1. We reopen in mid-February and will post spring hours then.
+
+
+
+
+Call 919.441.0033
+Estimate Pool Cost
+
+
+
+
+US-1 Pools · 3453 US Hwy 1 South, Franklinton, NC
+Directions
 
 ---
 
@@ -2097,14 +2098,17 @@ Everything you need to know to keep your pool crystal clear and equipment runnin
 
 
 
+
+
 Weekly Maintenance Checklist
 
-Test water chemistry — pH, chlorine, alkalinity (use test strips or bring a sample to our retail counter)
-Skim debris — leaves, bugs, and surface contaminants
-Brush walls and floor — prevent algae buildup
-Vacuum — manual or automatic cleaner
-Check filter pressure — backwash if needed
-Inspect equipment — listen for unusual pump noise, check for leaks
+Test water chemistry : pH, chlorine, alkalinity (use test strips or bring a sample to our retail counter)
+Skim debris : leaves, bugs, and surface contaminants
+Brush walls and floor : prevent algae buildup
+Vacuum : manual or automatic cleaner
+Check filter pressure : backwash if needed
+Inspect equipment : listen for unusual pump noise, check for leaks
+
 
 
 Water Chemistry Basics
@@ -2120,6 +2124,7 @@ Cyanuric Acid (stabilizer): 30 - 50 ppm
 Bring water samples to our Franklinton location for free testing and personalized chemical recommendations.
 
 
+
 Winterizing Your Pool (North Carolina)
 Most local pools close mid-November through early March. Here's how to winterize properly:
 
@@ -2128,9 +2133,10 @@ Lower water level below skimmer and returns (in-ground pools).
 Drain and blow out plumbing lines to prevent freeze damage.
 Add winterizing chemicals (algaecide and shock).
 Cover the pool with a secure winter cover to block debris and sunlight.
-Store accessories — ladders, cleaners, and hoses indoors.
+Store accessories : ladders, cleaners, and hoses indoors.
 
-Not comfortable doing it yourself? We offer full winterization services — call (919) 441-0033 to schedule.
+Not comfortable doing it yourself? We offer full winterization services - call (919) 441-0033 to schedule.
+
 
 Opening Your Pool in Spring
 
@@ -2142,6 +2148,7 @@ Test and balance chemistry.
 Vacuum debris and brush surfaces.
 
 Want a hassle-free opening? Book our spring startup service and we'll handle everything.
+
 
 Common Pool Problems & Fixes
 
@@ -2160,6 +2167,7 @@ Causes: Clogged filter, blocked skimmer basket, or air leak in pump.
 Fix: Clean or backwash filter, empty skimmer and pump baskets, check for leaks.
 
 
+
 When to Call a Pro
 
 Persistent chemical imbalances you can't fix
@@ -2169,6 +2177,7 @@ Major algae outbreaks
 Equipment upgrades or replacements
 
 US-1 Pools offers on-site service, repairs, and equipment installs. Call us at (919) 441-0033 or request service online .
+
 
 
 
@@ -2187,7 +2196,7 @@ Source: https://www.us1pools.com/areas/durham.html
 
 Service Area
 Pool Sales, Service & Installation in Durham, NC
-Durham is the western edge of our service window — but worth the drive. We've installed pools across Hope Valley, Forest Hills, and the Treyburn corridor.
+Durham is the western edge of our service window, but worth the drive. We've installed pools across Hope Valley, Forest Hills, and the Treyburn corridor.
 
 
 
@@ -2195,7 +2204,7 @@ Durham is the western edge of our service window — but worth the drive. We've 
 
 
 Durham's farther-but-faithful pool company
-We maintain weekly routes for a small set of long-term customers in 27707 and 27712, and we take new Durham installs on a 4-6 week consult window — enough time to walk the site, pull permits, and stage the build properly. The drive is longer; the work is the same: in-house crew, no subcontractors, quotes that match invoices.
+We maintain weekly routes for a small set of long-term customers in 27707 and 27712, and we take new Durham installs on a 4-6 week consult window - enough time to walk the site, pull permits, and stage the build properly. The drive is longer; the work is the same: in-house crew, no subcontractors, quotes that match invoices.
 What we bring to Durham:
 
 In-ground and fiberglass installs across Durham County lots
@@ -2204,6 +2213,7 @@ Weekly maintenance for a small, established Durham customer base
 Pump and filter repairs scheduled in tight blocks to make the drive worthwhile
 Liner replacements with same-week scheduling
 Durham County permit coordination
+
 
 
 
@@ -2266,7 +2276,7 @@ Source: https://www.us1pools.com/areas/franklinton.html
 
 Service Area · HQ
 Pool Sales, Service & Installation in Franklinton, NC
-This is home. Our showroom at 3453 US Hwy 1 South is the closest thing US-1 Pools has to a town square — and if you live in Franklinton, we're already on your road.
+This is home. Our showroom at 3453 US Hwy 1 South is the closest thing US-1 Pools has to a town square, and if you live in Franklinton, we're already on your road.
 
 
 
@@ -2287,16 +2297,17 @@ Permit and HOA coordination with Franklin County (we file across the street)
 
 
 
+
 Service coverage in Franklinton
 We work the full Franklinton footprint and surrounding rural Franklin County:
 
-Town: 27525 — full coverage
+Town: 27525 - full coverage
 Lake Royale border and Cedar Creek
 Tar River corridor
 NC-56 and US-1 corridors
 Adjacent rural Franklin County addresses
 
-Drive time: we're already here — 0 minutes from the shop.
+Drive time: we're already here - 0 minutes from the shop.
 
 
 
@@ -2336,7 +2347,7 @@ No hidden fees. Quotes that match the final invoice.
 
 
 Full-service support
-Sales, design, permitting, install, and ongoing maintenance — all in one shop.
+Sales, design, permitting, install, and ongoing maintenance - all in one shop.
 
 
 
@@ -2357,7 +2368,7 @@ Source: https://www.us1pools.com/areas/henderson.html
 
 Service Area
 Pool Sales, Service & Installation in Henderson, NC
-Henderson and the Kerr Lake corridor sit at the northern edge of our service area — and lake-side homes get our priority Monday spring-opening slots.
+Henderson and the Kerr Lake corridor sit at the northern edge of our service area, and lake-side homes get our priority Monday spring-opening slots.
 
 
 
@@ -2365,15 +2376,16 @@ Henderson and the Kerr Lake corridor sit at the northern edge of our service are
 
 
 Henderson and the Kerr Lake corridor
-We've done above-ground installs across the Vance County lakeshore, in-ground builds on the older Henderson estate lots, and we coordinate water testing with the Henderson YMCA's seasonal pool prep. Our crews handle the long drive by stacking Henderson and Louisburg work into the same day — efficiency means honest pricing.
+We've done above-ground installs across the Vance County lakeshore, in-ground builds on the older Henderson estate lots, and we coordinate water testing with the Henderson YMCA's seasonal pool prep. Our crews handle the long drive by stacking Henderson and Louisburg work into the same day - efficiency means honest pricing.
 What we bring to Henderson:
 
 Above-ground installs along the Kerr Lake corridor
 In-ground builds on Henderson estate lots
-Lake-house spring openings and fall closings — priority Monday slots
+Lake-house spring openings and fall closings - priority Monday slots
 Hot tub and swim spa delivery and setup
 Pump, filter, and heater repairs scheduled with Louisburg routes for efficiency
 Liner replacements with on-shelf inventory
+
 
 
 
@@ -2415,7 +2427,7 @@ Why Henderson homeowners choose US-1 Pools
 
 Lake corridor pros We know lakefront access, dock proximity, and the seasonal rhythms of Kerr Lake homes.
 Priority openings Lake-house spring openings get our priority Monday slots.
-Stacked routing Henderson stacks with Louisburg routes — we don't pad the drive into your invoice.
+Stacked routing Henderson stacks with Louisburg routes - we don't pad the drive into your invoice.
 Established locally Years of work along Kerr Lake. Customers we still have on speed-dial.
 
 
@@ -2444,7 +2456,7 @@ Louisburg is the Franklin County seat and one of our oldest service areas. We wo
 
 
 Louisburg's pool company since 2015
-Permit coordination with Franklin County happens in Louisburg — the same building we file in — so paperwork moves fast on Louisburg projects. We've installed pools on Tar River lots that need engineered fill, in the College Park grid, and on acreage outside town with their own septic and well considerations.
+Permit coordination with Franklin County happens in Louisburg, the same building we file in, so paperwork moves fast on Louisburg projects. We've installed pools on Tar River lots that need engineered fill, in the College Park grid, and on acreage outside town with their own septic and well considerations.
 What we bring to Louisburg:
 
 Above-ground and in-ground installations on Tar River bottomland and acreage
@@ -2453,6 +2465,7 @@ Weekly maintenance routes through Louisburg in active season
 Pump, filter, and heater repairs
 Liner replacements with on-shelf inventory
 Same-day Franklin County permit coordination
+
 
 
 
@@ -2492,10 +2505,10 @@ Call (919) 441-0033
 
 Why Louisburg homeowners choose US-1 Pools
 
-County seat advantage We file permits in Louisburg — paperwork is fast because we're in the building.
+County seat advantage We file permits in Louisburg - paperwork is fast because we're in the building.
 Tar River expertise Bottomland fill and drainage done right, every time.
 Established locally One of our oldest service areas. We know your neighbors' pools.
-Full-service shop Sales, install, repair, water care — all in-house.
+Full-service shop Sales, install, repair, water care - all in-house.
 
 
 
@@ -2536,6 +2549,7 @@ Chemical testing and water care support
 
 
 
+
 Service coverage in Raleigh
 We regularly work in these Raleigh neighborhoods and zip codes:
 
@@ -2556,7 +2570,7 @@ Drive time: ~30 minutes from our Franklinton shop. New installs are scheduled ar
 
 Ready to start?
 Get a free quote for your Raleigh pool project
-We'll visit your property, discuss your vision, and provide a detailed estimate — no obligation.
+We'll visit your property, discuss your vision, and provide a detailed estimate - no obligation.
 
 
 
@@ -2585,7 +2599,7 @@ No hidden fees. Clear quotes that match our final invoices.
 
 
 Full-service support
-From design and permitting to installation and ongoing maintenance — we handle it all.
+From design and permitting to installation and ongoing maintenance: we handle it all.
 
 
 
@@ -2606,7 +2620,7 @@ Source: https://www.us1pools.com/areas/wake-forest.html
 
 Service Area
 Pool Sales, Service & Installation in Wake Forest, NC
-Wake Forest backyards lean clay-heavy, which means our crews lean on engineered base prep and proper drainage on every install — no shortcuts on the dirt work.
+Wake Forest backyards lean clay-heavy, which means our crews lean on engineered base prep and proper drainage on every install - no shortcuts on the dirt work.
 
 
 
@@ -2620,9 +2634,10 @@ What we bring to Wake Forest:
 Above-ground and in-ground installs with engineered base prep for clay soil
 Hot tub and swim spa delivery, setup, and electrical coordination
 Weekly and seasonal maintenance routes already running through your neighborhood
-Pump, filter, and heater repairs — same-day service in active season
+Pump, filter, and heater repairs - same-day service in active season
 Liner replacements with on-shelf GLI and Latham patterns
 HOA paperwork and Wake County permit coordination
+
 
 
 
@@ -2647,7 +2662,7 @@ Drive time: ~25 minutes from our Franklinton shop.
 
 Ready to start?
 Get a free quote for your Wake Forest pool
-We'll visit your property, walk the site for soil and drainage, and provide a detailed estimate — no obligation.
+We'll visit your property, walk the site for soil and drainage, and provide a detailed estimate - no obligation.
 
 
 
@@ -2662,10 +2677,10 @@ Call (919) 441-0033
 
 Why Wake Forest homeowners choose US-1 Pools
 
-Clay-soil expertise We do the engineered base work others skip — pools that hold their grade through Carolina seasons.
+Clay-soil expertise We do the engineered base work others skip - pools that hold their grade through Carolina seasons.
 HOA fluency We know which Wake Forest HOAs want fence-spec submittals up front and which need plot drawings.
 Local routes Our weekly service trucks already run through Wake Forest twice a week.
-Full-service shop Sales, install, repair, and water care — one phone number for the whole pool lifecycle.
+Full-service shop Sales, install, repair, and water care - one phone number for the whole pool lifecycle.
 
 
 
@@ -2685,7 +2700,7 @@ Source: https://www.us1pools.com/areas/youngsville.html
 
 Service Area
 Pool Sales, Service & Installation in Youngsville, NC
-Youngsville is right next door — 12 minutes that puts our trucks on your gravel before the coffee gets cold.
+Youngsville is right next door - 12 minutes that puts our trucks on your gravel before the coffee gets cold.
 
 
 
@@ -2702,6 +2717,7 @@ Weekly maintenance routes Mondays and Thursdays
 Pump, filter, and heater repairs with same-day turnaround in season
 Liner replacements with same-week scheduling for Franklin County
 Permit coordination handled in-house
+
 
 
 
@@ -2744,7 +2760,7 @@ Why Youngsville homeowners choose US-1 Pools
 Closest neighbor 12 minutes from your driveway. Same-day visits in active season.
 Routes through your block Maintenance trucks run Youngsville Mondays and Thursdays.
 Lake Royale experience We know waterfront and lake-corridor pool requirements cold.
-Same-county permits Franklin County permitting handled in-house — paperwork moves fast.
+Same-county permits Franklin County permitting handled in-house - paperwork moves fast.
 
 
 
