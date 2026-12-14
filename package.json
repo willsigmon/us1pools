@@ -8,6 +8,8 @@
     "check:json": "node scripts/check-json.mjs",
     "check:syntax": "node scripts/check-syntax.mjs",
     "check:links": "node scripts/check-links.mjs",
+    "check:runtime": "node scripts/check-runtime.mjs",
+    "bench:calculator": "node scripts/bench-calculator.mjs",
     "check": "npm run check:syntax && npm run check:json && npm run check:links",
     "build:llms": "node scripts/build-llms-txt.mjs",
     "ci": "npm run check"
@@ -20,5 +22,8 @@
   },
   "overrides": {
     "sharp": "^0.35.5"
+  },
+  "devDependencies": {
+    "playwright": "1.65.0"
   }
 }

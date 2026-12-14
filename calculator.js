@@ -61,21 +61,19 @@
   const setActiveStep = (stepKey) => {
     updateProgress(stepKey);
     calculatorSteps.forEach((step) => {
-      const isActive = step.dataset.step === String(stepKey);
-      step.classList.toggle("active", isActive);
-      if (isActive) {
-        const firstOption = step.querySelector(".calculator-option");
-        if (firstOption) {
-          window.setTimeout(() => firstOption.focus(), 50);
-        } else {
-          const firstHeading = step.querySelector("h3, h2");
-          if (firstHeading) {
-            firstHeading.setAttribute("tabindex", "-1");
-            window.setTimeout(() => firstHeading.focus(), 50);
-          }
-        }
-      }
+      step.classList.toggle("active", step.dataset.step === String(stepKey));
     });
+
+    // Finish hiding the old step before focus can scroll to the new one.
+    const activeStep = calculator.querySelector(".calculator-step.active");
+    const firstOption = activeStep?.querySelector(".calculator-option");
+    if (firstOption) {
+      firstOption.focus();
+    } else {
+      const heading = activeStep?.querySelector("h3, h2");
+      heading?.setAttribute("tabindex", "-1");
+      heading?.focus();
+    }
   };
 
   const calculateResult = () => {
@@ -137,9 +135,16 @@
     setActiveStep(1);
   };
 
+  // The second click can land on a different control, even Back or Get a Free Quote.
+  calculator.addEventListener("click", (event) => {
+    if (event.detail <= 1 || !event.target.closest(".calculator-option, button, a")) return;
+    event.preventDefault();
+    event.stopPropagation();
+  }, { capture: true });
+
   calculatorOptions.forEach((option) => {
     const handleSelect = () => {
-      const step = option.closest(".calculator-step");
+      const step = option.closest(".calculator-step.active");
       const stepNum = step?.dataset.step;
       if (!stepNum) return;
 
@@ -154,14 +159,14 @@
         additionHigh: Number.parseInt(option.dataset.additionHigh || option.dataset.additionLow || option.dataset.addition || "0", 10),
       };
 
-      window.setTimeout(nextStep, 260);
+      nextStep();
     };
 
     option.addEventListener("click", handleSelect);
     option.addEventListener("keydown", (e) => {
       if (e.key === "Enter" || e.key === " ") {
         e.preventDefault();
-        handleSelect();
+        if (!e.repeat) handleSelect();
       }
     });
   });
