@@ -77,11 +77,9 @@ A complete rebuild of the US-1 Pools website with modern web standards, improved
 ### Technical Improvements
 
 #### Performance
-- Lazy loading on gallery images
-- Preconnect to Google Fonts
-- Async/defer script loading
-- Optimized image sizes
-- Minimal CSS/JS footprint
+- Local controls use ordered deferred scripts; analytics load independently at low priority.
+- Calculator selections advance and move focus without fixed waits.
+- For responsive `<picture>` entries, the lightbox uses the full-size photo in the browser's preferred format. It can reuse the grid image when that version is already loaded.
 
 #### Accessibility
 - ARIA labels on interactive elements
@@ -134,6 +132,19 @@ us1pools/
 ```
 
 ## 🛠️ Development
+
+### Local runtime checks
+
+```bash
+npm ci
+npx playwright install chromium --only-shell  # once per Playwright version
+npm run check:runtime
+npm run bench:calculator -- 7ad0ec2
+```
+
+The browser checks serve files from this checkout, hold analytics requests open, and block external requests and form submissions. They test the menu and chat across the site, the calculator-to-contact handoff, and gallery downloads at 1× and 2× pixel density.
+
+The benchmark compares a local commit's `calculator.js` with the working copy on the same page. It reports the median from each click to the first animation frame with the next step visible and focused (11 estimates, 44 selections per version). This measures interaction latency, not page load or time spent deciding. Omit the commit hash to measure just the working copy.
 
 ### Local Preview
 ```bash

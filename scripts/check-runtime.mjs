@@ -1,0 +1,115 @@
+import assert from "node:assert/strict";
+import { readdir } from "node:fs/promises";
+import { chromium } from "playwright";
+import { analytics, localPage } from "./local-page.mjs";
+
+// Keep analytics pending until the controls have worked.
+async function checkPage(browser, path, check, deviceScaleFactor = 2) {
+  const pending = [];
+  const page = await localPage(browser, { deviceScaleFactor, onAnalytics: (route) => pending.push(route) });
+  const errors = [];
+  page.on("pageerror", (error) => errors.push(error));
+
+  await page.goto(path, { waitUntil: "domcontentloaded" });
+  const menu = page.locator(".nav-toggle");
+  await menu.click();
+  assert.equal(await menu.getAttribute("aria-expanded"), "true");
+  await page.keyboard.press("Escape");
+  await page.locator(".chat-toggle").click();
+  assert(await page.locator("#chatInput").isVisible());
+  await page.keyboard.press("Escape");
+  const result = await check?.(page, deviceScaleFactor);
+
+  assert.equal(pending.length, analytics.size);
+  assert.deepEqual(new Set(pending.map((route) => route.request().url())), analytics);
+  await Promise.all(pending.map((route) => route.fulfill({ contentType: "text/javascript", body: "" })));
+  await page.waitForLoadState("load");
+  assert.deepEqual(errors, []);
+  await page.close();
+  return result;
+}
+
+async function checkCalculator(page) {
+  const step = page.locator(".calculator-step.active");
+  const current = () => step.getAttribute("data-step");
+  const first = step.locator(".calculator-option").first();
+  const initialRange = (await first.locator("strong").textContent()).replace("Typical range: ", "");
+  await first.dblclick();
+  assert.equal(await current(), "2");
+  assert(await first.evaluate((el) => el === document.activeElement));
+
+  await page.keyboard.down("Enter");
+  await page.keyboard.down("Enter"); // auto-repeat on the newly focused option
+  await page.keyboard.up("Enter");
+  assert.equal(await current(), "3");
+  await step.locator("[data-calculator-back]").click();
+  assert.equal(await current(), "2");
+  await step.locator('[data-value="medium"]').click();
+  await page.keyboard.press("Space");
+  await page.keyboard.press("Enter");
+
+  assert.equal(await current(), "result");
+  assert(await page.locator("#calculatorResult").evaluate((el) => el === document.activeElement));
+  const estimate = await page.locator("#calculatorResult").textContent();
+  assert.equal(estimate, initialRange);
+  // A second click in the same spot must not follow a newly revealed link.
+  const followed = await page.locator("#calculatorQuoteLink").evaluate((link) =>
+    link.dispatchEvent(new MouseEvent("click", { detail: 2, bubbles: true, cancelable: true }))
+  );
+  assert.equal(followed, false);
+  const quote = new URL(await page.locator("#calculatorQuoteLink").getAttribute("href"), page.url());
+  assert.equal(quote.pathname, "/contact.html");
+  assert(quote.searchParams.get("note").includes(estimate));
+  await step.locator("[data-calculator-reset]").click();
+  assert.equal(await current(), "1");
+  assert.equal(await page.locator(".calculator-option.selected").count(), 0);
+  return quote;
+}
+
+async function decodedSource(img) {
+  await img.decode();
+  return img.currentSrc;
+}
+
+async function checkGallery(page, dpr) {
+  const photo = page.locator(".gallery-grid picture img").first();
+  const preview = await photo.evaluate(decodedSource);
+  const webp = await photo.evaluate((img) => img.src);
+  const avif = webp.replace(/\.webp$/, ".avif");
+  assert.equal(preview, dpr === 2 ? avif : avif.replace("-1280.", "-640."));
+  const downloads = [];
+  page.on("request", (request) => {
+    if ([avif, webp].includes(request.url())) downloads.push(request.url());
+  });
+  await photo.click();
+  const viewer = page.locator("dialog[open] .lightbox-image");
+  assert.equal(await viewer.evaluate(decodedSource), avif);
+  assert.deepEqual(downloads, dpr === 2 ? [] : [avif]);
+  await page.keyboard.press("ArrowLeft"); // wrap from a picture to a standalone img
+  const last = page.locator(".gallery-grid img").last();
+  assert.equal(await viewer.getAttribute("alt"), await last.getAttribute("alt"));
+  assert.equal(await viewer.evaluate(decodedSource), await last.evaluate((img) => img.currentSrc || img.src));
+}
+
+const browser = await chromium.launch();
+try {
+  const quote = await checkPage(browser, "/calculator.html", checkCalculator);
+  await checkPage(browser, quote.href, async (page) => {
+    for (const [field, param] of [["project", "project"], ["details", "note"]]) {
+      assert.equal(await page.locator(`[name="${field}"]`).inputValue(), quote.searchParams.get(param));
+    }
+  });
+  for (const dpr of [1, 2]) await checkPage(browser, "/gallery.html", checkGallery, dpr);
+
+  const checked = new Set(["calculator.html", "contact.html", "gallery.html"]);
+  for (const dir of ["", "areas/", "guides/"]) {
+    for (const file of await readdir(dir || ".")) {
+      if (!file.endsWith(".html") || checked.has(dir + file)) continue;
+      await checkPage(browser, "/" + dir + file);
+      checked.add(dir + file);
+    }
+  }
+  console.log(`Verified controls on ${checked.size} pages, including calculator, quote handoff and gallery, without analytics.`);
+} finally {
+  await browser.close();
+}
