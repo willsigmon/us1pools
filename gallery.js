@@ -68,23 +68,32 @@
   nextBtn.setAttribute("aria-label", "Next photo");
   nextBtn.textContent = "\u203A";
 
+  const lbPicture = document.createElement("picture");
   const lbImage = document.createElement("img");
   lbImage.className = "lightbox-image";
   lbImage.alt = "";
   lbImage.hidden = true;
+  lbPicture.appendChild(lbImage);
 
   const lbCaption = document.createElement("div");
   lbCaption.className = "lightbox-caption";
   lbCaption.id = "lightboxCaption";
   lightbox.setAttribute("aria-describedby", "lightboxCaption");
 
-  lightbox.append(closeBtn, prevBtn, nextBtn, lbImage, lbCaption);
+  lightbox.append(closeBtn, prevBtn, nextBtn, lbPicture, lbCaption);
   document.body.appendChild(lightbox);
 
   const showLightbox = (idx, sourceImage) => {
     currentImageIndex = idx;
     lastFocusedImage = sourceImage || lightboxImages[idx];
     const img = lightboxImages[idx];
+    // Reuse the grid's full-size format instead of downloading a second copy as WebP.
+    const sources = Array.from(img.closest("picture")?.querySelectorAll("source") ?? [], (source) => {
+      const full = source.cloneNode();
+      full.sizes = `${img.getAttribute("width")}px`;
+      return full;
+    });
+    lbPicture.replaceChildren(...sources, lbImage);
     lbImage.hidden = false;
     lbImage.src = img.dataset.full || img.currentSrc || img.src;
     lbImage.alt = img.alt;
