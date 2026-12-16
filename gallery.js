@@ -8,7 +8,7 @@
 
   const updateCount = (visibleCount) => {
     if (!filterCount) return;
-    filterCount.textContent = `Showing ${visibleCount} of ${galleryItems.length} projects`;
+    filterCount.textContent = `Showing ${visibleCount} of ${galleryItems.length} photos`;
   };
 
   if (filterButtons.length && galleryItems.length) {
