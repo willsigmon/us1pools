@@ -8,7 +8,7 @@
   const typeLabels = {
     "above-ground": "Above-ground pool",
     "in-ground-vinyl": "In-ground vinyl liner pool",
-    "in-ground-fiberglass": "In-ground fiberglass pool",
+    "in-ground-fiberglass": "In-ground Imagine Fiberglass pool",
     "spa": "Hot tub / spa"
   };
 

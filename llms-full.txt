@@ -1,6 +1,6 @@
 # US-1 Pools — Full Site Content
 
-> Plain-text corpus of every public page on us1pools.com. Generated for AI crawlers and language models. Last build: 2026-12-11
+> Plain-text corpus of every public page on us1pools.com. Generated for AI crawlers and language models. Last build: 2026-12-18
 
 ## Contact and Current Hours
 
@@ -14,7 +14,7 @@
 Source: https://www.us1pools.com/
 
 Sales · Service · Installs · Retail
-The premier aquatic experts in The Triangle.
+The premier aquatic experts in Franklin & surrounding counties.
 Sales, service, and installation: US-1 Pools does it all.
 
 Get a Free Quote
@@ -24,7 +24,7 @@ Estimate Pool Cost
 
 
 
-Imagine Fiberglass in-ground pool
+In-ground & above-ground liner changes, service, and maintenance
 
 
 View gallery
@@ -69,7 +69,7 @@ In-Ground
 
 
 In-Ground Pools
-Steel wall in-ground builds, Cardinal and Latham vinyl liner pools, and Imagine Fiberglass shells with Pentair equipment and clear material guidance.
+Steel wall in-ground builds with Latham/GLI vinyl liners. Imagine Fiberglass shells with Pentair equipment packages.
 
 Imagine Fiberglass
 Steel Wall
@@ -85,8 +85,8 @@ Explore In-Ground Options
 Above-Ground & Hybrid
 
 
-Above-Ground Pools
-Resin, steel-wall, and Aquasport or Oasis hybrid systems (Oasis recessed up to 27–30 in.) with optional deck packages and start-up service.
+Above Ground and Hybrid Pools
+Steel and aluminum coated walls with above/semi-inground and in-ground options. Packages can include automatic cleaners, step options, and liner upgrades.
 
 Aquasport & Oasis
 Nakoma & Discovery
@@ -149,7 +149,7 @@ Rectangular in-ground pool at sunset
 Experience
 1986
 Pool industry experience across North Carolina.
-4 Triangle Counties
+Franklin & Surrounding Counties
 
 
 
@@ -353,7 +353,7 @@ In-ground pool with deep blue patterned liner and stone coping
 
 
 Customer Reviews
-Trusted by families across the Triangle.
+Trusted by families across Franklin and surrounding counties.
 Honest pricing, same-day troubleshooting when it counts, and year-round water care from neighbors you know by name.
 
 
@@ -585,7 +585,7 @@ Source: https://www.us1pools.com/pools
 
 Pools & Spas
 Find the right pool for how you live outside.
-US-1 Pools separates the choice clearly: above-ground systems, in-ground steel wall, vinyl liner and fiberglass options, and hot tubs or swim spas.
+US-1 Pools separates the choice clearly: above-ground systems, in-ground steel wall, vinyl liner and Imagine Fiberglass options, and hot tubs or swim spas.
 
 
 
@@ -613,8 +613,8 @@ Hybrid Oasis with deck package
 
 
 In-Ground Pools
-Steel wall, vinyl liner, and fiberglass options.
-We separate steel wall in-ground builds, vinyl liner replacements, and fiberglass shell options during the quote so the material choice stays clear.
+Steel wall, vinyl liner, and Imagine Fiberglass options.
+We separate steel wall in-ground builds, vinyl liner replacements, and Imagine Fiberglass shell options during the quote so the material choice stays clear.
 
 Steel wall
 Vinyl liner
@@ -624,7 +624,7 @@ Explore in-ground
 
 
 
-Fiberglass in-ground pool with splash pad
+Imagine Fiberglass in-ground pool with splash pad
 
 
 
@@ -731,9 +731,7 @@ Discovery
 
 
 
-
-
-Oval above-ground pool with gray wall panels and gravel border
+Above-ground pool with retaining wall
 
 
 
@@ -756,7 +754,25 @@ Oasis
 
 
 
+
 Hybrid pool with patterned liner, gray coping, and gazebo
+
+
+
+
+
+
+
+Hybrid Oasis above-ground pool with gray wall panels and deck
+
+
+
+
+
+
+
+Hybrid Aquasport above-ground pool at dusk with string lights
+
 
 
 
@@ -780,8 +796,7 @@ Southport
 
 
 
-
-Oval above-ground pool at dusk with string lights and pavers
+Above-ground pool wall and blue liner during installation
 
 
 
@@ -807,8 +822,8 @@ Get a Free Quote
 Source: https://www.us1pools.com/in-ground
 
 In-Ground Pools
-Steel wall, vinyl liner, and fiberglass options, clearly separated.
-US-1 Pools helps customers compare steel wall in-ground builds, vinyl liner replacements, fiberglass shell options, and the equipment that supports each pool type.
+Steel wall, vinyl liner, and Imagine Fiberglass options, clearly separated.
+US-1 Pools helps customers compare steel wall in-ground builds, vinyl liner replacements, Imagine Fiberglass shell options, and the equipment that supports each pool type.
 
 
 
@@ -816,7 +831,7 @@ US-1 Pools helps customers compare steel wall in-ground builds, vinyl liner repl
 
 
 In-ground planning
-Steel wall, vinyl liner, and fiberglass options.
+Steel wall, vinyl liner, and Imagine Fiberglass options.
 We separate steel wall in-ground builds, vinyl liner replacements, and Imagine Fiberglass shell options during the quote. Features like splash pads are planned around the site.
 
 Steel wall
@@ -830,7 +845,7 @@ Imagine Fiberglass
 
 
 
-Filled in-ground pool with tanning ledge and concrete deck
+Completed in-ground pool with tanning ledge and concrete deck
 
 
 
@@ -852,7 +867,7 @@ Latham
 
 
 
-Finished rectangular in-ground pool with deep blue patterned liner
+Rectangular in-ground pool with deep blue patterned liner
 
 
 
@@ -866,11 +881,11 @@ Pentair pumps, filters, and heaters keep water moving efficiently with automatio
 
 
 Automation
-Control pumps, lights, and heat from one panel.
+Control pumps, lights, and heat from one panel or your phone.
 
 
-Salt or oxygen
-Alternative sanitation options for softer water.
+Chlorine, ionizer, salt, or oxygen
+Chlorine and ionizer systems, plus salt and oxygen options for softer water.
 
 
 Upgrade planning
@@ -933,7 +948,7 @@ Installations in progress
 
 
 
-In progress: empty in-ground pool with dark speckled interior and tanning ledge
+In progress
 
 
 
@@ -941,7 +956,7 @@ In progress: empty in-ground pool with dark speckled interior and tanning ledge
 
 
 
-In progress: white fiberglass pool shell set in red clay
+In progress
 
 
 
@@ -952,7 +967,7 @@ In progress: white fiberglass pool shell set in red clay
 
 Plan the right path
 Get the right in-ground recommendation.
-We will walk your site, map the layout, and recommend fiberglass shell, liner replacement, or equipment options based on what you actually need.
+We will walk your site, map the layout, and recommend above-ground or in-ground options, including Imagine Fiberglass shells, liner replacements, or equipment packages, based on what you actually need.
 
 
 
@@ -1434,7 +1449,7 @@ Request Service
 Source: https://www.us1pools.com/gallery
 
 Projects built for light, water, and long weekends.
-Explore finished in-ground builds, fiberglass splash-pad installations, custom vinyl liner replacements, above-ground and hybrid setups, and build milestones across Franklin and surrounding counties.
+Explore finished in-ground builds, Imagine Fiberglass splash-pad installations, custom vinyl liner replacements, above-ground and hybrid setups, and build milestones across Franklin and surrounding counties.
 
 
 
@@ -1444,7 +1459,7 @@ Explore finished in-ground builds, fiberglass splash-pad installations, custom v
 
 All
 In-ground
-Fiberglass
+Imagine Fiberglass
 Vinyl liner
 Above-ground
 Hybrid
@@ -1452,10 +1467,87 @@ Construction
 
 
 Gallery
-Showing 26 of 26 projects
+Showing 36 of 36 photos
 
 
 
+
+
+
+
+
+
+Finished in-ground pool with a broad deck and landscaped backyard
+
+
+
+
+
+
+In-ground pool with a curved edge, landscaped patio, and umbrellas
+
+
+
+
+
+
+Curved in-ground pool bordered by a concrete patio
+
+
+
+
+
+
+Rectangular pool beside a house and furnished concrete patio
+
+
+
+
+
+
+Wide view of a rectangular pool and patio surrounded by trees
+
+
+
+
+
+
+Overhead view of a rectangular pool beside a fenced yard
+
+
+
+
+
+
+Rectangular blue pool with a diving board and wooded backdrop
+
+
+
+
+
+
+Deep-blue in-ground pool with a concrete deck
+
+
+
+
+
+
+Close view of the blue finish and angled edge of an in-ground pool
+
+
+
+
+
+
+Blue cover fitted over a freeform pool beside patio loungers
+
+
+
+
+
+
+Above-ground pool wall and blue liner during installation
 
 
 
@@ -1511,7 +1603,7 @@ Hybrid pool with patterned liner, gray coping, and gazebo
 
 
 
-Oval above-ground pool with gray wall panels and deck
+Hybrid Oasis above-ground pool with gray wall panels and deck
 
 
 
@@ -1519,7 +1611,7 @@ Oval above-ground pool with gray wall panels and deck
 
 
 
-Oval above-ground pool at dusk with string lights
+Hybrid Aquasport above-ground pool at dusk with string lights
 
 
 
@@ -1535,7 +1627,7 @@ In-ground pool with new concrete deck (nearly finished)
 
 
 
-Empty in-ground pool with tanning ledge (in progress)
+In progress
 
 
 
@@ -1551,11 +1643,7 @@ Vinyl liner install with roman steps (in progress)
 
 
 
-Fiberglass pool shell set in red clay (in progress)
-
-
-
-Imagine Fiberglass in-ground pool
+In progress
 
 
 
@@ -1563,7 +1651,7 @@ Steel wall in-ground pool with deck
 
 
 
-Fiberglass in-ground pool with splash pad
+Imagine Fiberglass in-ground pool with splash pad
 
 
 
@@ -1587,7 +1675,7 @@ Wooded backyard pool installation
 
 
 
-Fiberglass splash-pad build in progress
+Imagine Fiberglass splash-pad build in progress
 
 
 
@@ -1603,7 +1691,7 @@ Hybrid Oasis - 27–30 in. max recess
 
 
 
-Above-ground pump & filter setup
+Hybrid above ground Oasis w/ pump filter setup
 
 
 
@@ -1805,8 +1893,8 @@ Custom shapes with vinyl liner finish.
 Typical range: $25,000 - $65,000
 
 
-In-Ground Fiberglass
-Pre-molded fiberglass shell, low maintenance.
+In-Ground Imagine Fiberglass
+Pre-molded Imagine Fiberglass shell, low maintenance.
 Typical range: $55,000 - $100,000
 
 
@@ -2207,7 +2295,7 @@ Durham's farther-but-faithful pool company
 We maintain weekly routes for a small set of long-term customers in 27707 and 27712, and we take new Durham installs on a 4-6 week consult window - enough time to walk the site, pull permits, and stage the build properly. The drive is longer; the work is the same: in-house crew, no subcontractors, quotes that match invoices.
 What we bring to Durham:
 
-In-ground and fiberglass installs across Durham County lots
+In-ground and Imagine Fiberglass installs across Durham County lots
 Hot tub and swim spa delivery and electrical coordination
 Weekly maintenance for a small, established Durham customer base
 Pump and filter repairs scheduled in tight blocks to make the drive worthwhile
