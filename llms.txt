@@ -29,7 +29,8 @@ US-1 Pools handles the full aquatic lifecycle: above-ground installs, Imagine Fi
 - [How-To Videos](https://www.us1pools.com/videos): Pool care video walkthroughs by Shayne Parrish.
 - [Pool Cost Calculator](https://www.us1pools.com/calculator): Multi-step quiz that produces an instant ballpark price range.
 - [Contact](https://www.us1pools.com/contact): Quote request form, verified Franklinton map, hours, phones.
-- [FAQ](https://www.us1pools.com/faq): Common questions about installation timelines, financing, permits, Chill Therapy, and seasonal care.
+- [FAQ](https://www.us1pools.com/faq): Financing, service areas, openings and closings, pool brands, water testing, and seasonal hours.
+- [Pay Online](https://www.us1pools.com/payment): Online payment for customers with a US-1 Pools invoice.
 
 ## Service areas
 
@@ -58,7 +59,7 @@ US-1 Pools handles the full aquatic lifecycle: above-ground installs, Imagine Fi
 - Awards: 2023 Best of the Best, 2025 Best of the Best
 - Financing: HFS Financial and Allegro Credit programs
 - Payment methods: Cash, credit card, online Stripe invoice payment, financing
-- Service radius: 30 minutes from Franklinton, NC (Franklin, Wake, Durham, Vance counties)
+- Service area: Based in Franklinton, NC and serving Franklin, Wake, Durham, and Vance counties.
 - Subcontractors used: None — in-house crew on every install
 - Permitting: Handled in-house including HOA coordination
 - Water care alternatives offered: Salt-based systems, Oxygen Pools (chlorine alternative)
