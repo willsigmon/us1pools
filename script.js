@@ -47,7 +47,10 @@
       expand(dropdownToggle, dropdown, !dropdown.classList.contains("open"));
     });
     navLinks.addEventListener("click", (event) => {
-      if (event.target.closest("a")) closeNav();
+      const link = event.target.closest("a");
+      // A new tab or phone dialer leaves focus on this page. Don't hide that link.
+      if (!link || link.target === "_blank" || link.protocol === "tel:" || event.metaKey || event.ctrlKey) return;
+      closeNav();
     });
     const dismissOutside = ({ target }) => {
       if (!dropdown.contains(target)) closeDropdown();
@@ -197,7 +200,9 @@
   chatMessages.className = "chat-messages";
   chatMessages.id = "chatMessages";
   chatMessages.setAttribute("role", "log");
+  chatMessages.setAttribute("aria-label", "Conversation");
   chatMessages.setAttribute("aria-live", "polite");
+  chatMessages.tabIndex = 0;
 
   const welcomeMsg = document.createElement("div");
   welcomeMsg.className = "chat-msg bot";
@@ -251,8 +256,16 @@
   chatPanel.appendChild(inputWrap);
 
   chatWidget.append(chatToggleBtn, chatPanel);
-  // On narrow screens the launcher lives in the utility row, never over a form or photo.
-  document.body.appendChild(chatWidget);
+  // In narrow layouts the floating button would obscure actions and form fields.
+  const compact = window.matchMedia("(max-width: 72rem)");
+  const placeChat = () => {
+    const focused = document.activeElement;
+    const row = compact.matches && document.querySelector(".utility-inner");
+    (row || document.body).appendChild(chatWidget);
+    if (chatWidget.contains(focused)) focused.focus({ preventScroll: true });
+  };
+  placeChat();
+  compact.addEventListener("change", placeChat);
 
   let chatOpen = false;
   const conversationHistory = [];
@@ -345,7 +358,8 @@
   const updateChatPendingState = (isPending) => {
     chatRequestInFlight = isPending;
     chatSendBtn.disabled = isPending;
-    chatInput.disabled = isPending;
+    chatInput.readOnly = isPending;
+    chatMessages.setAttribute("aria-busy", String(isPending));
     quickActions.querySelectorAll(".chat-quick-btn").forEach((b) => {
       b.disabled = isPending;
     });
@@ -429,6 +443,8 @@
 
     addMessage(trimmedText, "user");
     chatInput.value = "";
+    // Keep Escape and Tab available when the quick actions disappear or Send is disabled.
+    chatInput.focus();
     quickActions.style.display = "none";
     pushConversationEntry("user", trimmedText);
 
@@ -465,8 +481,6 @@
       updateChatPendingState(false);
       addMessage("Unable to reach the assistant right now. Call us at 919.441.0033 or use the Contact page.", "bot");
     }
-
-    if (chatOpen) chatInput.focus();
   };
 
   chatSendBtn.addEventListener("click", () => sendChatMessage(chatInput.value));

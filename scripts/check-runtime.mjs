@@ -15,9 +15,12 @@ async function checkPage(browser, path, check, deviceScaleFactor = 2) {
   await menu.click();
   assert.equal(await menu.getAttribute("aria-expanded"), "true");
   await page.keyboard.press("Escape");
+  assert.equal(await menu.getAttribute("aria-expanded"), "false");
+  assert(await menu.evaluate((el) => el === document.activeElement));
   await page.locator(".chat-toggle").click();
   assert(await page.locator("#chatInput").isVisible());
   await page.keyboard.press("Escape");
+  assert(await page.locator(".chat-toggle").evaluate((el) => el === document.activeElement));
   const result = await check?.(page, deviceScaleFactor);
 
   assert.equal(pending.length, analytics.size);
@@ -71,24 +74,67 @@ async function decodedSource(img) {
   return img.currentSrc;
 }
 
-async function checkGallery(page, dpr) {
-  const photo = page.locator(".gallery-grid picture img").first();
+async function checkPicture(page, photo, dpr, format) {
+  await photo.scrollIntoViewIfNeeded();
   const preview = await photo.evaluate(decodedSource);
   const webp = await photo.evaluate((img) => img.src);
   const avif = webp.replace(/\.webp$/, ".avif");
-  assert.equal(preview, dpr === 2 ? avif : avif.replace("-1280.", "-640."));
+  const full = format === "avif" ? avif : webp;
+  assert.equal(preview, dpr === 2 ? full : full.replace("-1280.", "-640."));
   const downloads = [];
-  page.on("request", (request) => {
+  const record = (request) => {
     if ([avif, webp].includes(request.url())) downloads.push(request.url());
-  });
+  };
+  page.on("request", record);
   await photo.click();
   const viewer = page.locator("dialog[open] .lightbox-image");
-  assert.equal(await viewer.evaluate(decodedSource), avif);
-  assert.deepEqual(downloads, dpr === 2 ? [] : [avif]);
-  await page.keyboard.press("ArrowLeft"); // wrap from a picture to a standalone img
-  const last = page.locator(".gallery-grid img").last();
+  assert.equal(await viewer.evaluate(decodedSource), full);
+  assert.deepEqual(downloads, dpr === 2 ? [] : [full]);
+  page.off("request", record);
+  await page.keyboard.press("Escape");
+}
+
+async function checkGallery(page, dpr) {
+  // Both WebP-only and AVIF+WebP photos exist. Neither format must depend on gallery order.
+  const avif = 'source[type="image/avif"]';
+  await checkPicture(page, page.locator(`.gallery-grid picture:not(:has(${avif})) img`).first(), dpr, "webp");
+  await checkPicture(page, page.locator(`.gallery-grid picture:has(${avif}) img`).first(), dpr, "avif");
+
+  await page.locator('[data-filter="hybrid"]').click();
+  const matches = page.locator('.gallery-grid [data-category~="hybrid"] img');
+  await matches.first().focus();
+  await page.keyboard.press("Enter");
+  const viewer = page.locator("dialog[open] .lightbox-image");
+  await page.keyboard.press("ArrowLeft"); // wrap within the filter to a standalone img
+  const last = matches.last();
   assert.equal(await viewer.getAttribute("alt"), await last.getAttribute("alt"));
-  assert.equal(await viewer.evaluate(decodedSource), await last.evaluate((img) => img.currentSrc || img.src));
+  assert.equal(await viewer.evaluate(decodedSource), await last.evaluate((img) => img.src));
+  await page.locator(".lightbox-next").focus();
+  await page.keyboard.press("Enter");
+  await page.keyboard.press("Enter");
+  assert.equal(await viewer.getAttribute("alt"), await matches.nth(1).getAttribute("alt"));
+  await page.keyboard.press("Escape");
+  assert(await matches.first().evaluate((el) => el === document.activeElement));
+}
+
+async function checkPendingChat(page) {
+  // Hold a synthetic reply entirely in Playwright; never send the request.
+  let releaseReply;
+  const pending = new Promise((resolve) => { releaseReply = resolve; });
+  await page.route("**/api/chat", async (route) => {
+    await pending;
+    await route.fulfill({ json: { reply: "Synthetic reply" } });
+  });
+  await page.locator(".chat-toggle").click();
+  const request = page.waitForRequest("**/api/chat");
+  await page.locator(".chat-quick-btn").first().press("Enter");
+  await request;
+  assert(await page.locator("#chatInput").evaluate((el) => el === document.activeElement && el.readOnly));
+  await page.keyboard.press("Escape");
+  assert(await page.locator("#chatPanel").isHidden());
+  releaseReply();
+  await page.getByText("Synthetic reply").waitFor({ state: "attached" });
+  assert(await page.locator(".chat-toggle").evaluate((el) => el === document.activeElement));
 }
 
 const browser = await chromium.launch();
@@ -100,8 +146,9 @@ try {
     }
   });
   for (const dpr of [1, 2]) await checkPage(browser, "/gallery.html", checkGallery, dpr);
+  await checkPage(browser, "/index.html", checkPendingChat);
 
-  const checked = new Set(["calculator.html", "contact.html", "gallery.html"]);
+  const checked = new Set(["calculator.html", "contact.html", "gallery.html", "index.html"]);
   for (const dir of ["", "areas/", "guides/"]) {
     for (const file of await readdir(dir || ".")) {
       if (!file.endsWith(".html") || checked.has(dir + file)) continue;
