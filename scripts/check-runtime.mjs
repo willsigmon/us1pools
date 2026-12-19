@@ -119,11 +119,12 @@ async function checkGallery(page, dpr) {
 
 async function checkPendingChat(page) {
   // Hold a synthetic reply entirely in Playwright; never send the request.
+  await page.clock.install();
   let releaseReply;
   const pending = new Promise((resolve) => { releaseReply = resolve; });
   await page.route("**/api/chat", async (route) => {
     await pending;
-    await route.fulfill({ json: { reply: "Synthetic reply" } });
+    await route.fulfill({ json: { reply: "Synthetic reply [GALLERY:0]" } });
   });
   await page.locator(".chat-toggle").click();
   const request = page.waitForRequest("**/api/chat");
@@ -134,6 +135,19 @@ async function checkPendingChat(page) {
   assert(await page.locator("#chatPanel").isHidden());
   releaseReply();
   await page.getByText("Synthetic reply").waitFor({ state: "attached" });
+  await page.clock.fastForward(500);
+  assert.equal(await page.locator("dialog[open]").count(), 0, "a dismissed chat must not open a delayed photo");
+  assert(await page.locator(".chat-toggle").evaluate((el) => el === document.activeElement));
+
+  // When still engaged, Escape from the photo must return to the visible launcher.
+  await page.keyboard.press("Enter");
+  await page.locator("#chatInput").fill("Test photo");
+  await page.keyboard.press("Enter");
+  await page.getByText("Synthetic reply").nth(1).waitFor({ state: "attached" });
+  await page.clock.fastForward(500);
+  await page.locator("dialog[open]").waitFor();
+  await page.keyboard.press("Escape");
+  await page.locator("dialog[open]").waitFor({ state: "detached" });
   assert(await page.locator(".chat-toggle").evaluate((el) => el === document.activeElement));
 }
 
@@ -146,9 +160,9 @@ try {
     }
   });
   for (const dpr of [1, 2]) await checkPage(browser, "/gallery.html", checkGallery, dpr);
-  await checkPage(browser, "/index.html", checkPendingChat);
+  await checkPage(browser, "/gallery.html", checkPendingChat);
 
-  const checked = new Set(["calculator.html", "contact.html", "gallery.html", "index.html"]);
+  const checked = new Set(["calculator.html", "contact.html", "gallery.html"]);
   for (const dir of ["", "areas/", "guides/"]) {
     for (const file of await readdir(dir || ".")) {
       if (!file.endsWith(".html") || checked.has(dir + file)) continue;

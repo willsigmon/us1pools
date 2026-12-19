@@ -68,7 +68,21 @@
         navToggle.focus();
       }
     });
-    mobile.addEventListener("change", closeNav);
+    // Some browsers blur a control hidden by a media query before firing "change".
+    let wasMobile = mobile.matches;
+    const restoreNavFocus = (control) => {
+      if (mobile.matches && navLinks.contains(control)) navToggle.focus();
+      if (!mobile.matches && (control === navToggle || dropdown.contains(control))) dropdownToggle.focus();
+      if (!mobile.matches && control?.matches(".header-mobile-call")) navLinks.querySelector(".nav-phone")?.focus();
+    };
+    navToggle.closest(".site-header")?.addEventListener("focusout", (event) => {
+      if (!event.relatedTarget && wasMobile !== mobile.matches) restoreNavFocus(event.target);
+    });
+    mobile.addEventListener("change", () => {
+      wasMobile = mobile.matches;
+      restoreNavFocus(document.activeElement);
+      closeNav();
+    });
 
     // The canonical maps rewrite aliases to the exact page, even within Pools & Spas.
     const canonical = document.querySelector('link[rel="canonical"]');
@@ -260,9 +274,12 @@
   const compact = window.matchMedia("(max-width: 72rem)");
   const placeChat = () => {
     const focused = document.activeElement;
-    const row = compact.matches && document.querySelector(".utility-inner");
-    (row || document.body).appendChild(chatWidget);
-    if (chatWidget.contains(focused)) focused.focus({ preventScroll: true });
+    const row = compact.matches ? document.querySelector(".utility-inner") : null;
+    (row ?? document.body).appendChild(chatWidget);
+    if (chatWidget.contains(focused)) {
+      focused.focus();
+      row?.scrollIntoView({ block: "nearest" });
+    }
   };
   placeChat();
   compact.addEventListener("change", placeChat);
@@ -431,6 +448,10 @@
     if (galleryMatch) {
       const index = Number.parseInt(galleryMatch[1], 10);
       window.setTimeout(() => {
+        // A late reply must not interrupt someone who already dismissed the chat.
+        if (!chatOpen || !document.querySelectorAll(".gallery-grid img")[index]) return;
+        // Opening the dialog hides the chat input; give it a visible return target.
+        chatToggleBtn.focus();
         window.dispatchEvent(new CustomEvent("us1-pools-open-lightbox", { detail: { index } }));
         addMessage("Opened the project gallery viewer.", "bot");
       }, 400);
