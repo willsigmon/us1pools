@@ -272,7 +272,7 @@
     object-fit: cover;
     border-radius: var(--corner);
   }
-  .image-card--natural img, .chill-hero-photo img { aspect-ratio: auto; }
+  .image-card--natural img { aspect-ratio: auto; }
   .image-card--portrait { max-width: 32rem; justify-self: center; }
   .image-card--product img, .image-card img[src*="garden-leisure"], .catalog-media--product img {
     object-fit: contain;
@@ -482,21 +482,6 @@
   [data-page="services"] .card-grid { grid-template-columns: 1fr 1fr; row-gap: var(--md); }
   [data-page="services"] .service-card { display: grid; grid-template-columns: 1fr 1.35fr; gap: var(--md); }
   [data-page="services"] .service-card p { margin: 0; }
-  .temp-callout, .thermal-labels { display: flex; align-items: center; justify-content: space-between; gap: var(--md); }
-  .temp-callout { margin-bottom: var(--gap); padding: var(--gap); background: var(--deep); color: var(--deck); border-radius: var(--corner); }
-  .temp-range { font: 700 var(--chapter)/1.1 var(--display); letter-spacing: -.04em; margin-bottom: var(--xs); }
-  .temp-callout-meta { color: var(--wave); font-weight: 700; }
-  .content-grid:has(.chill-spec-panel) { align-items: start; }
-  .thermal-bar-wrap { margin-block: var(--lg); }
-  .thermal-end--warm { text-align: right; }
-  .thermal-end strong, .chill-metric strong { display: block; font: 700 var(--label)/1.3 var(--display); }
-  .thermal-track { height: var(--xs); background: linear-gradient(90deg, var(--blue), var(--wave), var(--sun)); margin-top: var(--xs); }
-  .chill-metrics { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sm); font-size: var(--small); margin-bottom: var(--md); }
-  .chill-metric { padding-top: var(--sm); border-top: var(--rule); }
-  .specs-table { width: 100%; margin-top: var(--md); border-collapse: collapse; text-align: left; }
-  .specs-table :is(td, th) { border-top: var(--rule); vertical-align: top; padding: .875rem 0; }
-  .specs-table th { width: 38%; padding-right: var(--sm); color: var(--ink); }
-
   /* A reading rail on wide screens, single-column prose on a phone. */
   [data-page="guides"] .section { padding-top: 0; }
   .guide-photo { display: block; width: 100%; aspect-ratio: 4.8; object-fit: cover; object-position: 50% 64%; margin-bottom: var(--space); }
@@ -845,7 +830,6 @@
     #recent-work figure:last-child { grid-column: auto; }
     #recent-work figure:last-child img { aspect-ratio: 4/3; }
     #service-areas .container { gap: 0; }
-    .temp-callout { flex-direction: column; align-items: start; }
     .gallery-grid:not(.is-filtered) .image-card:first-child picture img { position: static; height: auto; }
     .gallery-grid:not(.is-filtered) .image-card:first-child { grid-row: auto; }
     .gallery-grid { grid-template-columns: 1fr 1fr; }

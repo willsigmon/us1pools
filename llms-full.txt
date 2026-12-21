@@ -1,6 +1,6 @@
 # US-1 Pools — Full Site Content
 
-> Plain-text corpus of every public page on us1pools.com. Generated for AI crawlers and language models. Last build: 2026-12-18
+> Plain-text corpus of every public page on us1pools.com. Generated for AI crawlers and language models. Last build: 2026-12-21
 
 ## Contact and Current Hours
 
@@ -34,7 +34,7 @@ View gallery
 
 
 
-Above-ground packages, in-ground builds, Garden Leisure spas, Chill Therapy cold plunges, permitting, and water care across Franklin and surrounding counties.
+Above-ground packages, in-ground builds, Garden Leisure spas, plunge pools, permitting, and water care across Franklin and surrounding counties.
 
 
 
@@ -51,7 +51,7 @@ NC Licensed & CPO Certified
 
 
 
-Pools, Spas & Cold Plunge
+Pools & Spas
 Find the right water for your backyard.
 Every option separated cleanly by placement and material, plus custom vinyl liners and ballpark budgeting.
 
@@ -68,31 +68,45 @@ Pool Cost Calculator
 In-Ground
 
 
-In-Ground Pools
-Steel wall in-ground builds with Latham/GLI vinyl liners. Imagine Fiberglass shells with Pentair equipment packages.
-
 Imagine Fiberglass
-Steel Wall
-Vinyl Liner
-
-Explore In-Ground Options
+Choose a fiberglass shell with built-in features like a spa or splash pad. We match the pool with a Pentair equipment package.
+Explore Fiberglass Pools
 
 
 
 
 
 
-Above-Ground & Hybrid
+In-Ground
 
 
-Above Ground and Hybrid Pools
-Steel and aluminum coated walls with above/semi-inground and in-ground options. Packages can include automatic cleaners, step options, and liner upgrades.
+Vinyl Liner Pools
+Pair a steel wall pool with a Latham or GLI vinyl liner. Choose the pattern, steps, and ledge layout for your backyard.
+Explore Vinyl Liner Pools
 
-Aquasport & Oasis
-Nakoma & Discovery
-Steel Models
 
-Explore Above-Ground
+
+
+
+
+Above-Ground
+
+
+Above-Ground Pools
+Compare steel and resin options, then choose steps, a deck, or an automatic cleaner for your pool.
+Explore Above-Ground Pools
+
+
+
+
+
+
+Hybrid
+
+
+Hybrid Pools
+Compare AquaSport and Oasis for a partially recessed pool. AquaSport can also be installed entirely below ground level.
+Explore Hybrid Pools
 
 
 
@@ -116,17 +130,12 @@ Explore Hot Tubs & Spas
 
 
 
-40&#176;F – 104&#176;F
+8′ × 15′
 
 
-Chill Therapy Series
-Cold-plunge performance with spa-grade comfort. Mini-inverter chiller, HydroPur filter plus ozone, 120V plug-and-play power, and matching cover and step.
-
-40&#176;F–104&#176;F Range
-120V / 7.5A
-HydroPur + Ozone
-
-View Chill Therapy Specs
+Plunge Pool
+A compact pool for cooling off without giving up the patio. See how this 4-foot-deep pool fits beside an outdoor seating area.
+View Plunge Pool
 
 
 
@@ -223,7 +232,7 @@ Pool Care Guide
 
 
 
-Finished vinyl liner pool with clear water and coping
+In-ground pool with a spiral slide beside a pond
 
 
 
@@ -594,7 +603,7 @@ US-1 Pools separates the choice clearly: above-ground systems, in-ground steel w
 
 Above Ground
 Fast installs with steel, resin, and hybrid options.
-Above-ground pools use visible wall and frame systems with a replaceable vinyl liner inside. Model availability changes, so we match the structure, liner style, Aquasport or Oasis hybrid option, and deck package to your yard during the quote.
+Above-ground pools use visible wall and frame systems with a replaceable vinyl liner inside. Model availability changes, so we match the structure, liner style, AquaSport or Oasis hybrid option, and deck package to your yard during the quote.
 
 Genesis
 Nakoma
@@ -604,7 +613,7 @@ Explore above-ground
 
 
 
-Hybrid Oasis with deck package
+Round above-ground pool
 
 
 
@@ -624,7 +633,7 @@ Explore in-ground
 
 
 
-Imagine Fiberglass in-ground pool with splash pad
+Imagine Fiberglass in-ground pool with cascading waterfall
 
 
 
@@ -652,19 +661,29 @@ Garden Leisure hot tubs & swim spas
 
 
 
-Cold Plunge & Recovery
-Chill Therapy Series (40&#176;F – 104&#176;F).
-Cold-plunge performance with spa-grade comfort. Features a mini-inverter chiller, HydroPur filter plus ozone, 120V/7.5A digital topside control, and matching cover and step.
-
-40&#176;F–104&#176;F Range
-120V Plug-and-Play
-HydroPur + Ozone
-
-Explore Chill Therapy
+Compact backyard pools
+Plunge Pool
+At 8 feet wide and 15 feet long, this plunge pool leaves room for seating on both sides of the patio.
+Explore the Plunge Pool
 
 
 
-Chill Therapy Series with matching cover & step
+8′ × 15′ plunge pool · 4′ deep
+
+
+
+
+
+
+
+Hybrid pools
+AquaSport + Oasis hybrid pools.
+Both models can sit partially below ground. Oasis pools have a maximum recess of 27–30 inches. AquaSport pools can be installed entirely below ground level.
+Compare hybrid pools
+
+
+
+Hybrid AquaSport installed entirely below ground level.
 
 
 
@@ -711,7 +730,7 @@ Source: https://www.us1pools.com/above-ground
 
 Above Ground
 Fast installs with clean, modern profiles.
-US-1 Pools installs above-ground pools with vinyl liner, resin, steel, and Aquasport or Oasis hybrid options plus decks, stairs, and start-up service.
+US-1 Pools installs above-ground pools with vinyl liner, resin, steel, and AquaSport or Oasis hybrid options plus decks, stairs, and start-up service.
 
 
 
@@ -740,10 +759,10 @@ Above-ground pool with retaining wall
 
 
 Hybrid pools
-Aquasport and Oasis hybrid pools.
-Aquasport and Oasis are hybrid options to ask about when you want a stronger package with a clean finished profile. Oasis can only be recessed 27-30 inches in the ground.
+AquaSport and Oasis hybrid pools.
+Oasis pools have a maximum recess of 27–30 inches. AquaSport pools can be installed entirely below ground level.
 
-Aquasport
+AquaSport
 Oasis
 27-30 in. max recess
 
@@ -771,7 +790,7 @@ Hybrid Oasis above-ground pool with gray wall panels and deck
 
 
 
-Hybrid Aquasport above-ground pool at dusk with string lights
+Hybrid AquaSport above-ground pool at dusk with string lights
 
 
 
@@ -793,10 +812,7 @@ Southport
 
 
 
-
-
-
-Above-ground pool wall and blue liner during installation
+Above-ground installation with a gravel border
 
 
 
@@ -855,7 +871,7 @@ Completed in-ground pool with tanning ledge and concrete deck
 
 Vinyl liner pools
 Cardinal + Latham liner replacements.
-Vinyl liner pools use a replaceable vinyl membrane over a wall structure, so a new liner can refresh the entire interior without calling it fiberglass.
+A new vinyl liner refreshes the pool interior while keeping the existing wall structure.
 
 Cardinal
 Latham
@@ -924,11 +940,7 @@ Rectangular in-ground pool with gray slide
 
 
 
-
-
-
-
-Rectangular in-ground pool with slide at sunset
+Imagine Fiberglass with a built-in spa and splash pad
 
 
 
@@ -1043,10 +1055,10 @@ Garden Leisure Swim Spa - 13&prime;, 17&prime;, and 19&prime; configurations
 
 
 Service & Cold Therapy
-Keep your spa clear, or add cold-plunge recovery.
-Our showroom stocks replacement filters, balancing chemicals, and accessories for year-round spa care. Interested in cold immersion? Explore our Chill Therapy Series.
+Keep your spa water clear.
+Our showroom stocks replacement filters, balancing chemicals, and accessories for year-round spa care.
 
-Explore Chill Therapy Series
+Explore the Plunge Pool
 Spa & Pool Service
 
 
@@ -1074,167 +1086,19 @@ Get a Free Quote
 
 ---
 
-## Chill Therapy Series
-Source: https://www.us1pools.com/chill
+## Plunge Pool
+Source: https://www.us1pools.com/plunge-pool
 
-Cold-plunge performance with spa-grade comfort.
-Switch seamlessly between invigorating 40&#176;F recovery plunges and 104&#176;F hot-water relaxation in one compact, 120V plug-and-play unit, delivered and supported locally by US-1 Pools.
+Plunge Pool
+This backyard pool measures 8 feet by 15 feet and is 4 feet deep. A handrail makes it easy to step in from the patio, with room beside the water for lounge chairs.
 
-Request Chill Therapy Quote
-View Specifications
+Request a Plunge Pool Quote
+View Project Gallery
 
 
 
 
-Chill Therapy Series with matching step and cover
-
-
-
-
-
-
-
-Chill Therapy Series · Key Features
-Engineered for daily recovery and effortless upkeep.
-
-
-
-40&#176;F / 4&#176;C - 104&#176;F / 40&#176;C
-Full chill-to-heat range for cold-plunge recovery or evening hot-water relaxation.
-
-120V · 60 Hz · 7.5A Plug-and-Play
-
-
-
-Filtration
-HydroPur&#8482; Filter
-Tool-free access keeps routine filtration maintenance fast and effortless.
-
-
-Controls
-Digital Topside Controls
-Set and monitor exact water temperatures from inside or outside the tub.
-
-
-Included
-Matching Step & Cover
-Secure entry and exit with an integrated, color-matched step and insulating cover.
-
-
-Electrical
-120V Plug-and-Play
-Standard 120V · 60 Hz · 7.5A power with a mini-inverter chiller at 20 gal/min flow.
-
-
-
-
-
-
-
-
-
-Dual-Mode Architecture
-Built for year-round cold recovery or hot soaking.
-
-
-
-
-40&#176;F
-4&#176;C Cold Plunge
-
-
-104&#176;F
-40&#176;C Hot Soak
-
-
-
-
-
-
-70&Prime; &times; 33&Prime;
-Compact patio footprint (37.5&Prime; tall)
-
-
-20 gal/min
-Mini-inverter chiller flow rate
-
-
-79 gal
-Water capacity (955 lbs filled)
-
-
-120V · 7.5A
-Standard 60 Hz household circuit
-
-
-
-Level concrete pad, patio, or reinforced deck rated for 955 lbs filled
-Dedicated 120V GFCI outlet - no 240V electrician panel upgrade required
-HydroPur&#8482; filter cartridges and water-care kits stocked in Franklinton
-
-
-
-
-Technical Data
-Specifications
-
-
-
-Dimensions
-70&Prime; &times; 33&Prime; &times; 37.5&Prime; (178 &times; 84 &times; 95 cm)
-
-
-Water Capacity
-79 gal (300 L)
-
-
-Dry / Filled Weight
-295 lbs · 955 lbs (134 kg · 433 kg)
-
-
-Control System
-Digital Topside · 120V · 60 Hz · 7.5A
-
-
-Chiller
-Mini-Inverter · 20 gal/min flow
-
-
-Temperature Range
-40–104&#176;F (4–40&#176;C)
-
-
-Filtration
-HydroPur&#8482; filter + Ozone
-
-
-Includes
-Matching cover & step
-
-
-Warranty
-One-year parts & labor
-
-
-
-
-
-
-
-
-
-
-Ready to Plunge?
-Check showroom availability and delivery.
-Call our Franklinton team or send a quick request for current Chill Therapy availability, placement advice, and HFS or Allegro financing options.
-
-
-
-Local delivery and setup support
-Standard 120V household power - no 240V panel upgrade
-Water-care supplies stocked in our Franklinton shop
-
-Get a Free Quote
+8′ × 15′ plunge pool · 4′ deep
 
 ---
 
@@ -1284,7 +1148,7 @@ Vinyl liner installation in progress
 
 Latham Pool Products
 Latham vinyl liner pattern options.
-Latham offers vinyl liner patterns across classic tile-border looks and modern full-print designs. We keep this page focused on liner replacement, not fiberglass shell builds.
+Latham offers vinyl liner patterns across classic tile-border looks and modern full-print designs.
 
 
 Pattern collections
@@ -1303,29 +1167,6 @@ Latham's premium liner material with enhanced durability and stain resistance fo
 
 
 Finished rectangular in-ground pool with deep blue patterned liner
-
-
-
-
-
-
-
-Cardinal Systems
-Vinyl liners, steps, and wall systems.
-Cardinal manufactures liner-focused pool systems, including vinyl liners, steps, and wall components. We use Cardinal language only for liner and wall-system work, not fiberglass shells.
-
-Cardinal
-Latham
-GLI
-
-
-
-
-
-
-
-
-Hybrid pool with patterned tile-look liner and waterline border
 
 
 
@@ -1467,7 +1308,7 @@ Construction
 
 
 Gallery
-Showing 36 of 36 photos
+Showing 39 of 39 photos
 
 
 
@@ -1477,77 +1318,77 @@ Showing 36 of 36 photos
 
 
 
-Finished in-ground pool with a broad deck and landscaped backyard
+18 x 38 vinyl liner w/ Travertine coping
 
 
 
 
 
 
-In-ground pool with a curved edge, landscaped patio, and umbrellas
+Lazy L vinyl liner w/ landscape
 
 
 
 
 
 
-Curved in-ground pool bordered by a concrete patio
+15x30 hybrid AquaSport below ground level w/ Travertine coping
 
 
 
 
 
 
-Rectangular pool beside a house and furnished concrete patio
+8' x 15' x 4' deep plunge pool
 
 
 
 
 
 
-Wide view of a rectangular pool and patio surrounded by trees
+8' x 15' x 4' deep plunge pool
 
 
 
 
 
 
-Overhead view of a rectangular pool beside a fenced yard
+Imagine Fiberglass w/ built-in spa + splash pad
 
 
 
 
 
 
-Rectangular blue pool with a diving board and wooded backdrop
+18 x 38 vinyl liner w/ splash pad
 
 
 
 
 
 
-Deep-blue in-ground pool with a concrete deck
+In-ground vinyl liner replacement install
 
 
 
 
 
 
-Close view of the blue finish and angled edge of an in-ground pool
+In-ground vinyl liner replacement install
 
 
 
 
 
 
-Blue cover fitted over a freeform pool beside patio loungers
+Blue mesh safety cover install
 
 
 
 
 
 
-Above-ground pool wall and blue liner during installation
+Hybrid AquaSport semi-inground installation
 
 
 
@@ -1563,7 +1404,7 @@ Rectangular in-ground pool with slide at sunset
 
 
 
-Finished oval pool set in pavers
+Oval Hybrid AquaSport
 
 
 
@@ -1579,7 +1420,7 @@ In-ground pool with tanning ledge and concrete deck
 
 
 
-Rectangular in-ground pool with gray slide
+Inground vinyl pool w/ silver Travertine coping
 
 
 
@@ -1595,7 +1436,7 @@ In-ground pool with deep blue patterned liner
 
 
 
-Hybrid pool with patterned liner, gray coping, and gazebo
+Hybrid AquaSport w/ Travertine coping
 
 
 
@@ -1603,7 +1444,7 @@ Hybrid pool with patterned liner, gray coping, and gazebo
 
 
 
-Hybrid Oasis above-ground pool with gray wall panels and deck
+Oval 15x30 semi-inground hybrid Oasis
 
 
 
@@ -1611,7 +1452,7 @@ Hybrid Oasis above-ground pool with gray wall panels and deck
 
 
 
-Hybrid Aquasport above-ground pool at dusk with string lights
+15x30 Hybrid AquaSport
 
 
 
@@ -1619,7 +1460,7 @@ Hybrid Aquasport above-ground pool at dusk with string lights
 
 
 
-In-ground pool with new concrete deck (nearly finished)
+18x38 inground vinyl w/ 6x16 tanning ledge
 
 
 
@@ -1627,7 +1468,7 @@ In-ground pool with new concrete deck (nearly finished)
 
 
 
-In progress
+16x32 vinyl w/ 6x8 tanning ledge
 
 
 
@@ -1643,19 +1484,19 @@ Vinyl liner install with roman steps (in progress)
 
 
 
-In progress
+16' x 40' x 8' deep Imagine Fiberglass
 
 
 
-Steel wall in-ground pool with deck
+Vinyl liner w/ wooden deck
 
 
 
-Imagine Fiberglass in-ground pool with splash pad
+Imagine Fiberglass w/ cascading waterfall
 
 
 
-Finished vinyl liner pool
+17x32 Hybrid AquaSport
 
 
 
@@ -1667,11 +1508,11 @@ Aquasport hybrid pool with stone surround
 
 
 
-Above-ground pool with retaining wall
+27' x 54" round above ground w/ retaining wall
 
 
 
-Wooded backyard pool installation
+17' x 32' Hybrid AquaSport install
 
 
 
@@ -1687,15 +1528,39 @@ Custom vinyl liner install
 
 
 
-Hybrid Oasis - 27–30 in. max recess
+Hybrid Oasis above ground w/ hard PVC plumbing
 
 
 
-Hybrid above ground Oasis w/ pump filter setup
+Lazy L vinyl liner poolside setting
 
 
 
-Evening poolside setting
+
+
+
+Round above-ground pool with deck stairs
+
+
+
+
+
+
+Oval above-ground pool with gravel border
+
+
+
+
+
+
+Above-ground pool with pump and filter
+
+
+
+
+
+
+Round above-ground pool on a wooded lot
 
 
 
@@ -2040,7 +1905,7 @@ Select one
 Above ground pool
 In-ground pool
 Hot tub / spa
-Chill Therapy cold plunge
+Plunge Pool
 Service / maintenance
 Equipment upgrade
 Retail / water testing

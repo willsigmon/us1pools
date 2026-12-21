@@ -5,7 +5,7 @@ export const config = { runtime: "edge" };
 const SITE = {
   "siteName": "US-1 Pools",
   "defaultTitle": "US-1 Pools | Franklin County Pool Experts",
-  "defaultSubtitle": "Pool sales, installs, service, hot tubs, Chill Therapy cold plunges, liners, and retail support across Franklin County.",
+  "defaultSubtitle": "Pool sales, installs, service, hot tubs, plunge pools, liners, and retail support across Franklin County.",
   "eyebrow": "Sales \u2022 service \u2022 installation",
   "accent": "#5BB4C2",
   "bg": "#092030",

@@ -72,7 +72,7 @@ async function decodedSource(img) {
 }
 
 async function checkGallery(page, dpr) {
-  const photo = page.locator(".gallery-grid picture img").first();
+  const photo = page.locator('.gallery-grid picture:has(source[type="image/avif"]) img').first();
   const preview = await photo.evaluate(decodedSource);
   const webp = await photo.evaluate((img) => img.src);
   const avif = webp.replace(/\.webp$/, ".avif");
@@ -85,10 +85,13 @@ async function checkGallery(page, dpr) {
   const viewer = page.locator("dialog[open] .lightbox-image");
   assert.equal(await viewer.evaluate(decodedSource), avif);
   assert.deepEqual(downloads, dpr === 2 ? [] : [avif]);
-  await page.keyboard.press("ArrowLeft"); // wrap from a picture to a standalone img
+  await page.keyboard.press("Escape");
+  await page.locator(".gallery-grid img").first().click();
+  await page.keyboard.press("ArrowLeft"); // wrap to the last photo
+  assert.equal(await page.locator("#lightboxCaption").textContent(), await page.locator(".gallery-grid .image-caption").last().textContent());
   const last = page.locator(".gallery-grid img").last();
   assert.equal(await viewer.getAttribute("alt"), await last.getAttribute("alt"));
-  assert.equal(await viewer.evaluate(decodedSource), await last.evaluate((img) => img.currentSrc || img.src));
+  assert.equal(await viewer.evaluate(decodedSource), await last.evaluate((img) => new URL(img.dataset.full || img.src, document.baseURI).href));
 }
 
 const browser = await chromium.launch();

@@ -188,7 +188,7 @@
   headerTitle.id = "chatPanelTitle";
   headerTitle.textContent = "US-1 Pools Assistant";
   const headerSub = document.createElement("p");
-  headerSub.textContent = "Pools, hot tubs, Chill Therapy, and service";
+  headerSub.textContent = "Pools, hot tubs, plunge pools, and service";
   headerInfo.append(headerTitle, headerSub);
   chatHeader.append(avatar, headerInfo);
   chatPanel.appendChild(chatHeader);
@@ -201,7 +201,7 @@
 
   const welcomeMsg = document.createElement("div");
   welcomeMsg.className = "chat-msg bot";
-  welcomeMsg.textContent = "Welcome to US-1 Pools. Ask about above-ground or in-ground pools, Garden Leisure spas, Chill Therapy cold plunges, financing, or seasonal hours.";
+  welcomeMsg.textContent = "Welcome to US-1 Pools. Ask about above-ground or in-ground pools, Garden Leisure spas, plunge pools, financing, or seasonal hours.";
   chatMessages.appendChild(welcomeMsg);
   chatPanel.appendChild(chatMessages);
 
@@ -210,7 +210,7 @@
   quickActions.id = "chatQuickActions";
   const quickData = [
     ["What pools do you sell?", "Pools we carry"],
-    ["Tell me about Chill Therapy", "Chill Therapy"],
+    ["Tell me about plunge pools", "Plunge Pool"],
     ["What financing do you offer?", "Financing"],
     ["What are your current hours?", "Hours"],
   ];

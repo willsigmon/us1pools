@@ -97,7 +97,7 @@
     lbImage.hidden = false;
     lbImage.src = img.dataset.full || img.currentSrc || img.src;
     lbImage.alt = img.alt;
-    lbCaption.textContent = img.alt || "";
+    lbCaption.textContent = img.closest(".image-card")?.querySelector(".image-caption")?.textContent || img.alt;
     if (!lightbox.open) lightbox.showModal();
     document.body.style.overflow = "hidden";
     closeBtn.focus();

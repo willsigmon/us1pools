@@ -16,7 +16,7 @@ const PAGES = [
   { file: "above-ground.html", url: "/above-ground", title: "Above-Ground Pools" },
   { file: "in-ground.html", url: "/in-ground", title: "In-Ground Pools" },
   { file: "hot-tubs.html", url: "/hot-tubs", title: "Hot Tubs and Swim Spas" },
-  { file: "chill.html", url: "/chill", title: "Chill Therapy Series" },
+  { file: "plunge-pool.html", url: "/plunge-pool", title: "Plunge Pool" },
   { file: "liners.html", url: "/liners", title: "Vinyl Liners" },
   { file: "services.html", url: "/services", title: "Services" },
   { file: "gallery.html", url: "/gallery", title: "Gallery" },

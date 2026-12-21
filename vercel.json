@@ -1,5 +1,7 @@
 {
   "redirects": [
+    { "source": "/chill", "destination": "/plunge-pool", "permanent": true },
+    { "source": "/chill.html", "destination": "/plunge-pool", "permanent": true },
     { "source": "/home", "destination": "/", "permanent": true },
     { "source": "/aboveground-examples", "destination": "/above-ground", "permanent": true },
     { "source": "/steel-pools", "destination": "/above-ground", "permanent": true },
@@ -15,7 +17,7 @@
     { "source": "/cool-water", "destination": "/pools.html" },
     { "source": "/hotwater-1", "destination": "/liners.html" },
     { "source": "/how-to-videos", "destination": "/videos.html" },
-    { "source": "/chill", "destination": "/chill.html" },
+    { "source": "/plunge-pool", "destination": "/plunge-pool.html" },
     { "source": "/about", "destination": "/about.html" },
     { "source": "/pools", "destination": "/pools.html" },
     { "source": "/above-ground", "destination": "/above-ground.html" },
