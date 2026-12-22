@@ -395,8 +395,11 @@
   .credentials { flex: none; }
   .credential img { width: 3.5rem; flex: none; }
   .catalog-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--xl) var(--gap); }
+  .catalog-grid--3col { grid-template-columns: repeat(3, 1fr); margin-bottom: var(--xl); }
   .catalog-media { position: relative; }
   .catalog-media img { aspect-ratio: 1.94; }
+  .catalog-media--split { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
+  .catalog-media--split img { aspect-ratio: 0.97; height: 100%; }
   .catalog-tag {
     position: absolute;
     bottom: 0;
@@ -832,7 +835,7 @@
     [data-page="pools"] .page-hero + .section .content-grid .image-card { order: -1; }
     [data-page="areas"] .split .content-grid { gap: var(--xl); }
     .guide-photo { aspect-ratio: 2.4; }
-    .catalog-grid { grid-template-columns: 1fr; }
+    .catalog-grid, .catalog-grid--3col { grid-template-columns: 1fr; }
     .hero-copy { padding-block: var(--xl); }
     .lead { max-width: 36ch; }
     .trust-ledger img, #services .image-card img { aspect-ratio: 1.55; }
@@ -884,6 +887,7 @@
     .showroom-intro { padding-block: var(--lg); }
     .showroom-intro p { font-size: var(--copy); }
     .catalog-media img { aspect-ratio: 1.55; }
+    .catalog-media--split img { aspect-ratio: 0.775; }
     .area-card { flex-direction: row; align-items: center; }
     .card-grid, .testimonials-grid, .gallery-grid, .video-grid, .feature-row, .feature-grid, .form-grid, .areas-grid,
     #recent-work .card-grid, [data-page="services"] .card-grid { grid-template-columns: minmax(0, 1fr); }
