@@ -574,6 +574,7 @@
   .gallery-grid:not(.is-filtered) .image-card:first-child picture { position: relative; flex: 1; }
   .gallery-grid:not(.is-filtered) .image-card:first-child picture img { position: absolute; height: 100%; }
   .gallery-grid .photo-crop-oval { object-position: center 70%; }
+  .gallery-grid .photo-crop-right { object-position: right center; }
   .lightbox {
     background: var(--deep);
     color: var(--deck);
