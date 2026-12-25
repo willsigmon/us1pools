@@ -18,7 +18,7 @@ US-1 Pools handles the full aquatic lifecycle: above-ground installs, Imagine Fi
 
 - [Home](https://www.us1pools.com/): Overview, services, testimonials, awards (2023 + 2025 Best of the Best)
 - [About](https://www.us1pools.com/about): Company history, founders Shayne and Cathy Parrish, operations team Tonni and Alan Deitch, certifications
-- [Pools and Spas overview](https://www.us1pools.com/pools): Above-ground systems, Imagine Fiberglass and steel-wall in-ground builds, vinyl liner replacements, hot tubs, swim spas, and Chill Therapy cold plunges
+- [Pools and Spas overview](https://www.us1pools.com/pools): Above-ground systems, Imagine Fiberglass and steel-wall in-ground builds, vinyl liner replacements, hot tubs, swim spas, and compact in-ground plunge pools
 - [Above-Ground Pools](https://www.us1pools.com/above-ground): Steel, resin, Aquasport hybrid, and Oasis hybrid above-ground systems with replaceable vinyl liners and optional deck packages. Oasis can only be recessed 27-30 inches; availability confirmed during quoting.
 - [In-Ground Pools](https://www.us1pools.com/in-ground): Steel wall in-ground builds, vinyl liner replacements, and fiberglass shell options kept separate by material type. Imagine Fiberglass for fiberglass shells; Cardinal and Latham for vinyl liner work.
 - [Hot Tubs and Swim Spas](https://www.us1pools.com/hot-tubs): Garden Leisure hot tubs, 13', 17', and 19' Garden Leisure swim spas, and Tranquility spas with delivery and setup.
@@ -29,7 +29,8 @@ US-1 Pools handles the full aquatic lifecycle: above-ground installs, Imagine Fi
 - [How-To Videos](https://www.us1pools.com/videos): Pool care video walkthroughs by Shayne Parrish.
 - [Pool Cost Calculator](https://www.us1pools.com/calculator): Multi-step quiz that produces an instant ballpark price range.
 - [Contact](https://www.us1pools.com/contact): Quote request form, verified Franklinton map, hours, phones.
-- [FAQ](https://www.us1pools.com/faq): Common questions about installation timelines, financing, permits, Chill Therapy, and seasonal care.
+- [FAQ](https://www.us1pools.com/faq): Financing, service areas, openings and closings, pool brands, water testing, and seasonal hours.
+- [Pay Online](https://www.us1pools.com/payment): Online payment for customers with a US-1 Pools invoice.
 
 ## Service areas
 
@@ -58,7 +59,7 @@ US-1 Pools handles the full aquatic lifecycle: above-ground installs, Imagine Fi
 - Awards: 2023 Best of the Best, 2025 Best of the Best
 - Financing: HFS Financial and Allegro Credit programs
 - Payment methods: Cash, credit card, online Stripe invoice payment, financing
-- Service radius: 30 minutes from Franklinton, NC (Franklin, Wake, Durham, Vance counties)
+- Service area: Based in Franklinton, NC and serving Franklin, Wake, Durham, and Vance counties.
 - Subcontractors used: None — in-house crew on every install
 - Permitting: Handled in-house including HOA coordination
 - Water care alternatives offered: Salt-based systems, Oxygen Pools (chlorine alternative)

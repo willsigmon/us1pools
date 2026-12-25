@@ -21,8 +21,9 @@ export async function localPage(browser, { deviceScaleFactor = 2, onAnalytics } 
     const url = new URL(request.url());
     if (request.method() !== "GET") return route.abort();
     if (analytics.has(url.href)) return onAnalytics ? onAnalytics(route) : route.abort();
-    if (url.origin !== origin || !staticPath.test(url.pathname)) return route.abort();
-    return route.fulfill({ path: url.pathname.slice(1) });
+    const path = url.pathname === "/" ? "/index.html" : url.pathname;
+    if (url.origin !== origin || !staticPath.test(path)) return route.abort();
+    return route.fulfill({ path: path.slice(1) });
   });
   return page;
 }

@@ -47,7 +47,10 @@
       expand(dropdownToggle, dropdown, !dropdown.classList.contains("open"));
     });
     navLinks.addEventListener("click", (event) => {
-      if (event.target.closest("a")) closeNav();
+      const link = event.target.closest("a");
+      // A new tab or phone dialer leaves focus on this page. Don't hide that link.
+      if (!link || link.target === "_blank" || link.protocol === "tel:" || event.metaKey || event.ctrlKey) return;
+      closeNav();
     });
     const dismissOutside = ({ target }) => {
       if (!dropdown.contains(target)) closeDropdown();
@@ -65,7 +68,21 @@
         navToggle.focus();
       }
     });
-    mobile.addEventListener("change", closeNav);
+    // Some browsers blur a control hidden by a media query before firing "change".
+    let wasMobile = mobile.matches;
+    const restoreNavFocus = (control) => {
+      if (mobile.matches && navLinks.contains(control)) navToggle.focus();
+      if (!mobile.matches && (control === navToggle || dropdown.contains(control))) dropdownToggle.focus();
+      if (!mobile.matches && control?.matches(".header-mobile-call")) navLinks.querySelector(".nav-phone")?.focus();
+    };
+    navToggle.closest(".site-header")?.addEventListener("focusout", (event) => {
+      if (!event.relatedTarget && wasMobile !== mobile.matches) restoreNavFocus(event.target);
+    });
+    mobile.addEventListener("change", () => {
+      wasMobile = mobile.matches;
+      restoreNavFocus(document.activeElement);
+      closeNav();
+    });
 
     // The canonical maps rewrite aliases to the exact page, even within Pools & Spas.
     const canonical = document.querySelector('link[rel="canonical"]');
@@ -197,7 +214,9 @@
   chatMessages.className = "chat-messages";
   chatMessages.id = "chatMessages";
   chatMessages.setAttribute("role", "log");
+  chatMessages.setAttribute("aria-label", "Conversation");
   chatMessages.setAttribute("aria-live", "polite");
+  chatMessages.tabIndex = 0;
 
   const welcomeMsg = document.createElement("div");
   welcomeMsg.className = "chat-msg bot";
@@ -251,8 +270,19 @@
   chatPanel.appendChild(inputWrap);
 
   chatWidget.append(chatToggleBtn, chatPanel);
-  // On narrow screens the launcher lives in the utility row, never over a form or photo.
-  document.body.appendChild(chatWidget);
+  // In narrow layouts the floating button would obscure actions and form fields.
+  const compact = window.matchMedia("(max-width: 72rem)");
+  const placeChat = () => {
+    const focused = document.activeElement;
+    const row = compact.matches ? document.querySelector(".utility-inner") : null;
+    (row ?? document.body).appendChild(chatWidget);
+    if (chatWidget.contains(focused)) {
+      focused.focus();
+      row?.scrollIntoView({ block: "nearest" });
+    }
+  };
+  placeChat();
+  compact.addEventListener("change", placeChat);
 
   let chatOpen = false;
   const conversationHistory = [];
@@ -345,7 +375,8 @@
   const updateChatPendingState = (isPending) => {
     chatRequestInFlight = isPending;
     chatSendBtn.disabled = isPending;
-    chatInput.disabled = isPending;
+    chatInput.readOnly = isPending;
+    chatMessages.setAttribute("aria-busy", String(isPending));
     quickActions.querySelectorAll(".chat-quick-btn").forEach((b) => {
       b.disabled = isPending;
     });
@@ -417,6 +448,10 @@
     if (galleryMatch) {
       const index = Number.parseInt(galleryMatch[1], 10);
       window.setTimeout(() => {
+        // A late reply must not interrupt someone who already dismissed the chat.
+        if (!chatOpen || !document.querySelectorAll(".gallery-grid img")[index]) return;
+        // Opening the dialog hides the chat input; give it a visible return target.
+        chatToggleBtn.focus();
         window.dispatchEvent(new CustomEvent("us1-pools-open-lightbox", { detail: { index } }));
         addMessage("Opened the project gallery viewer.", "bot");
       }, 400);
@@ -429,6 +464,8 @@
 
     addMessage(trimmedText, "user");
     chatInput.value = "";
+    // Keep Escape and Tab available when the quick actions disappear or Send is disabled.
+    chatInput.focus();
     quickActions.style.display = "none";
     pushConversationEntry("user", trimmedText);
 
@@ -465,8 +502,6 @@
       updateChatPendingState(false);
       addMessage("Unable to reach the assistant right now. Call us at 919.441.0033 or use the Contact page.", "bot");
     }
-
-    if (chatOpen) chatInput.focus();
   };
 
   chatSendBtn.addEventListener("click", () => sendChatMessage(chatInput.value));

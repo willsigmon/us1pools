@@ -54,7 +54,7 @@
 
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a class="brand" href="index.html">
+      <a class="brand" href="/">
         <img src="assets/images/logo.webp" alt="US-1 Pools logo" width="480" height="198" loading="eager" decoding="async" />
         <span class="brand-name" aria-hidden="true">US-1 Pools</span>
       </a>
@@ -838,11 +838,15 @@
       "@id": "https://www.us1pools.com/#business",
       "name": "US-1 Pools",
       "alternateName": "US1 Pools",
-      "dateModified": "2026-11-25",
       "description": "Full-service pool company offering sales, installation, maintenance, and repair for above-ground pools, Imagine Fiberglass and steel-wall in-ground builds, vinyl liner replacements, Garden Leisure hot tubs and swim spas, and Chill Therapy cold plunges across Franklin and surrounding counties.",
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [".hero-copy", ".lead", ".footer-tagline"]
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://www.us1pools.com/",
+        "dateModified": "2026-12-24",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [".hero-copy", ".footer-tagline"]
+        }
       },
       "image": "https://www.us1pools.com/assets/images/logo.png",
       "logo": "https://www.us1pools.com/assets/images/logo.png",
@@ -884,8 +888,7 @@
         { "@type": "City", "name": "Durham", "address": { "@type": "PostalAddress", "addressRegion": "NC" } },
         { "@type": "City", "name": "Youngsville", "address": { "@type": "PostalAddress", "addressRegion": "NC" } },
         { "@type": "City", "name": "Louisburg", "address": { "@type": "PostalAddress", "addressRegion": "NC" } },
-        { "@type": "City", "name": "Henderson", "address": { "@type": "PostalAddress", "addressRegion": "NC" } },
-        { "@type": "State", "name": "North Carolina" }
+        { "@type": "City", "name": "Henderson", "address": { "@type": "PostalAddress", "addressRegion": "NC" } }
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",

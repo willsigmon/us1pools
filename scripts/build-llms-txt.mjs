@@ -5,42 +5,48 @@
 
 import { readFile, writeFile, readdir } from "node:fs/promises";
 import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 
-const ROOT = new URL("..", import.meta.url).pathname;
-const SITE = "https://www.us1pools.com";
+const ROOT = fileURLToPath(new URL("..", import.meta.url));
 
 const PAGES = [
-  { file: "index.html", url: "/", title: "Home" },
-  { file: "about.html", url: "/about", title: "About" },
-  { file: "pools.html", url: "/pools", title: "Pools and Spas Overview" },
-  { file: "above-ground.html", url: "/above-ground", title: "Above-Ground Pools" },
-  { file: "in-ground.html", url: "/in-ground", title: "In-Ground Pools" },
-  { file: "hot-tubs.html", url: "/hot-tubs", title: "Hot Tubs and Swim Spas" },
-  { file: "chill.html", url: "/chill", title: "Chill Therapy Series" },
-  { file: "liners.html", url: "/liners", title: "Vinyl Liners" },
-  { file: "services.html", url: "/services", title: "Services" },
-  { file: "gallery.html", url: "/gallery", title: "Gallery" },
-  { file: "videos.html", url: "/videos", title: "How-To Videos" },
-  { file: "calculator.html", url: "/calculator", title: "Pool Cost Calculator" },
-  { file: "contact.html", url: "/contact", title: "Contact" },
-  { file: "faq.html", url: "/faq", title: "Frequently Asked Questions" },
-  { file: "guides/pool-care.html", url: "/guides/pool-care.html", title: "Pool Care Guide" },
+  { file: "index.html", title: "Home" },
+  { file: "about.html", title: "About" },
+  { file: "pools.html", title: "Pools and Spas Overview" },
+  { file: "above-ground.html", title: "Above-Ground Pools" },
+  { file: "in-ground.html", title: "In-Ground Pools" },
+  { file: "hot-tubs.html", title: "Hot Tubs and Swim Spas" },
+  { file: "chill.html", title: "Chill Therapy Series" },
+  { file: "liners.html", title: "Vinyl Liners" },
+  { file: "services.html", title: "Services" },
+  { file: "gallery.html", title: "Gallery" },
+  { file: "videos.html", title: "How-To Videos" },
+  { file: "calculator.html", title: "Pool Cost Calculator" },
+  { file: "contact.html", title: "Contact" },
+  { file: "faq.html", title: "Frequently Asked Questions" },
+  { file: "payment.html", title: "Pay Online" },
+  { file: "privacy-policy.html", title: "Privacy Policy" },
+  { file: "terms.html", title: "Terms of Service" },
+  { file: "guides/pool-care.html", title: "Pool Care Guide" },
 ];
 
 async function findAreaPages() {
   const dir = join(ROOT, "areas");
-  const files = await readdir(dir).catch(() => []);
+  const files = await readdir(dir);
   return files
     .filter((f) => f.endsWith(".html"))
+    .sort()
     .map((f) => ({
       file: `areas/${f}`,
-      url: `/areas/${f}`,
       title: `Service Area: ${f.replace(".html", "").replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase())}`,
     }));
 }
 
 function htmlToText(html) {
-  let text = html
+  return html
+    .replace(/<!--[\s\S]*?-->/g, "")
+    // The estimate is computed on selection; the empty result is not a quote.
+    .replace(/<div class="calculator-result"[^>]*>[\s\S]*?<\/div>/gi, "")
     .replace(/<script\b[^<]*(?:(?!<\/script>)<[^<]*)*<\/script>/gi, "")
     .replace(/<style\b[^<]*(?:(?!<\/style>)<[^<]*)*<\/style>/gi, "")
     .replace(/<header\b[^<]*(?:(?!<\/header>)<[^<]*)*<\/header>/gi, "")
@@ -49,60 +55,60 @@ function htmlToText(html) {
     .replace(/<svg\b[^<]*(?:(?!<\/svg>)<[^<]*)*<\/svg>/gi, "")
     .replace(/<[^>]+>/g, " ")
     .replace(/&nbsp;/g, " ")
-    .replace(/&amp;/g, "&")
     .replace(/&lt;/g, "<")
     .replace(/&gt;/g, ">")
     .replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'")
+    .replace(/&#(\d+);/g, (_, code) => String.fromCodePoint(Number(code)))
+    .replace(/&prime;/g, "′")
+    .replace(/&Prime;/g, "″")
+    .replace(/&times;/g, "×")
+    .replace(/&ldquo;/g, "“")
+    .replace(/&rdquo;/g, "”")
     .replace(/&middot;/g, "·")
     .replace(/&mdash;/g, "—")
     .replace(/&ndash;/g, "–")
+    .replace(/&amp;/g, "&")
     .replace(/[ \t]+/g, " ")
-    .replace(/\n{3,}/g, "\n\n")
     .replace(/^[ \t]+|[ \t]+$/gm, "")
+    .replace(/\n{3,}/g, "\n\n")
     .trim();
-  return text;
 }
 
 async function main() {
   const areaPages = await findAreaPages();
   const allPages = [...PAGES, ...areaPages];
+  const directory = await readFile(join(ROOT, "llms.txt"), "utf8");
+  const contact = directory.match(/^## Contact\n([\s\S]*?)^## /m)?.[1].trim();
+  if (!contact) throw new Error("Missing contact details in llms.txt");
 
   const sections = [
     "# US-1 Pools — Full Site Content",
     "",
-    "> Plain-text corpus of every public page on us1pools.com. Generated for AI crawlers and language models. Last build: " + new Date().toISOString().slice(0, 10),
+    "> Plain-text corpus of the indexable pages on us1pools.com. Generated for AI crawlers and language models.",
     "",
     "## Contact and Current Hours",
     "",
-    "- Primary: 919.441.0033",
-    "- Secondary: 919.864.0277",
-    "- Also: 919.880.4323",
-    "- Current Status: Closed for the winter starting November 1. Reopens in mid-February. Spring hours are posted when we reopen; call for inquiries.",
-    "- Regular Seasonal Hours (Mar-Oct, not current): Mon-Thu 11-3, Fri 11-5, Sat 10-5, Sun 12-3",
+    contact,
     "",
   ];
 
   for (const page of allPages) {
-    try {
-      const html = await readFile(join(ROOT, page.file), "utf8");
-      const bodyMatch = html.match(/<main[^>]*>([\s\S]*?)<\/main>/i);
-      const source = bodyMatch ? bodyMatch[1] : html;
-      const text = htmlToText(source);
-      if (!text) continue;
-      sections.push(`## ${page.title}`);
-      sections.push(`Source: ${SITE}${page.url}`);
-      sections.push("");
-      sections.push(text);
-      sections.push("");
-      sections.push("---");
-      sections.push("");
-    } catch (err) {
-      console.warn(`Skipped ${page.file}: ${err.message}`);
-    }
+    const html = await readFile(join(ROOT, page.file), "utf8");
+    const text = htmlToText(html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] ?? "");
+    if (!text) throw new Error(`Missing main content in ${page.file}`);
+    const source = html.match(/<link\s+rel="canonical"\s+href="(https:\/\/www\.us1pools\.com\/[^"]*)"/i)?.[1];
+    if (!source) throw new Error(`Missing canonical URL in ${page.file}`);
+    sections.push(`## ${page.title}`, `Source: ${source}`, "", text, "", "---", "");
   }
 
-  await writeFile(join(ROOT, "llms-full.txt"), sections.join("\n"));
+  const file = join(ROOT, "llms-full.txt");
+  const output = sections.join("\n");
+  if (process.argv.includes("--check")) {
+    if (output !== (await readFile(file, "utf8"))) throw new Error("Stale llms-full.txt; run npm run build:llms");
+    console.log(`Verified llms-full.txt (${allPages.length} pages)`);
+    return;
+  }
+  await writeFile(file, output);
   console.log(`Wrote llms-full.txt (${allPages.length} pages)`);
 }
 

@@ -8,15 +8,20 @@
   <meta name="description" content="Essential pool care tips for NC pool owners. Learn how to maintain water chemistry, winterize your pool, and keep equipment running smoothly." />
   <meta name="ai-content-declaration" content="human-authored, human-edited" />
   <link rel="alternate" type="text/markdown" href="https://www.us1pools.com/llms-full.txt" />
+  <meta property="og:site_name" content="US-1 Pools" />
   <meta property="og:title" content="Pool Care & Maintenance Guide | US-1 Pools" />
   <meta property="og:description" content="Everything you need to keep your pool crystal clear — weekly checklists, water chemistry, winterizing, and troubleshooting." />
   <meta property="og:image" content="https://www.us1pools.com/assets/images/gallery-04.webp" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="960" />
+  <meta property="og:image:alt" content="Curved in-ground pool with stone coping and a concrete deck" />
   <meta property="og:url" content="https://www.us1pools.com/guides/pool-care.html" />
   <meta property="og:type" content="article" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Pool Care & Maintenance Guide | US-1 Pools" />
   <meta name="twitter:description" content="Everything you need to keep your pool crystal clear — weekly checklists, water chemistry, winterizing, and troubleshooting." />
   <meta name="twitter:image" content="https://www.us1pools.com/assets/images/gallery-04.webp" />
+  <meta name="twitter:image:alt" content="Curved in-ground pool with stone coping and a concrete deck" />
   <link rel="canonical" href="https://www.us1pools.com/guides/pool-care.html" />
   <link rel="icon" type="image/png" href="/assets/images/logo.png" />
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin.woff2" crossorigin />
@@ -43,7 +48,7 @@
 
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a class="brand" href="../index.html">
+      <a class="brand" href="/">
         <img src="../assets/images/logo.webp" alt="US-1 Pools logo" width="480" height="198" loading="eager" decoding="async" />
         <span class="brand-name" aria-hidden="true">US-1 Pools</span>
       </a>
@@ -95,7 +100,10 @@
 
     <section class="section">
       <div class="container container-article">
-        <img class="guide-photo" src="../assets/images/jobs/blue-liner-in-ground-1280.webp" srcset="../assets/images/jobs/blue-liner-in-ground-640.webp 640w, ../assets/images/jobs/blue-liner-in-ground-1280.webp 1280w" sizes="(max-width: 1440px) 90vw, 1280px" width="1280" height="960" alt="" decoding="async" />
+        <picture>
+          <source type="image/avif" srcset="../assets/images/jobs/blue-liner-in-ground-640.avif 640w, ../assets/images/jobs/blue-liner-in-ground-1280.avif 1280w" sizes="min(89vw, 80rem)" />
+          <img class="guide-photo" src="../assets/images/jobs/blue-liner-in-ground-1280.webp" srcset="../assets/images/jobs/blue-liner-in-ground-640.webp 640w, ../assets/images/jobs/blue-liner-in-ground-1280.webp 1280w" sizes="min(89vw, 80rem)" width="1280" height="960" alt="" decoding="async" />
+        </picture>
         <article class="guide-article">
           <section>
             <h2>Weekly Maintenance Checklist</h2>
@@ -255,99 +263,39 @@
   <script async fetchpriority="low" data-domain="us1pools.com" src="https://plausible.io/js/script.js"></script>
   <script type="application/ld+json">
     {
-          "@context": "https://schema.org",
-          "@type": "HowTo",
-          "name": "Pool Care & Maintenance Guide",
-          "description": "Essential pool care tips for North Carolina pool owners. Learn how to maintain water chemistry, winterize your pool, and troubleshoot common problems.",
-          "url": "https://www.us1pools.com/guides/pool-care.html",
-          "dateModified": "2026-11-25",
-          "speakable": {
-            "@type": "SpeakableSpecification",
-            "cssSelector": [".page-hero", ".guide-article"]
-          },
-          "step": [
-                {
-                      "@type": "HowToStep",
-                      "name": "Test Water Chemistry",
-                      "text": "Test pH, chlorine, and alkalinity weekly using test strips or bring a sample to US-1 Pools for free testing."
-                },
-                {
-                      "@type": "HowToStep",
-                      "name": "Skim and Brush",
-                      "text": "Remove surface debris with a skimmer net and brush pool walls and floor to prevent algae buildup."
-                },
-                {
-                      "@type": "HowToStep",
-                      "name": "Vacuum",
-                      "text": "Vacuum the pool floor using a manual or automatic pool cleaner."
-                },
-                {
-                      "@type": "HowToStep",
-                      "name": "Check Filter Pressure",
-                      "text": "Monitor filter pressure gauge and backwash when pressure rises 8-10 PSI above clean baseline."
-                },
-                {
-                      "@type": "HowToStep",
-                      "name": "Inspect Equipment",
-                      "text": "Listen for unusual pump noise, check for leaks around fittings, and verify proper water flow."
-                }
-          ]
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "Pool Care & Maintenance Guide",
+      "description": "Essential pool care tips for North Carolina pool owners. Learn how to maintain water chemistry, winterize your pool, and troubleshoot common problems.",
+      "url": "https://www.us1pools.com/guides/pool-care.html",
+      "dateModified": "2026-12-19",
+      "step": [
+        { "@type": "HowToStep", "name": "Test water chemistry", "text": "Test water chemistry: pH, chlorine, alkalinity (use test strips or bring a sample to our retail counter)" },
+        { "@type": "HowToStep", "name": "Skim debris", "text": "Skim debris: leaves, bugs, and surface contaminants" },
+        { "@type": "HowToStep", "name": "Brush walls and floor", "text": "Brush walls and floor: prevent algae buildup" },
+        { "@type": "HowToStep", "name": "Vacuum", "text": "Vacuum: manual or automatic cleaner" },
+        { "@type": "HowToStep", "name": "Check filter pressure", "text": "Check filter pressure: backwash if needed" },
+        { "@type": "HowToStep", "name": "Inspect equipment", "text": "Inspect equipment: listen for unusual pump noise, check for leaks" }
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://www.us1pools.com/guides/pool-care.html",
+        "dateModified": "2026-12-19",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [".page-hero", ".guide-article"]
+        }
+      }
     }
   </script>
   <script type="application/ld+json">
     {
-          "@context": "https://schema.org",
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-                {
-                      "@type": "ListItem",
-                      "position": 1,
-                      "name": "Home",
-                      "item": "https://www.us1pools.com"
-                },
-                {
-                      "@type": "ListItem",
-                      "position": 2,
-                      "name": "Guides"
-                },
-                {
-                      "@type": "ListItem",
-                      "position": 3,
-                      "name": "Pool Care"
-                }
-          ]
-    }
-  </script>
-  <script type="application/ld+json">
-    {
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          "mainEntity": [
-                {
-                      "@type": "Question",
-                      "name": "What should pool pH be?",
-                      "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Ideal pool pH is between 7.2 and 7.6. Below 7.2 causes eye irritation and equipment corrosion. Above 7.6 reduces chlorine effectiveness and causes cloudy water."
-                      }
-                },
-                {
-                      "@type": "Question",
-                      "name": "When should I winterize my pool in North Carolina?",
-                      "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Most local pools close mid-November through early March. Balance chemistry, lower the water level, blow out plumbing lines, add winterizing chemicals, and install a winter cover."
-                      }
-                },
-                {
-                      "@type": "Question",
-                      "name": "Why is my pool water green?",
-                      "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Green pool water is caused by algae growth, usually due to low chlorine or sanitizer failure. Brush walls, shock heavily (triple dose), run the filter 24/7, vacuum to waste, and add algaecide."
-                      }
-                }
-          ]
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.us1pools.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Pool Care & Maintenance Guide" }
+      ]
     }
   </script>
 </body>

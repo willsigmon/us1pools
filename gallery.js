@@ -37,10 +37,9 @@
     });
   }
 
-  const galleryImages = document.querySelectorAll(".gallery-grid .image-card img");
+  const galleryImages = Array.from(document.querySelectorAll(".gallery-grid .image-card img"));
   let currentImageIndex = 0;
-  let lastFocusedImage = null;
-  const lightboxImages = [];
+  let lightboxImages = [];
 
   if (galleryImages.length === 0) return;
 
@@ -78,14 +77,14 @@
   const lbCaption = document.createElement("div");
   lbCaption.className = "lightbox-caption";
   lbCaption.id = "lightboxCaption";
+  lbCaption.setAttribute("aria-live", "polite");
   lightbox.setAttribute("aria-describedby", "lightboxCaption");
 
   lightbox.append(closeBtn, prevBtn, nextBtn, lbPicture, lbCaption);
   document.body.appendChild(lightbox);
 
-  const showLightbox = (idx, sourceImage) => {
+  const showPhoto = (idx) => {
     currentImageIndex = idx;
-    lastFocusedImage = sourceImage || lightboxImages[idx];
     const img = lightboxImages[idx];
     // Reuse the grid's full-size format instead of downloading a second copy as WebP.
     const sources = Array.from(img.closest("picture")?.querySelectorAll("source") ?? [], (source) => {
@@ -95,13 +94,22 @@
     });
     lbPicture.replaceChildren(...sources, lbImage);
     lbImage.hidden = false;
-    lbImage.src = img.dataset.full || img.currentSrc || img.src;
+    lbImage.src = img.dataset.full || img.src;
     lbImage.alt = img.alt;
     const caption = img.closest(".image-card")?.querySelector(".image-caption");
     lbCaption.textContent = caption?.textContent.trim() || img.alt || "";
-    if (!lightbox.open) lightbox.showModal();
+  };
+
+  const openLightbox = (img) => {
+    // Keep the active filter, unless the assistant explicitly requests a photo outside it.
+    lightboxImages = img.closest(".is-hidden")
+      ? galleryImages
+      : galleryImages.filter((photo) => !photo.closest(".is-hidden"));
+    showPhoto(lightboxImages.indexOf(img));
+    if (lightbox.open) return;
+    // Native dialog restores the opener on close. Don't move focus on slide changes.
+    lightbox.showModal();
     document.body.style.overflow = "hidden";
-    closeBtn.focus();
   };
 
   const closeLightbox = () => {
@@ -110,23 +118,22 @@
 
   lightbox.addEventListener("close", () => {
     document.body.style.overflow = "";
-    lastFocusedImage?.focus();
   });
 
-  const showNext = () => showLightbox((currentImageIndex + 1) % lightboxImages.length);
-  const showPrev = () => showLightbox((currentImageIndex - 1 + lightboxImages.length) % lightboxImages.length);
+  const showNext = () => showPhoto((currentImageIndex + 1) % lightboxImages.length);
+  const showPrev = () => showPhoto((currentImageIndex - 1 + lightboxImages.length) % lightboxImages.length);
 
-  galleryImages.forEach((img, i) => {
-    lightboxImages.push(img);
+  galleryImages.forEach((img) => {
     img.style.cursor = "pointer";
     img.tabIndex = 0;
     img.setAttribute("role", "button");
+    img.setAttribute("aria-haspopup", "dialog");
     img.setAttribute("aria-label", `${img.alt || "Open photo"} (opens large view)`);
-    img.addEventListener("click", () => showLightbox(i, img));
+    img.addEventListener("click", () => openLightbox(img));
     img.addEventListener("keydown", (e) => {
       if (e.key === "Enter" || e.key === " ") {
         e.preventDefault();
-        showLightbox(i, img);
+        openLightbox(img);
       }
     });
   });
@@ -147,6 +154,6 @@
 
   window.addEventListener("us1-pools-open-lightbox", (e) => {
     const idx = e.detail && typeof e.detail.index === "number" ? e.detail.index : 0;
-    if (idx >= 0 && idx < lightboxImages.length) showLightbox(idx);
+    if (galleryImages[idx]) openLightbox(galleryImages[idx]);
   });
 })();
