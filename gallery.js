@@ -96,7 +96,8 @@
     lbImage.hidden = false;
     lbImage.src = img.dataset.full || img.src;
     lbImage.alt = img.alt;
-    lbCaption.textContent = img.alt || "";
+    const caption = img.closest(".image-card")?.querySelector(".image-caption");
+    lbCaption.textContent = caption?.textContent.trim() || img.alt || "";
   };
 
   const openLightbox = (img) => {
