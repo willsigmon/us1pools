@@ -129,7 +129,11 @@
     img.setAttribute("role", "button");
     img.setAttribute("aria-haspopup", "dialog");
     img.setAttribute("aria-label", `${img.alt || "Open photo"} (opens large view)`);
-    img.addEventListener("click", () => openLightbox(img));
+    img.addEventListener("click", () => {
+      // Voice and assistive-tech clicks can skip focus; the dialog returns focus to whatever held it.
+      img.focus({ preventScroll: true });
+      openLightbox(img);
+    });
     img.addEventListener("keydown", (e) => {
       if (e.key === "Enter" || e.key === " ") {
         e.preventDefault();

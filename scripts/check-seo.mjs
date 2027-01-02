@@ -8,6 +8,8 @@ const vocabulary = process.argv[2] && JSON.parse(await readFile(process.argv[2],
 if (process.argv[2] && (!Array.isArray(vocabulary) || !vocabulary.length)) throw Error("Missing Schema.org @graph");
 const validateType = vocabulary && vocabularyCheck(vocabulary);
 const site = "https://www.us1pools.com";
+// Unlinked on purpose in 9af360b. Kept live until the owner decides whether to retire it.
+const pendingOrphans = new Set(["/chill"]);
 const problems = [];
 const targets = new Map();
 const assets = new Map();
@@ -96,16 +98,13 @@ function inspect(path, page) {
   if (field("twitter:card") !== "summary_large_image") report("wrong card type");
   if (field("og:url") !== canonical) report("OG URL differs from canonical");
   const social = field("og:image");
-  // Contact is owned by the form PR. Its card relies on og:image fallback.
-  if (path !== "/contact") {
-    if (field("twitter:image") !== social) report("card images disagree");
-    field("og:image:alt");
-    field("twitter:image:alt");
-  }
+  if (field("twitter:image") !== social) report("card images disagree");
+  field("og:image:alt");
+  field("twitter:image:alt");
   if (social?.startsWith(site + "/api/og?")) {
     const params = new URL(social).searchParams;
     if (!params.get("title") || !params.get("subtitle")) report("incomplete dynamic card");
-    if (path !== "/contact" && (field("og:image:width") !== "1200" || field("og:image:height") !== "630")) {
+    if (field("og:image:width") !== "1200" || field("og:image:height") !== "630") {
       report("unexpected dynamic card dimensions");
     }
     dynamicCards++;
@@ -175,7 +174,13 @@ try {
     for (const next of outgoing.get(path) ?? []) reachable.add(next);
   }
   const orphans = indexable.filter((path) => !reachable.has(path));
-  for (const path of orphans) problems.push(`${path}: unreachable from home`);
+  for (const path of orphans) {
+    if (pendingOrphans.has(path)) console.warn(`Warning: ${path} is unreachable from home, pending an owner decision.`);
+    else problems.push(`${path}: unreachable from home`);
+  }
+  for (const path of pendingOrphans) {
+    if (!orphans.includes(path)) problems.push(`${path}: remove the stale pendingOrphans entry`);
+  }
   const checkSet = (source, found, expected) => {
     if (found.length !== expected.length || new Set(found).size !== found.length ||
         expected.some((url) => !found.includes(url))) problems.push(`${source}: coverage differs from canonical set`);

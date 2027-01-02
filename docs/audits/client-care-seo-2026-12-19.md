@@ -1,5 +1,7 @@
 # US-1 Pools | Client Care technical audit — December 19, 2026
 
+> Follow-up: the [January 2, 2027 review](client-care-seo-review-2027-01-02.md) records what changed after `main` was merged into this branch.
+
 **Scope:** `108e242` (origin/main at start) → `584517d` (tested site and checks), branch `codex/client-care-seo-a11y-20261219`. This is a local audit for a **draft**. Not a production release, an indexing submission, a live payment test, or a claim about rankings or real-user speed.
 
 **Result:** All 25 indexable pages are reachable from the homepage. All 26 HTML files (including the error template), 939 internal link occurrences and 34 fragments passed. All 47 JSON-LD blocks parsed and passed the site checks. Across 102 Chromium scans there was no horizontal overflow or axe violation. The full results, manual review limitations and reproducible commands are below.

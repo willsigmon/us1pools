@@ -115,6 +115,37 @@ async function checkGallery(page, dpr) {
   assert.equal(await viewer.getAttribute("alt"), await matches.nth(1).getAttribute("alt"));
   await page.keyboard.press("Escape");
   assert(await matches.first().evaluate((el) => el === document.activeElement));
+
+  // A click that arrives without moving focus must still return focus to that photo.
+  await matches.nth(1).evaluate((img) => img.click());
+  await viewer.waitFor();
+  await page.keyboard.press("Escape");
+  await page.locator("dialog[open]").waitFor({ state: "detached" });
+  assert(await matches.nth(1).evaluate((el) => el === document.activeElement));
+}
+
+// object-fit: cover draws some photos wider than their slot. The chosen file must cover that width.
+async function checkCroppedSources(browser, width) {
+  const page = await localPage(browser, { deviceScaleFactor: 1 });
+  await page.setViewportSize({ width, height: 900 });
+  await page.goto("/gallery.html");
+  const undersized = await page.locator(".gallery-grid img").evaluateAll((images) => Promise.all(images.map(async (img) => {
+    img.loading = "eager";
+    await img.decode();
+    const box = img.getBoundingClientRect();
+    const ratio = img.getAttribute("width") / img.getAttribute("height");
+    const needed = Math.max(box.width, box.height * ratio);
+    const srcset = img.closest("picture")?.querySelector("source").srcset ?? img.srcset;
+    const candidates = srcset.split(",").map((item) => {
+      const [src, size] = item.trim().split(/\s+/);
+      return { src: new URL(src, document.baseURI).href, width: Number.parseInt(size, 10) };
+    });
+    const chosen = candidates.find((c) => c.src === img.currentSrc).width;
+    const largest = Math.max(...candidates.map((c) => c.width));
+    return chosen < Math.min(needed, largest) * 0.95 ? `${img.currentSrc} (${chosen} < ${Math.round(needed)})` : null;
+  })));
+  assert.deepEqual(undersized.filter(Boolean), [], `undersized gallery photos at ${width}px`);
+  await page.close();
 }
 
 async function checkPendingChat(page) {
@@ -160,6 +191,7 @@ try {
     }
   });
   for (const dpr of [1, 2]) await checkPage(browser, "/gallery.html", checkGallery, dpr);
+  for (const width of [560, 800, 900, 1440]) await checkCroppedSources(browser, width);
   await checkPage(browser, "/gallery.html", checkPendingChat);
 
   const checked = new Set(["calculator.html", "contact.html", "gallery.html"]);
